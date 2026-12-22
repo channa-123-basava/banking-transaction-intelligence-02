@@ -307,6 +307,8 @@ $py = "C:\Users\khamu\AppData\Local\Programs\Python\Python314\python.exe"
 **Banking Transaction Intelligence and Data Engineering** delivers one cohesive, verifiable, and repeatable platform bridging raw banking CSV ingestion, Master Data Management, checkpointed Transaction ETL, live MySQL relational persistence with `15` SQL queries, configurable seven-rule anomaly detection, risk scoring, interactive Streamlit + Plotly analytics, and formatted 8-sheet Excel reporting.
 
 
+## 21. Power BI Dashboard - Member 5
+
 Nimmanapalli Ukesh Reddy developed the MySQL-connected Power BI dashboard.
 See [Power BI documentation](POWER_BI_README.md) for execution and validation.
 The Power BI report uses the standalone eight-rule risk_analytics implementation with 296 flagged accepted transactions. Its results are not directly comparable with the seven-rule integrated dashboard.
