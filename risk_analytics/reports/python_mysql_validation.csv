@@ -1,0 +1,13 @@
+column,matched_records,mismatched_records,status
+R01,1258,0,PASS
+R02,1258,0,PASS
+R03,1258,0,PASS
+R04,1258,0,PASS
+R05,1258,0,PASS
+R06,1258,0,PASS
+R07,1258,0,PASS
+R08,1258,0,PASS
+rules_triggered,1258,0,PASS
+suspicious_flag,1258,0,PASS
+risk_score,1258,0,PASS
+risk_level,1258,0,PASS
