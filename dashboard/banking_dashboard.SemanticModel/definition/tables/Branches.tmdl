@@ -1,0 +1,62 @@
+table Branches
+	lineageTag: cb962f55-6627-408f-882f-a552decf17ac
+
+	column branch_id
+		dataType: string
+		lineageTag: fe46c907-92cf-4df4-a45a-0a4bdd18771e
+		summarizeBy: none
+		sourceColumn: branch_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column branch_name
+		dataType: string
+		lineageTag: 6660025c-2a0a-4f1b-afcb-d92ac3270b37
+		summarizeBy: none
+		sourceColumn: branch_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 0bd2303c-a23e-4da2-8a1d-05c1d4a41679
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		lineageTag: 362f7898-80e9-4575-bb14-81888d5c3a81
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column branch_manager
+		dataType: string
+		lineageTag: 5e3cbfca-9205-40d0-802f-dc3c1a47e66f
+		summarizeBy: none
+		sourceColumn: branch_manager
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Branches = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost:3306", "Banking_Transaction_System", [Query="SELECT branch_id, branch_name, city, state, branch_manager FROM Branches"]),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"branch_id", type text},
+				        {"branch_name", type text},
+				        {"city", type text},
+				        {"state", type text},
+				        {"branch_manager", type text}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

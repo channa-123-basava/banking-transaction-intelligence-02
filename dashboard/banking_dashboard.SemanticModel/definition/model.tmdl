@@ -1,0 +1,28 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["Transactions","Accounts","Customers","Branches","RiskRules"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Transactions
+ref table DateTableTemplate_dfde2010-2ad6-442a-ad8c-2ae0a20d0643
+ref table LocalDateTable_539692d0-7330-4287-a179-69d2b4076553
+ref table Accounts
+ref table LocalDateTable_ae7d000c-0ae6-4ea0-9d6f-04e5bf70db6e
+ref table Customers
+ref table LocalDateTable_2f1db16d-5b72-4a80-aaf5-166693df5304
+ref table Branches
+ref table LocalDateTable_3b02849e-a52b-47ab-ace6-da678dd0f906
+ref table RiskRules
+
+ref cultureInfo en-IN
+

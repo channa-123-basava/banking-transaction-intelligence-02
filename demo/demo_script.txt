@@ -1,0 +1,47 @@
+HCLTECH HACKATHON DAY 02 — BANKING TRANSACTION INTELLIGENCE
+Prepared by Nimmanapalli Ukesh Reddy, Member 5
+22 December 2026
+
+Suggested live demonstration (7–9 minutes)
+Only claim visual tests after the final dashboard refresh passes.
+
+1. Problem and architecture (1 minute)
+The goal is to reconcile banking activity and identify transactions needing review.
+Show the architecture diagram: CSV inputs, ETL, MySQL, risk detection, Power BI.
+
+2. Data preparation (1 minute)
+Show the approved handover: 320 customers, 418 accounts, 12 branches,
+1,258 transactions. Explain the three quarantined rows from 1,261 cleaned
+transactions. Credit the data engineering team.
+
+3. MySQL and validation (1 minute)
+Show the four tables and Member 5 validation JSON. Counts: 2,008 rows
+across the four tables. Explain full-row comparison and matching references
+for mode, branch, daily and monthly results.
+
+4. Risk engine (1 minute)
+Explain Member 4's eight-rule implementation and four risk categories.
+Show the risk validation JSON: 15,096 values compared, zero mismatches.
+State that flags do not establish fraud. Explain differences from the
+assignment and the need for team-lead approval.
+
+5. Transaction Overview (1–2 minutes)
+Show 1,258 attempts, 1,116 successful, 108 failed, 34 pending.
+Successful debit INR 1,951,875.64 and credit INR 807,734.66.
+Success rate 88.71%. Show daily/monthly trends and branch activity.
+Select UPI: 478 transactions. Clear the filter.
+
+6. Account Analysis (1 minute)
+Show 347 accounts with activity, top-ten account ranking and outcome analysis.
+Demonstrate date or branch filtering; clear filters. Avoid exposing personal data.
+
+7. Risk Monitoring (1 minute)
+Show 296 flagged, 962 unflagged, 23.53% flagged.
+Low 1,240; Medium 13; High 4; Critical 1. High priority 5.
+Average 2.97; max 90. Rule matches can overlap.
+Test Critical filter = 1, clear it; then High + Critical = 5, clear it.
+Show a branch or mode interaction and reset all slicers.
+
+8. Conclusion (30 seconds)
+Explain the validation findings, limitations, team contributions and next steps.
+Show the final verified deliverables and GitHub PR only after they exist.

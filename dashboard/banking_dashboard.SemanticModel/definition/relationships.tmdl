@@ -1,0 +1,32 @@
+relationship e71a20a8-6478-47c9-aed8-ca3c83ae22f7
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Transactions.transaction_date
+	toColumn: LocalDateTable_539692d0-7330-4287-a179-69d2b4076553.Date
+
+relationship a2656ae0-8197-4ebe-9df9-9983ab6890a2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Accounts.account_open_date
+	toColumn: LocalDateTable_ae7d000c-0ae6-4ea0-9d6f-04e5bf70db6e.Date
+
+relationship 172d52f8-eeed-4ac1-a6b4-9b07d9624531
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Customers.registration_date
+	toColumn: LocalDateTable_2f1db16d-5b72-4a80-aaf5-166693df5304.Date
+
+relationship AutoDetected_a0129d1b-b0c6-4d8e-878e-eca3e40b7e92
+	fromColumn: Transactions.account_id
+	toColumn: Accounts.account_id
+
+relationship AutoDetected_db1356e9-8d4e-45f8-bbe0-db86629ca1bd
+	fromColumn: Accounts.customer_id
+	toColumn: Customers.customer_id
+
+relationship AutoDetected_ae6e8cad-3918-4de6-8974-085e5c24e0d4
+	fromColumn: Accounts.branch_name
+	toColumn: Branches.branch_name
+
+relationship b9417d9c-adc4-4a5b-9bbb-94edf09acb37
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Transactions.'Transaction Month'
+	toColumn: LocalDateTable_3b02849e-a52b-47ab-ace6-da678dd0f906.Date
+

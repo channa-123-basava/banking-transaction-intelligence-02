@@ -1,0 +1,11 @@
+﻿Test,Evidence_or_expected,Status
+Source files vs Member 2 handover,4 files match after line-ending normalization,PASS
+Source-to-MySQL rows,"320 customers, 418 accounts, 12 branches, 1,258 transactions; full row comparison",PASS
+SQL aggregate references,"Mode, branch, daily and monthly",PASS
+Overview KPI cards,Six exact values observed after MySQL refresh,PASS
+UPI slicer,478 transactions observed; cleared,PASS
+Risk unit tests,"10 passed, 0 failed (independent rerun)",PASS
+Python vs MySQL risk data,"1,258 × 12 = 15,096 values; zero mismatches",PASS
+Final Power BI pages,Refresh and inspect all three pages,PENDING
+Risk category and other slicers,Critical = 1; High + Critical = 5; date/branch/mode tests,PENDING
+End-to-end demo and PR,"Screenshots, PBIX save, review, merge",PENDING

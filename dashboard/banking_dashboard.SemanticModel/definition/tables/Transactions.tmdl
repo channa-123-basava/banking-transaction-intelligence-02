@@ -1,0 +1,414 @@
+table Transactions
+	lineageTag: 79b512cf-79bf-4ce8-9121-01081ce53f5c
+
+	measure 'Total Transactions' =
+			
+			DISTINCTCOUNT(Transactions[transaction_id])
+		formatString: #,0
+		lineageTag: df6028d8-4ba9-4ab2-bbf8-836032f91e06
+
+	measure 'Total Debit Amount' =
+			
+			CALCULATE(
+			    SUM(Transactions[transaction_amount]),
+			    Transactions[transaction_type] = "debit",
+			    Transactions[transaction_status] = "success"
+			)
+		formatString: "₹"#,0.00;("₹"#,0.00);"₹"0.00
+		lineageTag: b1beca4a-0448-408e-8dc2-d8da3219ee9a
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-IN"}
+
+	measure 'Total Credit Amount' =
+			
+			CALCULATE(
+			    SUM(Transactions[transaction_amount]),
+			    Transactions[transaction_type] = "credit",
+			    Transactions[transaction_status] = "success"
+			)
+		formatString: "₹"#,0.00;("₹"#,0.00);"₹"0.00
+		lineageTag: 76192b21-1a4b-4a64-b2b9-626f6686f4e4
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-IN"}
+
+	measure 'Failed Transactions' =
+			
+			CALCULATE(
+			    [Total Transactions],
+			    Transactions[transaction_status] = "failed"
+			)
+		formatString: #,0
+		lineageTag: 9e123ccc-90a9-445e-b0b0-195845328cb3
+
+	measure 'Successful Transactions' =
+			
+			CALCULATE(
+			    [Total Transactions],
+			    Transactions[transaction_status] = "success"
+			)
+		formatString: #,0
+		lineageTag: 1faed435-dd7c-4407-a6fd-f8bc8b19449a
+
+	measure 'Pending Transactions' =
+			
+			CALCULATE(
+			    [Total Transactions],
+			    Transactions[transaction_status] = "pending"
+			)
+		formatString: #,0
+		lineageTag: 8fd911da-2697-4cc9-bd2a-00ae113e818e
+
+	measure 'Success Rate' =
+			
+			DIVIDE([Successful Transactions], [Total Transactions], 0)
+		formatString: 0.00%
+		lineageTag: 3207fc2c-215f-4529-a492-2381cf644c3f
+
+	measure 'Active Accounts' =
+			
+			DISTINCTCOUNT(Transactions[account_id])
+		formatString: #,0
+		lineageTag: 8fc4ec06-64b8-4e32-bdd9-3751e1cff2a1
+
+	measure 'Total Successful Transaction Amount' =
+			
+			[Total Debit Amount] + [Total Credit Amount]
+		formatString: "₹"#,0.00;("₹"#,0.00);"₹"0.00
+		lineageTag: 81052dac-7b6f-4565-8f5b-06af1a22f898
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-IN"}
+
+	measure 'Top 10 Account Transactions' =
+			VAR ThisAccount = SELECTEDVALUE(Accounts[account_id])
+			VAR Candidates =
+			    FILTER(
+			        ADDCOLUMNS(ALLSELECTED(Accounts[account_id]), "@TxnCount", CALCULATE([Total Transactions])),
+			        [@TxnCount] > 0
+			    )
+			VAR TopAccounts = TOPN(10, Candidates, [@TxnCount], DESC, Accounts[account_id], ASC)
+			RETURN IF(CONTAINS(TopAccounts, Accounts[account_id], ThisAccount), [Total Transactions])
+		formatString: #,0
+		lineageTag: 3ea597c8-4d39-4680-9de8-2be6cc7c33cc
+
+	measure 'Total Transactions Display' = FORMAT([Total Transactions], "#,0")
+		lineageTag: 6f6b8fce-9b2f-4575-9275-69d1bae9fc18
+
+	measure 'Successful Transactions Display' = FORMAT([Successful Transactions], "#,0")
+		lineageTag: 0f2d4c25-0d39-4641-8797-92ba122fb002
+
+	measure 'Failed Transactions Display' = FORMAT([Failed Transactions], "#,0")
+		lineageTag: 09b3f051-3d3d-4177-8ca2-4b9714bb0c59
+
+	measure 'Pending Transactions Display' = FORMAT([Pending Transactions], "#,0")
+		lineageTag: f8324f3d-0ad1-4731-be41-9b693e3efbd9
+
+	measure 'Active Accounts Display' = FORMAT([Active Accounts], "#,0")
+		lineageTag: 94312f47-87e7-42c9-9fde-20f39b9d0d04
+
+	measure 'Total Debit Amount Display' = "₹" & FORMAT([Total Debit Amount], "#,0.00")
+		lineageTag: 83daec6f-d86e-4413-a6b3-4b0250d73526
+
+	measure 'Total Credit Amount Display' = "₹" & FORMAT([Total Credit Amount], "#,0.00")
+		lineageTag: 4ae1ab4a-77ff-4dc1-8b4c-b558379810bb
+
+	measure 'Suspicious Transactions' = COALESCE(SUM(Transactions[suspicious_flag]), 0)
+		formatString: #,0
+		lineageTag: 5819c855-d292-46d3-ac1e-041b6e58a4fc
+
+	measure 'Unflagged Transactions' = COALESCE([Total Transactions], 0) - [Suspicious Transactions]
+		formatString: #,0
+		lineageTag: bc9975ea-7010-4699-8bbb-6c639f32cac6
+
+	measure 'Flagged Rate' = DIVIDE([Suspicious Transactions], [Total Transactions], 0)
+		formatString: 0.00%
+		lineageTag: 70c8a92e-79fd-45a3-a3b3-2cba773c2257
+
+	measure 'High Priority Transactions' = CALCULATE([Total Transactions], KEEPFILTERS(Transactions[risk_level] IN {"High", "Critical"}))
+		formatString: #,0
+		lineageTag: bbaf7249-305b-4a0e-b2cd-ba116d267043
+
+	measure 'Average Risk Score' = AVERAGE(Transactions[risk_score])
+		formatString: 0.00
+		lineageTag: f5a25da4-af5e-4527-b527-f9d9d1346284
+
+	measure 'Maximum Risk Score' = MAX(Transactions[risk_score])
+		formatString: 0
+		lineageTag: 8e895de6-586f-49a7-89b3-534d7f1d1516
+
+	measure 'Rule Matches' = SWITCH(SELECTEDVALUE(RiskRules[rule_id]), "R01", COALESCE(SUM(Transactions[R01]), 0), "R02", COALESCE(SUM(Transactions[R02]), 0), "R03", COALESCE(SUM(Transactions[R03]), 0), "R04", COALESCE(SUM(Transactions[R04]), 0), "R05", COALESCE(SUM(Transactions[R05]), 0), "R06", COALESCE(SUM(Transactions[R06]), 0), "R07", COALESCE(SUM(Transactions[R07]), 0), "R08", COALESCE(SUM(Transactions[R08]), 0), BLANK())
+		formatString: #,0
+		lineageTag: 1437ff89-cade-4853-9665-57c060d430f2
+
+	measure 'Suspicious Transactions Display' = FORMAT(COALESCE([Suspicious Transactions], 0), "#,0")
+		lineageTag: 74dcd5fc-0c35-4a9e-8fea-74a5200fe15c
+
+	measure 'Unflagged Transactions Display' = FORMAT(COALESCE([Unflagged Transactions], 0), "#,0")
+		lineageTag: d3b1dddf-865d-4945-9f78-efad28ee6d83
+
+	measure 'High Priority Transactions Display' = FORMAT(COALESCE([High Priority Transactions], 0), "#,0")
+		lineageTag: 1eea1fc2-dc75-4322-9021-83ca2c1b0c89
+
+	column R01
+		dataType: int64
+		formatString: 0
+		lineageTag: da4294d5-1839-47d6-8d12-82617a1eaff3
+		summarizeBy: none
+		sourceColumn: R01
+
+		annotation SummarizationSetBy = Automatic
+
+	column R02
+		dataType: int64
+		formatString: 0
+		lineageTag: da8062c8-f89c-4c06-bb6b-10a8fabfce93
+		summarizeBy: none
+		sourceColumn: R02
+
+		annotation SummarizationSetBy = Automatic
+
+	column R03
+		dataType: int64
+		formatString: 0
+		lineageTag: ad686949-adf8-4503-868a-d2e06a5e18e7
+		summarizeBy: none
+		sourceColumn: R03
+
+		annotation SummarizationSetBy = Automatic
+
+	column R04
+		dataType: int64
+		formatString: 0
+		lineageTag: 1975741c-ec14-48f3-adfe-4151013863e2
+		summarizeBy: none
+		sourceColumn: R04
+
+		annotation SummarizationSetBy = Automatic
+
+	column R05
+		dataType: int64
+		formatString: 0
+		lineageTag: 4256adde-cf16-4fde-a958-f2681d72a3cb
+		summarizeBy: none
+		sourceColumn: R05
+
+		annotation SummarizationSetBy = Automatic
+
+	column R06
+		dataType: int64
+		formatString: 0
+		lineageTag: 811eed8b-f9fe-4a90-97e8-23462367aa71
+		summarizeBy: none
+		sourceColumn: R06
+
+		annotation SummarizationSetBy = Automatic
+
+	column R07
+		dataType: int64
+		formatString: 0
+		lineageTag: c9e1ce4c-4f12-495f-bee5-a8c90bc245e8
+		summarizeBy: none
+		sourceColumn: R07
+
+		annotation SummarizationSetBy = Automatic
+
+	column R08
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c2e9d55-4212-4c5a-bc9c-8a53cedf3d53
+		summarizeBy: none
+		sourceColumn: R08
+
+		annotation SummarizationSetBy = Automatic
+
+	column rules_triggered
+		dataType: int64
+		formatString: 0
+		lineageTag: 76af0f68-f48d-4f85-b07d-6b9644147f00
+		summarizeBy: none
+		sourceColumn: rules_triggered
+
+		annotation SummarizationSetBy = Automatic
+
+	column suspicious_flag
+		dataType: int64
+		formatString: 0
+		lineageTag: 4ccb3214-c507-4341-b45c-d6c78d4b8c38
+		summarizeBy: none
+		sourceColumn: suspicious_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 51760041-7fa4-439c-a75a-a4977c51f51f
+		summarizeBy: none
+		sourceColumn: risk_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_level
+		dataType: string
+		lineageTag: efb264ff-872c-426d-80de-d9049696fb6a
+		summarizeBy: none
+		sourceColumn: risk_level
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_id
+		dataType: string
+		lineageTag: 51c9d8ed-2d87-4f9b-9f99-c284608d29e6
+		summarizeBy: none
+		sourceColumn: transaction_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_id
+		dataType: string
+		lineageTag: 10eec6cf-d65e-488b-a51f-3675dccc9c0b
+		summarizeBy: none
+		sourceColumn: account_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: fb31f716-f799-43cf-b6ee-65ab5db8e572
+		summarizeBy: none
+		sourceColumn: transaction_date
+
+		variation Variation
+			isDefault
+			relationship: e71a20a8-6478-47c9-aed8-ca3c83ae22f7
+			defaultHierarchy: LocalDateTable_539692d0-7330-4287-a179-69d2b4076553.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column transaction_time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 1c2f68ee-3929-4fc9-80b0-460bf22b0154
+		summarizeBy: none
+		sourceColumn: transaction_time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column transaction_type
+		dataType: string
+		lineageTag: b625585c-ddf1-4902-b5fe-16eb036164f9
+		summarizeBy: none
+		sourceColumn: transaction_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_amount
+		dataType: decimal
+		formatString: "₹"#,0.00;("₹"#,0.00);"₹"0.00
+		lineageTag: 7e418fa9-f1f6-4d34-a7a7-20ab0af86038
+		summarizeBy: sum
+		sourceColumn: transaction_amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-IN"}
+
+	column transaction_mode
+		dataType: string
+		lineageTag: f050b32c-29c9-41db-94dd-96e849729a74
+		summarizeBy: none
+		sourceColumn: transaction_mode
+
+		annotation SummarizationSetBy = Automatic
+
+	column merchant_name
+		dataType: string
+		lineageTag: 88ca7f16-d4cb-4a77-a3b1-48954039b6b1
+		summarizeBy: none
+		sourceColumn: merchant_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_location
+		dataType: string
+		lineageTag: 73028b8c-d4f6-4c4f-901c-a5634b72699a
+		summarizeBy: none
+		sourceColumn: transaction_location
+
+		annotation SummarizationSetBy = Automatic
+
+	column transaction_status
+		dataType: string
+		lineageTag: b13129bc-ed4c-4c69-9950-f0a0a1e0cd42
+		summarizeBy: none
+		sourceColumn: transaction_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_status
+		dataType: string
+		lineageTag: 6392b7d2-0b37-40dd-9f96-49f313fb82a1
+		summarizeBy: none
+		sourceColumn: account_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Transaction Month' =
+			
+			DATE(
+			    YEAR(Transactions[transaction_date]),
+			    MONTH(Transactions[transaction_date]),
+			    1
+			)
+		formatString: MMM yyyy
+		lineageTag: 389cc97c-ab4d-4025-b00b-bfdb8d53e082
+		summarizeBy: none
+
+		variation Variation
+			isDefault
+			relationship: b9417d9c-adc4-4a5b-9bbb-94edf09acb37
+			defaultHierarchy: LocalDateTable_3b02849e-a52b-47ab-ace6-da678dd0f906.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Transactions = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost:3306", "Banking_Transaction_System", [Query="SELECT t.transaction_id, t.account_id, t.transaction_date, TIME_FORMAT(t.transaction_time, '%H:%i:%s') AS transaction_time, t.transaction_type, t.transaction_amount, t.transaction_mode, t.merchant_name, t.transaction_location, t.transaction_status, t.account_status, t.R01, t.R02, t.R03, t.R04, t.R05, t.R06, t.R07, t.R08, t.rules_triggered, t.suspicious_flag, t.risk_score, t.risk_level FROM m4_risk_classification t"]),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"transaction_id", type text},
+				        {"account_id", type text},
+				        {"transaction_date", type date},
+				        {"transaction_time", type time},
+				        {"transaction_type", type text},
+				        {"transaction_amount", Currency.Type},
+				        {"transaction_mode", type text},
+				        {"merchant_name", type text},
+				        {"transaction_location", type text},
+				        {"transaction_status", type text},
+				        {"account_status", type text},
+				        {"R01", Int64.Type},
+				        {"R02", Int64.Type},
+				        {"R03", Int64.Type},
+				        {"R04", Int64.Type},
+				        {"R05", Int64.Type},
+				        {"R06", Int64.Type},
+				        {"R07", Int64.Type},
+				        {"R08", Int64.Type},
+				        {"rules_triggered", Int64.Type},
+				        {"suspicious_flag", Int64.Type},
+				        {"risk_score", Int64.Type},
+				        {"risk_level", type text}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

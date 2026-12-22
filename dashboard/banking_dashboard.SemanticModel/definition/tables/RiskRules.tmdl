@@ -1,0 +1,29 @@
+table RiskRules
+	lineageTag: 34a095f2-d458-49a5-9f69-ca2c3b8d1277
+
+	column rule_id
+		dataType: string
+		lineageTag: a58ad38c-d4a3-4eb7-97bf-4022608a8e79
+		summarizeBy: none
+		sourceColumn: rule_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column rule_label
+		dataType: string
+		lineageTag: 4f5d8ea4-886a-4b11-9b38-5f67a380de4c
+		summarizeBy: none
+		sourceColumn: rule_label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition RiskRules = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [rule_id = text, rule_label = text], {{"R01", "R01 - High value"}, {"R02", "R02 - Extreme value"}, {"R03", "R03 - Rapid transactions"}, {"R04", "R04 - Late night"}, {"R05", "R05 - Repeated failures"}, {"R06", "R06 - Unusual spending"}, {"R07", "R07 - Location anomaly"}, {"R08", "R08 - Restricted account"}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

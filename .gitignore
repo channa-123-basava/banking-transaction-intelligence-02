@@ -26,3 +26,12 @@ Thumbs.db
 data/handover/
 final_handover/
 screenshots/member1/incoming/
+
+**/.pbi/
+/BankingBI.zip
+/Member3_MySQL.zip
+/Member4_Risk_Analytics.zip
+/data_member5_local_backup/
+/dashboard/banking_dashboard.pbix.pbip
+/dashboard/banking_dashboard.pbix.Report/
+/dashboard/banking_dashboard.pbix.SemanticModel/

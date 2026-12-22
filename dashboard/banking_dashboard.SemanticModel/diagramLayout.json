@@ -1,0 +1,87 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 51.863458743155277
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 334.20446647709025,
+            "y": 248.16487409435183
+          },
+          "nodeIndex": "Accounts",
+          "nodeLineageTag": "fbe41e20-b939-42be-8fb9-1e362e24512e",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 213.86462944823035
+          },
+          "nodeIndex": "Branches",
+          "nodeLineageTag": "cb962f55-6627-408f-882f-a552decf17ac",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 575.01035214021022,
+            "y": -50
+          },
+          "nodeIndex": "Customers",
+          "nodeLineageTag": "67a2a062-9f7f-4c76-b312-3a5a3339d811",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 460.68405627383152,
+            "y": 546.36228053701689
+          },
+          "nodeIndex": "Transactions",
+          "nodeLineageTag": "79b512cf-79bf-4ce8-9121-01081ce53f5c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 809.01035214021022,
+            "y": 384.18114026850844
+          },
+          "nodeIndex": "RiskRules",
+          "nodeLineageTag": "34a095f2-d458-49a5-9f69-ca2c3b8d1277",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 70.9555439009691,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
