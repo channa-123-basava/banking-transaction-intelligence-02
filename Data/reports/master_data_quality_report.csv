@@ -1,0 +1,20 @@
+dataset_name,file_status,column_name,in_expected_schema,is_primary_key,is_id_column,row_count,non_missing_count,missing_count,missing_pct,inferred_data_type,unique_non_missing_count,notes
+Customer Master,MISSING_FILE,customer_id,True,True,True,0,0,0,0.0,unavailable,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Customer Master,MISSING_FILE,customer_name,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Customer Master,MISSING_FILE,email,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Customer Master,MISSING_FILE,phone_number,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Customer Master,MISSING_FILE,city,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Customer Master,MISSING_FILE,state,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Customer Master,MISSING_FILE,registration_date,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,account_id,True,True,True,0,0,0,0.0,unavailable,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,customer_id,True,False,True,0,0,0,0.0,unavailable,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,account_type,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,branch_name,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,account_open_date,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,account_status,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,available_balance,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Branch Master,MISSING_FILE,branch_id,True,True,True,0,0,0,0.0,unavailable,0,Missing expected CSV file 'branch_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Branch Master,MISSING_FILE,branch_name,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'branch_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Branch Master,MISSING_FILE,city,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'branch_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Branch Master,MISSING_FILE,state,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'branch_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Branch Master,MISSING_FILE,branch_manager,True,False,False,0,0,0,0.0,unavailable,0,Missing expected CSV file 'branch_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.

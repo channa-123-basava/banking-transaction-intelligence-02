@@ -1,0 +1,34 @@
+dataset_name,source_file,record_scope,source_row_number,record_key,rule_or_issue,strict_disposition,handover_classification,records_evaluated,passed_count,failed_count,review_count,details
+Customer Master,data/handover/clean_customers.csv,RULE_SUMMARY,,,MISSING_REQUIRED_FIELD,SUMMARY,HANDOVER_SUMMARY,320,318,2,0,Required customer field missing.
+Customer Master,data/handover/clean_customers.csv,RULE_SUMMARY,,,INVALID_EMAIL_FORMAT,SUMMARY,HANDOVER_SUMMARY,320,320,0,0,Customer email format invalid.
+Customer Master,data/handover/clean_customers.csv,RULE_SUMMARY,,,INVALID_PHONE_NUMBER,SUMMARY,HANDOVER_SUMMARY,320,320,0,0,Customer phone number invalid.
+Customer Master,data/handover/clean_customers.csv,RULE_SUMMARY,,,INVALID_DATE,SUMMARY,HANDOVER_SUMMARY,320,320,0,0,Registration date unparseable.
+Customer Master,data/handover/clean_customers.csv,RULE_SUMMARY,,,OUT_OF_RANGE_DATE,SUMMARY,HANDOVER_SUMMARY,320,320,0,0,Registration date outside allowed range.
+Customer Master,data/handover/clean_customers.csv,RULE_SUMMARY,,,EXACT_DUPLICATE_ROW,SUMMARY,HANDOVER_SUMMARY,320,320,0,0,Exact duplicate customer row rejected.
+Customer Master,data/handover/clean_customers.csv,RULE_SUMMARY,,,CONFLICTING_DUPLICATE_CUSTOMER_ID,SUMMARY,HANDOVER_SUMMARY,320,320,0,0,Conflicting records sharing same customer_id; all copies rejected.
+Customer Master,data/handover/clean_customers.csv,RECORD_AUDIT,8,CUST0008,MISSING_REQUIRED_FIELD:email,REJECTED_BY_STRICT_RULE,LEGITIMATE_RETAINED_NULL_PER_HANDOVER,1,0,1,0,Rejected row 8 from clean_customers.csv.
+Customer Master,data/handover/clean_customers.csv,RECORD_AUDIT,19,CUST0019,MISSING_REQUIRED_FIELD:phone_number,REJECTED_BY_STRICT_RULE,LEGITIMATE_RETAINED_NULL_PER_HANDOVER,1,0,1,0,Rejected row 19 from clean_customers.csv.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,MISSING_REQUIRED_FIELD,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Required account field missing.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,MISSING_CUSTOMER_ID,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account missing customer_id.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,INVALID_ACCOUNT_TYPE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account type must be Savings or Current.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,INVALID_ACCOUNT_STATUS,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,"Account status must be Active, Inactive, or Blocked."
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,INVALID_DATE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account open date unparseable.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,OUT_OF_RANGE_DATE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account open date outside allowed range.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,INVALID_NUMERIC_BALANCE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Available balance must be numeric.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,NEGATIVE_BALANCE_REVIEW,SUMMARY,HANDOVER_SUMMARY,418,417,0,1,Negative numeric balances retained for domain review when otherwise valid.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,EXACT_DUPLICATE_ROW,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Exact duplicate account row rejected.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,CONFLICTING_DUPLICATE_ACCOUNT_ID,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Conflicting records sharing same account_id; all copies rejected.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,MISSING_CUSTOMER_REFERENCE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account references missing customer_id.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,CONFLICTING_CUSTOMER_REFERENCE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account references conflicting customer_id.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,REJECTED_CUSTOMER_REFERENCE,SUMMARY,HANDOVER_SUMMARY,418,417,1,0,Account references rejected customer record.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,MISSING_BRANCH_REFERENCE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account references missing branch_name.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,AMBIGUOUS_BRANCH_REFERENCE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account references ambiguous/conflicting branch.
+Account Master,data/handover/clean_accounts.csv,RULE_SUMMARY,,,REJECTED_BRANCH_REFERENCE,SUMMARY,HANDOVER_SUMMARY,418,418,0,0,Account references rejected branch record.
+Account Master,data/handover/clean_accounts.csv,RECORD_AUDIT,15,ACC00016,NEGATIVE_BALANCE_REVIEW,REVIEW_REQUIRED,RETAINED_NEGATIVE_BALANCE_FOR_REVIEW,1,0,0,1,Negative available_balance (Savings) flagged for domain review rather than automatic rejection.
+Account Master,data/handover/clean_accounts.csv,RECORD_AUDIT,85,ACC00087,REJECTED_CUSTOMER_REFERENCE,REJECTED_BY_STRICT_CASCADE,VALID_IN_HANDOVER_CUSTOMER_HAS_NULL_EMAIL,1,0,1,0,Rejected row 85 from clean_accounts.csv.
+Branch Master,data/handover/clean_branches.csv,RULE_SUMMARY,,,MISSING_REQUIRED_FIELD,SUMMARY,HANDOVER_SUMMARY,12,12,0,0,Required branch field missing.
+Branch Master,data/handover/clean_branches.csv,RULE_SUMMARY,,,EXACT_DUPLICATE_ROW,SUMMARY,HANDOVER_SUMMARY,12,12,0,0,Exact duplicate branch row rejected.
+Branch Master,data/handover/clean_branches.csv,RULE_SUMMARY,,,CONFLICTING_DUPLICATE_BRANCH_ID,SUMMARY,HANDOVER_SUMMARY,12,12,0,0,Conflicting records sharing same branch_id; all copies rejected.
+Branch Master,data/handover/clean_branches.csv,RULE_SUMMARY,,,CONFLICTING_BRANCH_NAME,SUMMARY,HANDOVER_SUMMARY,12,12,0,0,Multiple branch_id records share the same standardized branch_name.
+Account Master (Handover Rejected File),data/handover/invalid_accounts.csv,RECORD_AUDIT,1,ACC00011,MISSING_CUSTOMER_REFERENCE:CUST9999,REJECTED,PRESERVED_REJECTED_ACCOUNT,1,0,1,0,"Handover reason: Invalid date, balance, status or customer/branch relationship"
+Account Master (Handover Rejected File),data/handover/invalid_accounts.csv,RECORD_AUDIT,2,ACC00021,MISSING_BRANCH_REFERENCE:Unknown Branch,REJECTED,PRESERVED_REJECTED_ACCOUNT,1,0,1,0,"Handover reason: Invalid date, balance, status or customer/branch relationship"
