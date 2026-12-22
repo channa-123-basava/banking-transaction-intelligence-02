@@ -1,0 +1,88 @@
+table Customers
+	lineageTag: 67a2a062-9f7f-4c76-b312-3a5a3339d811
+
+	column customer_id
+		dataType: string
+		lineageTag: 96e32c2d-a5dd-40b5-9534-5a84c194aa08
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_name
+		dataType: string
+		lineageTag: b9428c49-68f2-4884-b92c-dec35ecd762a
+		summarizeBy: none
+		sourceColumn: customer_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column email
+		dataType: string
+		lineageTag: 6162e105-7370-46ef-a04e-a89d091d7698
+		summarizeBy: none
+		sourceColumn: email
+
+		annotation SummarizationSetBy = Automatic
+
+	column phone_number
+		dataType: string
+		lineageTag: dc87abb3-6695-4513-ac6e-14657d31fd41
+		summarizeBy: none
+		sourceColumn: phone_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column city
+		dataType: string
+		lineageTag: 0645c1e3-b783-4064-aa9a-57378331f0d7
+		summarizeBy: none
+		sourceColumn: city
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		lineageTag: 29a325cd-03dc-416b-983f-d38eeca0e8aa
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column registration_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: f7e6d4fb-dbeb-44f4-b857-97a7d2bd387d
+		summarizeBy: none
+		sourceColumn: registration_date
+
+		variation Variation
+			isDefault
+			relationship: 172d52f8-eeed-4ac1-a6b4-9b07d9624531
+			defaultHierarchy: LocalDateTable_2f1db16d-5b72-4a80-aaf5-166693df5304.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Customers = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost:3306", "Banking_Transaction_System", [Query="SELECT customer_id, customer_name, email, phone_number, city, state, registration_date FROM Customers"]),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"customer_id", type text},
+				        {"customer_name", type text},
+				        {"email", type text},
+				        {"phone_number", type text},
+				        {"city", type text},
+				        {"state", type text},
+				        {"registration_date", type date}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

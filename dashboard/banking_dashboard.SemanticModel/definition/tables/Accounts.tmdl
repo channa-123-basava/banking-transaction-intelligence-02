@@ -1,0 +1,91 @@
+table Accounts
+	lineageTag: fbe41e20-b939-42be-8fb9-1e362e24512e
+
+	column account_id
+		dataType: string
+		lineageTag: cbeab116-6277-42c2-9328-da9573f747d4
+		summarizeBy: none
+		sourceColumn: account_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column customer_id
+		dataType: string
+		lineageTag: 1ddc7daa-ed60-4498-b008-0a5bc8e9b6fa
+		summarizeBy: none
+		sourceColumn: customer_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_type
+		dataType: string
+		lineageTag: 0f566040-d999-4b34-88ac-fdccb4b3b3ff
+		summarizeBy: none
+		sourceColumn: account_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column branch_name
+		dataType: string
+		lineageTag: c2437e6d-cbe3-4f7d-b1e1-d688a6db3f0d
+		summarizeBy: none
+		sourceColumn: branch_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_open_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 521908c9-8d0c-4aa4-8c0b-c3e5006e6f31
+		summarizeBy: none
+		sourceColumn: account_open_date
+
+		variation Variation
+			isDefault
+			relationship: a2656ae0-8197-4ebe-9df9-9983ab6890a2
+			defaultHierarchy: LocalDateTable_ae7d000c-0ae6-4ea0-9d6f-04e5bf70db6e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column account_status
+		dataType: string
+		lineageTag: c384cd69-a6d5-40c2-9e83-74d51c2cd077
+		summarizeBy: none
+		sourceColumn: account_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column available_balance
+		dataType: decimal
+		formatString: "₹"\ #,0.###############;#,0.###############\ -"₹";"₹"\ #,0.###############
+		lineageTag: 800be614-a2e9-4841-939c-a2a55af69b43
+		summarizeBy: sum
+		sourceColumn: available_balance
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"en-IN"}
+
+	partition Accounts = m
+		mode: import
+		source =
+				let
+				    Source = MySQL.Database("localhost:3306", "Banking_Transaction_System", [Query="SELECT account_id, customer_id, account_type, branch_name, account_open_date, account_status, available_balance FROM Accounts"]),
+				    Types = Table.TransformColumnTypes(Source, {
+				        {"account_id", type text},
+				        {"customer_id", type text},
+				        {"account_type", type text},
+				        {"branch_name", type text},
+				        {"account_open_date", type date},
+				        {"account_status", type text},
+				        {"available_balance", Currency.Type}
+				    }, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,45 @@
+{
+  "total_transactions": 1258,
+  "suspicious_transactions": 296,
+  "unflagged_transactions": 962,
+  "flagged_percentage": 23.53,
+  "risk_counts": {
+    "Low": 1240,
+    "Medium": 13,
+    "High": 4,
+    "Critical": 1
+  },
+  "high_priority": 5,
+  "max_score": 90,
+  "average_score": 2.97,
+  "rule_counts": {
+    "R01": 5,
+    "R02": 8,
+    "R03": 2,
+    "R04": 275,
+    "R05": 1,
+    "R06": 9,
+    "R07": 4,
+    "R08": 0
+  },
+  "status": "PASS",
+  "views_installed": 5,
+  "compared_transactions": 1258,
+  "compared_columns": 12,
+  "compared_values": 15096,
+  "unmatched_ids": 0,
+  "mismatches": {
+    "R01": 0,
+    "R02": 0,
+    "R03": 0,
+    "R04": 0,
+    "R05": 0,
+    "R06": 0,
+    "R07": 0,
+    "R08": 0,
+    "rules_triggered": 0,
+    "suspicious_flag": 0,
+    "risk_score": 0,
+    "risk_level": 0
+  }
+}
