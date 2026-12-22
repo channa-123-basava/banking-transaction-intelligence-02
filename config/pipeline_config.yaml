@@ -1,0 +1,23 @@
+project:
+  name: Banking Transaction Intelligence
+  branch: main
+
+paths:
+  raw_dir: Data/Raw
+  handover_dir: final_handover
+  reports_dir: reports
+  mission_01_dir: reports/mission_01
+  mission_02_dir: reports/mission_02
+  mission_03_dir: reports/mission_03
+  mission_04_dir: reports/mission_04
+  dashboard_datasets_dir: dashboard/datasets
+  location_coordinates_file: config/location_coordinates.csv
+  detection_rules_file: config/detection_rules.yaml
+
+database:
+  host_env: MYSQL_HOST
+  port_env: MYSQL_PORT
+  user_env: MYSQL_USER
+  password_env: MYSQL_PASSWORD
+  database_env: MYSQL_DATABASE
+  default_database: Banking_Transaction_System

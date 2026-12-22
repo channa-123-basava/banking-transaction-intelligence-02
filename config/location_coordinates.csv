@@ -1,0 +1,9 @@
+city,state,latitude,longitude,source
+Bengaluru,Karnataka,12.9716,77.5946,Standard WGS84 City Centroid
+Chennai,Tamil Nadu,13.0827,80.2707,Standard WGS84 City Centroid
+Hyderabad,Telangana,17.3850,78.4867,Standard WGS84 City Centroid
+Kochi,Kerala,9.9312,76.2673,Standard WGS84 City Centroid
+Mumbai,Maharashtra,19.0760,72.8777,Standard WGS84 City Centroid
+Mysuru,Karnataka,12.2958,76.6394,Standard WGS84 City Centroid
+New Delhi,Delhi,28.6139,77.2090,Standard WGS84 City Centroid
+Pune,Maharashtra,18.5204,73.8567,Standard WGS84 City Centroid
