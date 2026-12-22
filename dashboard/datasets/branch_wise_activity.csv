@@ -1,0 +1,13 @@
+branch_id,branch_name,city,state,transaction_count,total_amount,failed_count
+BR001,Mg Road Branch,Bengaluru,Karnataka,99,221426.82,10
+BR002,Whitefield Branch,Bengaluru,Karnataka,84,188112.5,4
+BR003,Koramangala Branch,Bengaluru,Karnataka,109,760294.42,12
+BR004,Indiranagar Branch,Bengaluru,Karnataka,87,139400.95,8
+BR005,Chennai Central Branch,Chennai,Tamil Nadu,98,231021.69,9
+BR006,Anna Nagar Branch,Chennai,Tamil Nadu,136,311846.25,13
+BR007,Hyderabad Hitech Branch,Hyderabad,Telangana,118,201061.91,13
+BR008,Pune Camp Branch,Pune,Maharashtra,96,205012.34,6
+BR009,Mumbai Fort Branch,Mumbai,Maharashtra,108,194330.51,10
+BR010,Delhi Connaught Branch,New Delhi,Delhi,130,492775.77,10
+BR011,Kochi Marine Drive Branch,Kochi,Kerala,72,124727.54,2
+BR012,Mysuru Branch,Mysuru,Karnataka,121,295846.17,11
