@@ -1,0 +1,10 @@
+Report_Source,category,count,Dataset,Original Records,Duplicate IDs,Incomplete Records,Invalid Records,Clean Records
+Transaction Cleaning,Original transactions,1503.0,,,,,,
+Transaction Cleaning,Duplicate rows removed,2.0,,,,,,
+Transaction Cleaning,Transactions after deduplication,1501.0,,,,,,
+Transaction Cleaning,Clean transactions,1261.0,,,,,,
+Transaction Cleaning,Incomplete transactions,6.0,,,,,,
+Transaction Cleaning,Invalid transactions,234.0,,,,,,
+Master Data Cleaning,,,Branches,12.0,0.0,0.0,0.0,12.0
+Master Data Cleaning,,,Customers,320.0,0.0,0.0,0.0,320.0
+Master Data Cleaning,,,Accounts,420.0,0.0,0.0,2.0,418.0

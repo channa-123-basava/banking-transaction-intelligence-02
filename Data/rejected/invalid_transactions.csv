@@ -1,0 +1,235 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,account_status,rejection_reason
+TXN000015,ACC00288,2026-12-10,02:49:17,credit,2862.34,upi,Salary Payer,New Delhi,success,inactive,Inactive or blocked account
+TXN000017,ACC00146,2026-10-31,09:56:56,debit,531.82,imps,Utility Payments,Kochi,success,blocked,Inactive or blocked account
+TXN000021,ACC00025,2026-12-15,10:00:00,debit,1500.0,upi,City Fuel,Bengaluru,success,inactive,Inactive or blocked account
+TXN000022,ACC00025,2026-12-15,10:00:42,debit,1625.0,upi,Utility Payments,Bengaluru,success,inactive,Inactive or blocked account
+TXN000023,ACC00025,2026-12-15,10:01:24,debit,1750.0,upi,City Fuel,Bengaluru,success,inactive,Inactive or blocked account
+TXN000024,ACC00025,2026-12-15,10:02:06,debit,1875.0,upi,Cafe Central,Bengaluru,success,inactive,Inactive or blocked account
+TXN000025,ACC00025,2026-12-15,10:02:48,debit,2000.0,upi,City Fuel,Bengaluru,success,inactive,Inactive or blocked account
+TXN000026,ACC00025,2026-12-15,10:03:30,debit,2125.0,upi,ATM Cash,Bengaluru,success,inactive,Inactive or blocked account
+TXN000027,ACC00025,2026-12-15,10:04:12,debit,2250.0,upi,Cafe Central,Bengaluru,success,inactive,Inactive or blocked account
+TXN000028,ACC00025,2026-12-15,10:04:54,debit,2375.0,upi,Travel Desk,Bengaluru,success,inactive,Inactive or blocked account
+TXN000029,ACC00025,2026-12-15,10:05:36,debit,2500.0,upi,City Fuel,Bengaluru,success,inactive,Inactive or blocked account
+TXN000030,ACC00025,2026-12-15,10:06:18,debit,2625.0,upi,Online Store,Bengaluru,success,inactive,Inactive or blocked account
+TXN000031,ACC00025,2026-12-15,10:07:00,debit,2750.0,upi,City Fuel,Bengaluru,success,inactive,Inactive or blocked account
+TXN000032,ACC00025,2026-12-15,10:07:42,debit,2875.0,upi,ATM Cash,Bengaluru,success,inactive,Inactive or blocked account
+TXN000033,ACC00229,2026-11-24,05:59:04,debit,1526.56,card,Grocery Mart,Bengaluru,success,inactive,Inactive or blocked account
+TXN000048,ACC00206,2026-12-02,05:18:50,debit,1244.68,upi,Cafe Central,Kochi,success,blocked,Inactive or blocked account
+TXN000056,ACC00246,2026-10-19,12:07:28,debit,1075.46,neft,ATM Cash,Hyderabad,success,inactive,Inactive or blocked account
+TXN000071,ACC00010,2026-10-02,11:30:53,debit,3941.68,upi,Grocery Mart,Pune,success,inactive,Inactive or blocked account
+TXN000072,ACC00021,2026-10-26,05:21:10,credit,739.83,upi,City Fuel,Chennai,failed,inactive,Inactive or blocked account
+TXN000073,ACC00025,2026-11-15,15:48:58,credit,2329.72,card,Salary Payer,Mysuru,failed,inactive,Inactive or blocked account
+TXN000074,ACC00028,2026-10-07,05:18:14,debit,727.12,card,Utility Payments,Mysuru,success,inactive,Inactive or blocked account
+TXN000075,ACC00047,2026-12-07,03:01:51,credit,968.76,neft,City Fuel,Chennai,failed,inactive,Inactive or blocked account
+TXN000076,ACC00001,2026-12-18,05:19:30,credit,107.64,atm,Online Store,Hyderabad,failed,blocked,Inactive or blocked account
+TXN000077,ACC00006,2026-11-13,23:24:00,debit,896.13,imps,Grocery Mart,Hyderabad,success,blocked,Inactive or blocked account
+TXN000078,ACC00044,2026-11-04,13:31:30,credit,1327.55,neft,Salary Payer,New Delhi,success,blocked,Inactive or blocked account
+TXN000079,ACC00118,2026-12-15,19:15:21,credit,804.28,card,Travel Desk,Mumbai,success,blocked,Inactive or blocked account
+TXN000084,ACC00025,2026-11-28,07:11:33,debit,689.68,neft,Salary Payer,Chennai,success,inactive,Inactive or blocked account
+TXN000090,ACC00298,2026-10-18,18:51:21,credit,4475.11,atm,City Fuel,Mumbai,success,inactive,Inactive or blocked account
+TXN000101,ACC00367,2026-11-18,22:30:26,credit,-1250.0,card,Grocery Mart,Mumbai,success,inactive,Zero or negative amount - review
+TXN000102,ACC00096,2026-10-08,16:03:50,debit,-500.0,imps,City Fuel,Bengaluru,success,active,Zero or negative amount - review
+TXN000103,ACC00064,2026-12-06,23:17:09,credit,0.0,upi,ATM Cash,Bengaluru,success,active,Zero or negative amount - review
+TXN000104,ACC00185,2026-10-25,19:13:53,transfer,904.45,imps,Salary Payer,Pune,success,active,Invalid transaction type
+TXN000105,ACC00036,2026-10-13,01:13:45,debit,1065.61,crypto,Grocery Mart,Chennai,success,active,Invalid transaction mode
+TXN000106,ACC00351,2026-11-19,08:39:38,credit,467.54,neft,Utility Payments,Mumbai,unknown,active,Invalid transaction status
+TXN000107,ACC99999,2026-11-15,12:06:15,debit,459.5,neft,City Fuel,Chennai,success,,Unknown account ID
+TXN000115,ACC00229,2026-10-19,23:48:50,credit,2138.59,upi,Utility Payments,Hyderabad,success,inactive,Inactive or blocked account
+TXN000116,ACC00270,2026-10-07,13:31:37,debit,156.58,upi,Grocery Mart,Hyderabad,success,inactive,Inactive or blocked account
+TXN000119,ACC00390,2026-10-01,11:36:03,debit,965.99,card,Travel Desk,Mumbai,success,inactive,Inactive or blocked account
+TXN000128,ACC00025,2026-10-09,22:45:17,debit,1654.79,neft,City Fuel,Chennai,success,inactive,Inactive or blocked account
+TXN000129,ACC00270,2026-11-25,16:36:03,debit,913.21,upi,City Fuel,Chennai,success,inactive,Inactive or blocked account
+TXN000143,ACC00216,2026-11-28,09:37:22,debit,1141.49,neft,Online Store,Bengaluru,success,inactive,Inactive or blocked account
+TXN000147,ACC00206,2026-12-18,10:11:44,debit,3494.04,neft,Travel Desk,Chennai,success,blocked,Inactive or blocked account
+TXN000148,ACC00021,2026-10-01,10:58:24,debit,1105.4,card,Travel Desk,New Delhi,failed,inactive,Inactive or blocked account
+TXN000153,ACC00053,2026-10-19,00:45:37,debit,1714.18,neft,Cafe Central,New Delhi,success,inactive,Inactive or blocked account
+TXN000165,ACC00347,2026-11-22,14:32:59,credit,257.28,neft,Utility Payments,Pune,success,inactive,Inactive or blocked account
+TXN000168,ACC00183,2026-11-16,10:07:23,debit,3910.91,imps,Online Store,Bengaluru,success,blocked,Inactive or blocked account
+TXN000169,ACC00118,2026-11-05,22:18:08,debit,366.24,upi,Cafe Central,Mumbai,success,blocked,Inactive or blocked account
+TXN000174,ACC00187,2026-12-11,03:31:32,credit,2126.64,upi,Travel Desk,Mysuru,success,inactive,Inactive or blocked account
+TXN000176,ACC00249,2026-10-28,03:49:14,credit,1047.2,card,Travel Desk,Mumbai,success,inactive,Inactive or blocked account
+TXN000190,ACC00314,2026-12-21,04:39:17,debit,2318.68,neft,Grocery Mart,Kochi,success,blocked,Inactive or blocked account
+TXN000197,ACC00053,2026-11-13,00:19:14,credit,5927.92,upi,City Fuel,Pune,success,inactive,Inactive or blocked account
+TXN000201,ACC00418,2026-12-16,13:20:19,debit,1001.83,card,Online Store,Bengaluru,success,blocked,Inactive or blocked account
+TXN000203,ACC00399,2026-12-21,04:15:28,debit,786.79,neft,Travel Desk,Chennai,success,blocked,Inactive or blocked account
+TXN000215,ACC00288,2026-12-14,13:52:33,credit,111.49,upi,Utility Payments,Pune,success,inactive,Inactive or blocked account
+TXN000225,ACC00415,2026-11-06,16:31:16,debit,4209.89,neft,Cafe Central,Mysuru,success,inactive,Inactive or blocked account
+TXN000237,ACC00314,2026-12-14,00:18:11,credit,845.28,imps,Online Store,Kochi,pending,blocked,Inactive or blocked account
+TXN000238,ACC00246,2026-11-17,15:53:22,debit,354.75,upi,Travel Desk,New Delhi,success,inactive,Inactive or blocked account
+TXN000243,ACC00319,2026-12-04,05:12:53,credit,1141.96,card,Travel Desk,Mysuru,success,inactive,Inactive or blocked account
+TXN000245,ACC00270,2026-10-03,18:36:36,credit,997.2,card,Online Store,Mumbai,success,inactive,Inactive or blocked account
+TXN000249,ACC00044,2026-12-05,10:08:14,debit,2470.64,upi,ATM Cash,Kochi,success,blocked,Inactive or blocked account
+TXN000256,ACC00225,2026-10-01,21:39:20,debit,1288.17,upi,Cafe Central,Mumbai,failed,inactive,Inactive or blocked account
+TXN000257,ACC00229,2026-10-01,14:05:36,debit,5546.67,upi,Utility Payments,Mumbai,success,inactive,Inactive or blocked account
+TXN000258,ACC00360,2026-12-03,06:14:13,debit,382.2,imps,Utility Payments,Mysuru,success,inactive,Inactive or blocked account
+TXN000264,ACC00053,2026-10-14,21:10:51,debit,1206.91,upi,Travel Desk,Mumbai,success,inactive,Inactive or blocked account
+TXN000265,ACC00246,2026-11-02,23:07:27,debit,750.18,card,Travel Desk,Chennai,success,inactive,Inactive or blocked account
+TXN000269,ACC00249,2026-10-19,04:03:57,credit,580.85,upi,Utility Payments,Kochi,success,inactive,Inactive or blocked account
+TXN000271,ACC00146,2026-10-05,16:34:19,credit,2686.65,imps,ATM Cash,New Delhi,success,blocked,Inactive or blocked account
+TXN000278,ACC00319,2026-12-21,06:39:09,debit,576.56,neft,Cafe Central,Chennai,success,inactive,Inactive or blocked account
+TXN000283,ACC00340,2026-11-30,22:07:25,credit,95.93,imps,Online Store,Hyderabad,success,inactive,Inactive or blocked account
+TXN000288,ACC00025,2026-10-04,09:00:18,credit,404.2,card,ATM Cash,Kochi,success,inactive,Inactive or blocked account
+TXN000291,ACC00229,2026-11-03,15:02:44,credit,1363.54,card,Online Store,Bengaluru,success,inactive,Inactive or blocked account
+TXN000298,ACC00289,2026-11-08,07:46:58,debit,852.1,neft,Travel Desk,New Delhi,success,inactive,Inactive or blocked account
+TXN000299,ACC00270,2026-10-10,23:56:08,credit,245.25,upi,Cafe Central,Bengaluru,success,inactive,Inactive or blocked account
+TXN000300,ACC00044,2026-10-05,17:04:36,debit,1229.88,imps,Cafe Central,Mumbai,success,blocked,Inactive or blocked account
+TXN000314,ACC00028,2026-11-19,00:14:33,credit,1107.94,card,Salary Payer,Chennai,success,inactive,Inactive or blocked account
+TXN000326,ACC00136,2026-12-09,17:15:21,credit,1185.27,card,Travel Desk,Mumbai,success,inactive,Inactive or blocked account
+TXN000341,ACC00206,2026-12-12,13:17:20,credit,2264.72,upi,Cafe Central,Mysuru,success,blocked,Inactive or blocked account
+TXN000347,ACC00028,2026-12-06,07:16:33,debit,2341.91,card,ATM Cash,Chennai,success,inactive,Inactive or blocked account
+TXN000368,ACC00407,2026-10-11,00:08:56,debit,675.37,imps,City Fuel,Chennai,success,inactive,Inactive or blocked account
+TXN000369,ACC00021,2026-11-08,07:26:15,debit,730.89,neft,ATM Cash,Mumbai,success,inactive,Inactive or blocked account
+TXN000370,ACC00407,2026-12-11,23:05:43,credit,9325.37,imps,ATM Cash,Bengaluru,success,inactive,Inactive or blocked account
+TXN000373,ACC00319,2026-10-27,01:06:56,debit,1553.7,imps,Travel Desk,New Delhi,success,inactive,Inactive or blocked account
+TXN000401,ACC00288,2026-11-26,07:35:41,debit,3026.82,atm,Online Store,Mysuru,success,inactive,Inactive or blocked account
+TXN000410,ACC00314,2026-11-24,13:31:12,debit,1062.87,card,Salary Payer,New Delhi,failed,blocked,Inactive or blocked account
+TXN000415,ACC00354,2026-11-23,00:14:44,debit,1376.43,atm,City Fuel,New Delhi,success,inactive,Inactive or blocked account
+TXN000419,ACC00136,2026-11-13,20:26:31,debit,1745.01,upi,ATM Cash,Pune,success,inactive,Inactive or blocked account
+TXN000424,ACC00298,2026-12-21,03:32:30,debit,1762.2,atm,Salary Payer,New Delhi,success,inactive,Inactive or blocked account
+TXN000434,ACC00418,2026-10-15,13:54:59,debit,805.84,imps,Online Store,Mumbai,success,blocked,Inactive or blocked account
+TXN000451,ACC00319,2026-10-08,19:04:37,debit,4981.69,upi,Online Store,Hyderabad,success,inactive,Inactive or blocked account
+TXN000455,ACC00143,2026-11-08,09:22:33,debit,450.45,neft,Online Store,Mysuru,success,blocked,Inactive or blocked account
+TXN000475,ACC00288,2026-10-21,23:26:55,debit,1033.98,upi,Grocery Mart,Mysuru,success,inactive,Inactive or blocked account
+TXN000478,ACC00238,2026-12-06,18:31:31,debit,1153.95,atm,Salary Payer,Bengaluru,success,inactive,Inactive or blocked account
+TXN000481,ACC00143,2026-12-21,10:40:06,debit,3380.19,card,Travel Desk,Mysuru,success,blocked,Inactive or blocked account
+TXN000492,ACC00216,2026-12-19,23:09:06,debit,313.46,imps,ATM Cash,Mumbai,success,inactive,Inactive or blocked account
+TXN000493,ACC00328,2026-10-21,20:27:51,debit,2579.29,imps,Cafe Central,Mysuru,success,inactive,Inactive or blocked account
+TXN000514,ACC00356,2026-10-05,07:13:48,debit,2141.23,upi,ATM Cash,Mumbai,failed,blocked,Inactive or blocked account
+TXN000521,ACC00209,2026-12-03,00:30:08,credit,949.8,neft,Cafe Central,Hyderabad,success,inactive,Inactive or blocked account
+TXN000523,ACC00199,2026-10-21,05:21:39,debit,2285.59,card,Travel Desk,Chennai,success,inactive,Inactive or blocked account
+TXN000524,ACC00289,2026-11-02,07:31:36,debit,1794.1,upi,ATM Cash,Hyderabad,success,inactive,Inactive or blocked account
+TXN000541,ACC00098,2026-11-25,18:16:21,credit,389.92,upi,ATM Cash,Mysuru,success,inactive,Inactive or blocked account
+TXN000546,ACC00216,2026-12-11,01:30:09,credit,874.53,imps,Utility Payments,Kochi,success,inactive,Inactive or blocked account
+TXN000548,ACC00199,2026-11-13,01:13:12,credit,1968.86,upi,ATM Cash,Hyderabad,failed,inactive,Inactive or blocked account
+TXN000551,ACC00115,2026-10-21,10:20:12,credit,1033.11,neft,Utility Payments,Kochi,success,inactive,Inactive or blocked account
+TXN000567,ACC00298,2026-11-18,01:29:01,debit,693.21,imps,City Fuel,Mumbai,success,inactive,Inactive or blocked account
+TXN000572,ACC00418,2026-10-20,16:48:26,debit,431.26,card,Online Store,Kochi,success,blocked,Inactive or blocked account
+TXN000573,ACC00356,2026-12-12,17:42:52,credit,1275.87,upi,Grocery Mart,Chennai,failed,blocked,Inactive or blocked account
+TXN000576,ACC00010,2026-12-13,19:22:43,debit,1992.78,neft,Grocery Mart,Bengaluru,success,inactive,Inactive or blocked account
+TXN000583,ACC00354,2026-10-09,18:32:56,credit,4311.09,upi,Cafe Central,Pune,success,inactive,Inactive or blocked account
+TXN000586,ACC00216,2026-11-29,23:13:15,credit,2190.32,imps,Travel Desk,Mysuru,success,inactive,Inactive or blocked account
+TXN000589,ACC00394,2026-11-07,04:01:51,credit,1823.21,neft,City Fuel,Mysuru,success,inactive,Inactive or blocked account
+TXN000596,ACC00272,2026-10-31,08:28:15,debit,490.91,upi,Utility Payments,Kochi,success,inactive,Inactive or blocked account
+TXN000607,ACC00053,2026-11-20,01:48:45,debit,1310.73,upi,ATM Cash,Mysuru,success,inactive,Inactive or blocked account
+TXN000609,ACC00091,2026-11-10,20:16:55,debit,901.31,neft,Utility Payments,New Delhi,success,inactive,Inactive or blocked account
+TXN000617,ACC00199,2026-11-10,18:38:24,debit,5279.96,upi,Cafe Central,Kochi,success,inactive,Inactive or blocked account
+TXN000621,ACC00047,2026-10-05,03:27:39,debit,388.84,atm,Online Store,New Delhi,success,inactive,Inactive or blocked account
+TXN000628,ACC00300,2026-12-05,20:37:46,debit,990.05,upi,City Fuel,Hyderabad,success,inactive,Inactive or blocked account
+TXN000633,ACC00091,2026-11-22,14:36:28,debit,1594.69,upi,City Fuel,Mysuru,success,inactive,Inactive or blocked account
+TXN000637,ACC00300,2026-12-20,00:45:47,debit,1380.18,card,Online Store,Bengaluru,success,inactive,Inactive or blocked account
+TXN000648,ACC00354,2026-11-05,01:00:28,debit,3755.35,upi,Salary Payer,Mysuru,success,inactive,Inactive or blocked account
+TXN000654,ACC00248,2026-12-09,04:09:06,debit,1813.93,upi,Travel Desk,New Delhi,success,blocked,Inactive or blocked account
+TXN000655,ACC00136,2026-12-06,02:34:59,debit,978.14,atm,City Fuel,Kochi,success,inactive,Inactive or blocked account
+TXN000657,ACC00225,2026-10-13,22:08:01,credit,1012.46,upi,Utility Payments,Mumbai,success,inactive,Inactive or blocked account
+TXN000658,ACC00356,2026-12-06,10:21:43,credit,2501.07,upi,Salary Payer,Pune,success,blocked,Inactive or blocked account
+TXN000666,ACC00354,2026-12-17,14:44:18,debit,797.85,atm,Travel Desk,Kochi,success,inactive,Inactive or blocked account
+TXN000679,ACC00347,2026-12-10,20:10:20,debit,2036.87,imps,City Fuel,Pune,success,inactive,Inactive or blocked account
+TXN000690,ACC00057,2026-10-27,14:49:10,debit,1957.88,neft,Utility Payments,New Delhi,success,inactive,Inactive or blocked account
+TXN000698,ACC00115,2026-10-05,09:20:18,credit,688.7,neft,Online Store,New Delhi,success,inactive,Inactive or blocked account
+TXN000703,ACC00272,2026-10-06,03:37:57,credit,2876.67,imps,Salary Payer,Hyderabad,success,inactive,Inactive or blocked account
+TXN000716,ACC00314,2026-10-20,00:40:05,credit,355.96,upi,City Fuel,Mumbai,success,blocked,Inactive or blocked account
+TXN000725,ACC00307,2026-11-15,01:25:33,debit,868.01,card,Travel Desk,Pune,success,inactive,Inactive or blocked account
+TXN000733,ACC00270,2026-11-23,21:23:30,credit,1329.72,imps,Travel Desk,Bengaluru,success,inactive,Inactive or blocked account
+TXN000761,ACC00199,2026-12-12,22:17:32,debit,5800.91,imps,Online Store,New Delhi,success,inactive,Inactive or blocked account
+TXN000772,ACC00146,2026-10-05,17:35:54,debit,386.17,upi,Online Store,Bengaluru,success,blocked,Inactive or blocked account
+TXN000782,ACC00270,2026-12-06,11:33:47,debit,3323.57,upi,Travel Desk,Chennai,success,inactive,Inactive or blocked account
+TXN000796,ACC00209,2026-10-05,00:24:54,debit,1529.09,imps,ATM Cash,Mysuru,success,inactive,Inactive or blocked account
+TXN000816,ACC00225,2026-12-21,12:55:07,debit,5235.82,atm,Online Store,Kochi,success,inactive,Inactive or blocked account
+TXN000820,ACC00407,2026-10-08,14:01:44,credit,4894.03,upi,Utility Payments,Mumbai,success,inactive,Inactive or blocked account
+TXN000829,ACC00006,2026-10-26,00:44:20,credit,1685.8,upi,Salary Payer,Pune,success,blocked,Inactive or blocked account
+TXN000833,ACC00057,2026-11-03,06:44:58,debit,1782.58,upi,Salary Payer,Pune,success,inactive,Inactive or blocked account
+TXN000847,ACC00225,2026-11-15,11:30:57,debit,5444.47,upi,ATM Cash,Mumbai,success,inactive,Inactive or blocked account
+TXN000851,ACC00272,2026-11-27,12:19:25,debit,9357.72,upi,Salary Payer,Hyderabad,pending,inactive,Inactive or blocked account
+TXN000854,ACC00289,2026-11-08,11:07:48,debit,966.48,upi,ATM Cash,Mysuru,success,inactive,Inactive or blocked account
+TXN000865,ACC00394,2026-12-02,14:31:48,credit,9452.18,neft,Grocery Mart,Kochi,success,inactive,Inactive or blocked account
+TXN000902,ACC00025,2026-12-04,14:26:08,debit,997.49,upi,Online Store,Kochi,pending,inactive,Inactive or blocked account
+TXN000907,ACC00216,2026-11-29,04:43:53,credit,1471.21,atm,Travel Desk,New Delhi,success,inactive,Inactive or blocked account
+TXN000910,ACC00399,2026-10-18,11:06:50,debit,1678.27,imps,Salary Payer,New Delhi,success,blocked,Inactive or blocked account
+TXN000923,ACC00332,2026-12-02,03:29:22,debit,7505.28,upi,Cafe Central,Chennai,success,blocked,Inactive or blocked account
+TXN000933,ACC00021,2026-10-24,00:57:18,credit,739.97,upi,Travel Desk,Kochi,success,inactive,Inactive or blocked account
+TXN000936,ACC00053,2026-10-01,13:48:49,debit,773.06,imps,Grocery Mart,Pune,success,inactive,Inactive or blocked account
+TXN000940,ACC00418,2026-11-25,21:33:06,debit,1372.19,imps,Utility Payments,Bengaluru,success,blocked,Inactive or blocked account
+TXN000950,ACC00179,2026-10-18,23:39:10,debit,199.79,upi,City Fuel,Pune,success,inactive,Inactive or blocked account
+TXN000956,ACC00328,2026-10-10,15:22:32,debit,450.8,imps,ATM Cash,Bengaluru,success,inactive,Inactive or blocked account
+TXN000969,ACC00183,2026-11-25,10:46:37,credit,1017.68,upi,City Fuel,Mysuru,success,blocked,Inactive or blocked account
+TXN000974,ACC00229,2026-12-03,12:51:52,debit,1811.21,imps,Grocery Mart,Mysuru,success,inactive,Inactive or blocked account
+TXN000983,ACC00394,2026-12-21,13:40:46,credit,468.63,neft,ATM Cash,Chennai,pending,inactive,Inactive or blocked account
+TXN000984,ACC00057,2026-11-22,07:36:39,debit,10806.76,upi,Utility Payments,Hyderabad,success,inactive,Inactive or blocked account
+TXN000988,ACC00340,2026-10-09,08:55:02,debit,1333.55,upi,Grocery Mart,Mysuru,success,inactive,Inactive or blocked account
+TXN001007,ACC00010,2026-12-15,01:50:29,credit,3455.94,neft,Online Store,Hyderabad,success,inactive,Inactive or blocked account
+TXN001009,ACC00249,2026-11-24,18:56:50,debit,1518.27,card,Salary Payer,Chennai,success,inactive,Inactive or blocked account
+TXN001015,ACC00179,2026-10-03,04:24:12,debit,6847.62,imps,Cafe Central,Chennai,success,inactive,Inactive or blocked account
+TXN001016,ACC00006,2026-10-11,23:52:26,credit,676.0,atm,Utility Payments,Kochi,success,blocked,Inactive or blocked account
+TXN001030,ACC00360,2026-12-15,21:30:06,credit,391.73,upi,City Fuel,New Delhi,success,inactive,Inactive or blocked account
+TXN001041,ACC00289,2026-11-16,23:41:55,debit,2034.29,neft,Travel Desk,Chennai,success,inactive,Inactive or blocked account
+TXN001050,ACC00307,2026-10-14,01:26:34,credit,70.08,imps,Travel Desk,Hyderabad,success,inactive,Inactive or blocked account
+TXN001051,ACC00288,2026-10-09,09:38:48,credit,874.36,card,Utility Payments,Bengaluru,success,inactive,Inactive or blocked account
+TXN001052,ACC00028,2026-12-16,08:23:52,credit,313.17,neft,City Fuel,Pune,success,inactive,Inactive or blocked account
+TXN001064,ACC00028,2026-11-29,05:25:43,debit,470.01,upi,City Fuel,Chennai,success,inactive,Inactive or blocked account
+TXN001067,ACC00010,2026-10-14,11:14:31,credit,774.24,imps,Salary Payer,Pune,success,inactive,Inactive or blocked account
+TXN001071,ACC00225,2026-12-09,07:48:05,debit,870.42,upi,Grocery Mart,Mysuru,success,inactive,Inactive or blocked account
+TXN001073,ACC00314,2026-10-07,08:28:47,credit,309.82,neft,City Fuel,Chennai,success,blocked,Inactive or blocked account
+TXN001082,ACC00407,2026-10-21,06:03:36,debit,751.73,atm,City Fuel,Chennai,pending,inactive,Inactive or blocked account
+TXN001089,ACC00394,2026-10-02,05:27:46,debit,4171.97,neft,Salary Payer,Chennai,failed,inactive,Inactive or blocked account
+TXN001103,ACC00199,2026-11-14,17:02:38,debit,370.23,neft,Salary Payer,Mysuru,success,inactive,Inactive or blocked account
+TXN001110,ACC00001,2026-10-19,14:23:58,debit,2671.59,atm,ATM Cash,Bengaluru,success,blocked,Inactive or blocked account
+TXN001116,ACC00289,2026-10-20,04:59:11,debit,263.33,neft,City Fuel,Chennai,success,inactive,Inactive or blocked account
+TXN001119,ACC00415,2026-10-13,05:25:02,credit,142.74,neft,Travel Desk,Mumbai,success,inactive,Inactive or blocked account
+TXN001120,ACC00028,2026-10-26,11:28:48,credit,4954.4,card,Salary Payer,Bengaluru,success,inactive,Inactive or blocked account
+TXN001127,ACC00399,2026-11-29,12:59:32,debit,602.66,upi,Travel Desk,New Delhi,success,blocked,Inactive or blocked account
+TXN001128,ACC00225,2026-12-14,13:21:42,debit,2874.97,atm,Cafe Central,New Delhi,success,inactive,Inactive or blocked account
+TXN001131,ACC00044,2026-10-25,09:50:10,debit,4083.39,neft,Utility Payments,Hyderabad,success,blocked,Inactive or blocked account
+TXN001134,ACC00270,2026-10-09,07:02:40,debit,5004.39,atm,Online Store,New Delhi,success,inactive,Inactive or blocked account
+TXN001143,ACC00115,2026-12-01,18:02:12,debit,1209.93,imps,Grocery Mart,Mysuru,success,inactive,Inactive or blocked account
+TXN001150,ACC00187,2026-12-16,18:51:39,debit,2248.39,upi,ATM Cash,Bengaluru,success,inactive,Inactive or blocked account
+TXN001199,ACC00118,2026-11-27,03:03:29,debit,389.24,card,Online Store,Pune,failed,blocked,Inactive or blocked account
+TXN001208,ACC00146,2026-10-25,21:06:54,debit,381.03,neft,Online Store,Chennai,success,blocked,Inactive or blocked account
+TXN001214,ACC00179,2026-10-29,20:16:42,debit,165.42,imps,Online Store,Hyderabad,failed,inactive,Inactive or blocked account
+TXN001220,ACC00179,2026-11-22,03:56:02,credit,1039.74,upi,Salary Payer,Kochi,success,inactive,Inactive or blocked account
+TXN001225,ACC00249,2026-12-19,17:45:11,credit,1925.52,atm,Online Store,Pune,success,inactive,Inactive or blocked account
+TXN001229,ACC00418,2026-10-31,20:32:52,debit,293.91,card,Online Store,Chennai,success,blocked,Inactive or blocked account
+TXN001231,ACC00010,2026-10-27,14:47:26,credit,3110.54,neft,Salary Payer,Bengaluru,success,inactive,Inactive or blocked account
+TXN001239,ACC00288,2026-10-18,03:10:18,credit,1182.69,upi,Grocery Mart,New Delhi,success,inactive,Inactive or blocked account
+TXN001243,ACC00010,2026-11-22,23:48:13,credit,725.64,atm,Salary Payer,Bengaluru,success,inactive,Inactive or blocked account
+TXN001247,ACC00298,2026-11-27,13:58:36,credit,2100.18,card,ATM Cash,Pune,success,inactive,Inactive or blocked account
+TXN001251,ACC00021,2026-10-24,12:58:37,debit,314.32,imps,Travel Desk,Kochi,success,inactive,Inactive or blocked account
+TXN001253,ACC00091,2026-10-20,12:22:17,debit,545.4,atm,Salary Payer,Pune,success,inactive,Inactive or blocked account
+TXN001263,ACC00199,2026-12-08,06:49:24,credit,679.9,imps,Salary Payer,Chennai,success,inactive,Inactive or blocked account
+TXN001264,ACC00332,2026-10-02,18:50:20,credit,1014.05,atm,Grocery Mart,New Delhi,success,blocked,Inactive or blocked account
+TXN001270,ACC00416,2026-12-11,14:44:49,debit,2951.43,upi,Grocery Mart,Chennai,failed,inactive,Inactive or blocked account
+TXN001290,ACC00356,2026-12-01,22:15:19,debit,2143.45,upi,Cafe Central,Mysuru,success,blocked,Inactive or blocked account
+TXN001293,ACC00206,2026-12-03,06:03:39,credit,405.57,neft,Travel Desk,New Delhi,success,blocked,Inactive or blocked account
+TXN001304,ACC00225,2026-12-08,15:42:50,debit,2947.89,neft,Grocery Mart,Mumbai,success,inactive,Inactive or blocked account
+TXN001305,ACC00146,2026-12-17,01:44:10,debit,293.5,upi,Travel Desk,Kochi,success,blocked,Inactive or blocked account
+TXN001311,ACC00171,2026-10-11,20:19:01,credit,4681.37,atm,Travel Desk,Hyderabad,success,blocked,Inactive or blocked account
+TXN001312,ACC00187,2026-11-29,12:27:53,debit,4672.36,imps,Grocery Mart,Mumbai,success,inactive,Inactive or blocked account
+TXN001314,ACC00091,2026-10-18,16:44:07,credit,97.37,upi,Travel Desk,New Delhi,success,inactive,Inactive or blocked account
+TXN001316,ACC00238,2026-10-09,23:40:26,debit,3723.52,imps,Cafe Central,Mumbai,failed,inactive,Inactive or blocked account
+TXN001319,ACC00238,2026-11-26,04:50:10,debit,6988.21,atm,Salary Payer,Mumbai,success,inactive,Inactive or blocked account
+TXN001330,ACC00183,2026-11-05,02:25:28,debit,153.39,upi,Online Store,Mysuru,success,blocked,Inactive or blocked account
+TXN001334,ACC00206,2026-10-02,21:12:24,credit,984.2,card,Grocery Mart,Bengaluru,success,blocked,Inactive or blocked account
+TXN001345,ACC00347,2026-10-04,19:26:45,debit,320.3,neft,City Fuel,Pune,success,inactive,Inactive or blocked account
+TXN001349,ACC00209,2026-10-28,14:24:09,debit,6283.75,card,ATM Cash,Kochi,success,inactive,Inactive or blocked account
+TXN001350,ACC00238,2026-12-11,21:50:22,credit,1285.92,card,Online Store,Bengaluru,success,inactive,Inactive or blocked account
+TXN001353,ACC00010,2026-10-12,11:28:57,credit,667.14,upi,Cafe Central,New Delhi,success,inactive,Inactive or blocked account
+TXN001364,ACC00394,2026-11-21,10:32:51,debit,2531.86,upi,Salary Payer,Hyderabad,success,inactive,Inactive or blocked account
+TXN001367,ACC00149,2026-11-22,05:19:15,debit,5043.2,neft,Cafe Central,Hyderabad,success,inactive,Inactive or blocked account
+TXN001378,ACC00150,2026-12-02,07:29:05,debit,3971.39,upi,Cafe Central,New Delhi,success,inactive,Inactive or blocked account
+TXN001383,ACC00415,2026-10-13,08:35:45,debit,224.87,upi,City Fuel,New Delhi,success,inactive,Inactive or blocked account
+TXN001385,ACC00347,2026-11-06,03:24:21,debit,433.03,card,Salary Payer,Mumbai,pending,inactive,Inactive or blocked account
+TXN001386,ACC00047,2026-10-23,18:19:41,credit,836.45,imps,ATM Cash,Hyderabad,success,inactive,Inactive or blocked account
+TXN001387,ACC00399,2026-11-29,15:16:49,debit,2333.97,neft,Grocery Mart,Mumbai,success,blocked,Inactive or blocked account
+TXN001389,ACC00300,2026-11-27,01:36:52,debit,992.68,card,Online Store,Chennai,failed,inactive,Inactive or blocked account
+TXN001430,ACC00025,2026-10-03,00:55:55,debit,8821.57,upi,Utility Payments,Pune,failed,inactive,Inactive or blocked account
+TXN001443,ACC00328,2026-11-24,10:03:00,credit,489.22,upi,Grocery Mart,Hyderabad,success,inactive,Inactive or blocked account
+TXN001446,ACC00407,2026-11-20,12:10:10,credit,1982.29,imps,City Fuel,Pune,success,inactive,Inactive or blocked account
+TXN001454,ACC00390,2026-11-22,01:36:56,debit,579.59,upi,ATM Cash,Mumbai,success,inactive,Inactive or blocked account
+TXN001455,ACC00360,2026-12-04,04:54:40,debit,924.26,neft,City Fuel,Bengaluru,success,inactive,Inactive or blocked account
+TXN001457,ACC00399,2026-10-08,10:31:34,credit,7896.16,upi,ATM Cash,Mumbai,success,blocked,Inactive or blocked account
+TXN001468,ACC00118,2026-11-15,06:50:10,debit,699.89,upi,Salary Payer,Pune,success,blocked,Inactive or blocked account
+TXN001469,ACC00183,2026-11-22,12:36:06,credit,308.93,card,Salary Payer,Mysuru,failed,blocked,Inactive or blocked account
+TXN001473,ACC00394,2026-10-14,14:27:06,debit,1155.72,imps,Travel Desk,Kochi,success,inactive,Inactive or blocked account
+TXN001479,ACC00143,2026-10-24,05:12:25,debit,1845.46,upi,Online Store,New Delhi,success,blocked,Inactive or blocked account
+TXN001481,ACC00354,2026-12-09,21:55:18,debit,308.85,upi,Travel Desk,Hyderabad,failed,inactive,Inactive or blocked account
+TXN001490,ACC00298,2026-11-05,14:02:33,credit,323.59,imps,Travel Desk,Pune,success,inactive,Inactive or blocked account
+TXN001494,ACC00356,2026-12-19,01:19:21,debit,1803.99,upi,City Fuel,Mumbai,success,blocked,Inactive or blocked account
