@@ -108,8 +108,8 @@ def main() -> int:
     # Stage 1: Dataset inspection
     inspection = stage_1_inspect_inputs(raw_dir, handover_dir, stage_01_dir, logger)
 
-    # Stage 2: Master data validation and preparation (Member 1)
-    logger.info("[Stage 2/9] Executing Member 1 Master Data Cleaning & Validation...")
+    # Stage 2: Master Data Management
+    logger.info("[Stage 2/9] Executing Master Data Management (Validation & Cleaning)...")
     m1_res = run_mission_01(raw_dir=raw_dir, output_dir=stage_01_dir, handover_dir=handover_dir)
     if len(m1_res.clean_customers) == 0 or len(m1_res.clean_accounts) == 0 or len(m1_res.clean_branches) == 0:
         raise RuntimeError("Stage 2 failed: master clean outputs are unexpectedly empty.")
@@ -127,8 +127,8 @@ def main() -> int:
         raise RuntimeError("Stage 2 verification failed: regenerated master outputs diverged from final_handover.")
     logger.info("  Handover master parity check: PASSED (exact PK & row count match)")
 
-    # Stage 3: Transaction ETL (Member 2)
-    logger.info("[Stage 3/9] Executing Member 2 Restartable Transaction ETL...")
+    # Stage 3: Transaction Processing and ETL
+    logger.info("[Stage 3/9] Executing Transaction Processing and ETL...")
     m2_res = run_mission_02(
         raw_transactions_path=raw_dir / "transactions.csv",
         clean_accounts_path=m1_res.output_paths["clean_accounts"],
@@ -146,9 +146,9 @@ def main() -> int:
         m2_res.reconciliation_passed,
     )
 
-    # Stage 4 & Stage 5: MySQL Database Creation, Data Loading & 15 SQL Investigation Queries (Member 3)
-    logger.info("[Stage 4/9] Connecting to MySQL Banking_Transaction_System & creating schema/loading data...")
-    logger.info("[Stage 5/9] Running 15 SQL investigation queries upon database verification...")
+    # Stage 4 & Stage 5: Banking Database Management & SQL Investigation and Analytics
+    logger.info("[Stage 4/9] Executing Banking Database Management (MySQL Schema & Idempotent Load)...")
+    logger.info("[Stage 5/9] Executing SQL Investigation and Analytics (15 Queries)...")
     m3_res = run_mission_03(
         branches_csv=m1_res.output_paths["clean_branches"],
         customers_csv=m1_res.output_paths["clean_customers"],
@@ -179,8 +179,8 @@ def main() -> int:
         logger.info("  MySQL Load & Verification PASSED: %s", m3_res.table_counts)
         logger.info("  Executed %d SQL investigation queries -> %s", len(m3_res.query_outputs), stage_03_dir)
 
-    # Stage 6: Seven-rule suspicious activity detection (Member 4)
-    logger.info("[Stage 6/9] Executing Member 4 Seven-Rule Suspicious Activity Detection (R01-R07)...")
+    # Stage 6: Suspicious Activity Detection
+    logger.info("[Stage 6/9] Executing Suspicious Activity Detection (Rules R01-R07)...")
     m4_res = run_mission_04(
         final_transactions_path=m2_res.output_paths["cleaned_transactions"],
         accounts_path=m1_res.output_paths["clean_accounts"],
@@ -196,8 +196,8 @@ def main() -> int:
         m4_res.r04_not_evaluable_count,
     )
 
-    # Stage 7: Risk classification verification (Member 4)
-    logger.info("[Stage 7/9] Verifying Risk Classification Breakdown (Investigation Leads Only)...")
+    # Stage 7: Risk Analysis
+    logger.info("[Stage 7/9] Verifying Risk Analysis Classification (Investigation Leads Only)...")
     for _, row in m4_res.risk_classification_report.iterrows():
         logger.info(
             "  - %-11s : %3d alerts | %2d accounts | INR %10.2f (%5.2f%%)",
@@ -208,8 +208,8 @@ def main() -> int:
             float(row["pct_of_alerts"]),
         )
 
-    # Stage 8: Dashboard data preparation (Member 5)
-    logger.info("[Stage 8/9] Preparing Power BI Star Schema & Analytical Marts (Member 5)...")
+    # Stage 8: Interactive Dashboard and Reporting (Data Marts)
+    logger.info("[Stage 8/9] Preparing Interactive Dashboard & BI Reporting Datasets...")
     m5_res = run_mission_05(
         customers_path=m1_res.output_paths["clean_customers"],
         accounts_path=m1_res.output_paths["clean_accounts"],
@@ -269,11 +269,11 @@ def main() -> int:
         "| Stage | Module | Status | Key Outcome |",
         "| :--- | :--- | :--- | :--- |",
         f"| 1 | Dataset Inspection | Passed | Verified all 4 raw CSV inputs & handover package |",
-        f"| 2 | Member 1 Master Cleaning | Passed | 320 customers, 418 clean accounts (2 invalid), 12 branches |",
-        f"| 3 | Member 2 Transaction ETL | Passed | 1,258 accepted, 3 quarantined, 227 inactive/blocked R06 review, reconciliation=`{m2_res.reconciliation_passed}` |",
-        f"| 4-5 | Member 3 MySQL & SQL Queries | {'Passed' if m3_res.connected else 'Skipped (Config Required)'} | {m3_res.message} |",
-        f"| 6-7 | Member 4 7-Rule Detection & Risk | Passed | {len(m4_res.suspicious_transactions)} alerts across {len(m4_res.account_risk_summary)} accounts (`R01`-`R07` evaluated) |",
-        f"| 8 | Member 5 Dashboard Prep | Passed | {len(m5_res.output_paths)} Power BI CSV marts generated (High-Risk Accounts: {m5_res.kpi_summary['high_risk_accounts']}) |",
+        f"| 2 | Master Data Management | Passed | 320 customers, 418 clean accounts (2 invalid), 12 branches |",
+        f"| 3 | Transaction Processing and ETL | Passed | 1,258 accepted, 3 quarantined, 227 inactive/blocked R06 review, reconciliation=`{m2_res.reconciliation_passed}` |",
+        f"| 4-5 | Banking Database & SQL Investigation | {'Passed' if m3_res.connected else 'Skipped (Config Required)'} | {m3_res.message} |",
+        f"| 6-7 | Suspicious Activity Detection & Risk Analysis | Passed | {len(m4_res.suspicious_transactions)} flagged alerts across {len(m4_res.account_risk_summary)} accounts (`R01`-`R07` evaluated) |",
+        f"| 8 | Interactive Dashboard & Reporting | Passed | {len(m5_res.output_paths)} BI CSV marts generated (High-Risk Accounts: {m5_res.kpi_summary['high_risk_accounts']}) |",
         f"| 9 | Summary & Logs | Passed | Saved `demo_execution_summary.json` & `demo/logs/demo_run.log` |",
     ]
     summary_md_path = final_dir / "DEMO_EXECUTION_REPORT.md"

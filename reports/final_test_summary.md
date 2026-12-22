@@ -1,39 +1,22 @@
 # Final Automated Test & Verification Summary
 
-## 1. Execution Command & Summary
+## 1. Executed Test Command
 
 ```powershell
-C:\Users\khamu\AppData\Local\Programs\Python\Python314\python.exe -B -m pytest -v tests/ member1_master_data/tests/
+C:\Users\khamu\AppData\Local\Programs\Python\Python314\python.exe -B -m pytest -v tests/ member1_master_data/tests/ risk_analytics/tests/
 ```
 
-| Suite / Area | Collected | Passed | Failed | Skipped | Duration |
+| Test Suite Scope | Collected | Passed | Failed | Skipped | Duration |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| `tests/` (Missions 01–05 Unit + E2E Integration) | 15 | 15 | 0 | 0 | Included |
-| `member1_master_data/tests/` (Detailed Master Data Validators) | 27 | 27 | 0 | 0 | Included |
-| **Combined Pytest Total** | **42** | **42** | **0** | **0** | **4.88s** |
+| `tests/` (Pipeline Modules 01–05, Integration & Dashboard/Excel Suite) | 20 | 20 | 0 | 0 | Included |
+| `member1_master_data/tests/` (Master Data Schema & Attribute Validators) | 27 | 27 | 0 | 0 | Included |
+| `risk_analytics/tests/` (Risk Analytics Scoring & Classification Rules) | 10 | 10 | 0 | 0 | Included |
+| **Combined Verified Pytest Total** | **57** | **57** | **0** | **0** | **14.34s** |
 
 *(1 harmless third-party deprecation warning from `anyio` regarding `_pytest.python.CallSpec2` under pytest 9.2.0.)*
 
-## 2. All 16 Verification Areas Covered
+## 2. Live Pipeline & UI Execution Verification
 
-1. Customer data cleaning (`test_01_master_data.py`, `member1_master_data/tests/`)
-2. Account data cleaning (`test_01_master_data.py`, `member1_master_data/tests/`)
-3. Branch validation (`test_01_master_data.py`, `member1_master_data/tests/`)
-4. Transaction ID duplication & conflict quarantine (`test_02_transaction_etl.py`)
-5. Missing foreign-key references (`test_01_master_data.py`, `test_02_transaction_etl.py`)
-6. Transaction amount validation (`test_02_transaction_etl.py`)
-7. Negative transaction handling — overdraft retention + reversal triage (`test_01_master_data.py`, `test_02_transaction_etl.py`)
-8. Transaction date and time validation (`test_02_transaction_etl.py`)
-9. Failed and pending statuses (`test_02_transaction_etl.py`)
-10. MySQL database constraints (`test_03_database_sql.py` — DDL inspection & mocked `pymysql`)
-11. Data loading and count reconciliation (`test_03_database_sql.py` — mocked `pymysql` + 15 SQL script checks)
-12. All seven detection rules `R01`–`R07` (`test_04_detection_rules.py`)
-13. Risk classification (`test_04_detection_rules.py`)
-14. Dashboard data generation (`test_05_dashboard_and_integration.py`)
-15. Complete pipeline integration (`test_05_dashboard_and_integration.py`, `demo/run_demo.py`)
-16. Pipeline rerun and recovery behaviour (`test_05_dashboard_and_integration.py`)
-
-## 3. Pending Live External Environment Checks
-
-- **Live MySQL Execution:** Requires `.env` with valid MySQL credentials or starting `docker compose up -d`. No SQLite fallback or fake SQL query outputs were produced.
-- **Power BI `.pbix` File Verification:** Power BI Desktop is not installed on this machine; all 14 source CSVs and DAX formulas are verified programmatically instead.
+- **End-to-End 9-Stage Demo (`python demo/run_demo.py`):** Exited `0` — Master Parity PASSED, ETL Reconciliation PASSED, **MySQL Load & Verification PASSED (`Branches=12, Customers=320, Accounts=418, Transactions=1258`) + 15 SQL Queries Executed**, Detection PASSED (`255` flagged alerts / `76` accounts), BI Prep PASSED (`14` CSV marts).
+- **Dashboard Launcher (`powershell -ExecutionPolicy Bypass -File dashboard/run_dashboard.ps1 -ValidateOnly`):** Exited `0`, passing all `6` reconciliation checks and refreshing `dashboard/Banking_Transaction_Intelligence_Dashboard.xlsx`.
+- **Streamlit Live Browser Verification (`http://localhost:8501`):** Confirmed HTTP `200`, `0` exceptions, `5` functional tabs, untruncated KPIs, and interactive filtering.

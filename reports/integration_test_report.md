@@ -1,19 +1,19 @@
-# Integration & Pipeline Recovery Test Report
+# Integration & Live End-to-End Execution Report
 
-- **Integration Test Scope:** `tests/test_05_dashboard_and_integration.py` + canonical parity checks (`test_canonical_handover_parity`, `test_canonical_etl_matches_handover_counts`, `test_canonical_detection_all_seven_rules_and_disclaimer`) + `demo/run_demo.py`.
-- **Total Integration Outcome:** **PASSED** across isolated synthetic fixtures and canonical hackathon CSV streams.
+- **Integration Coverage:** Live 9-stage orchestrator (`demo/run_demo.py`), live MySQL `Banking_Transaction_System` database seeding & 15 queries (`database/seed_or_load_data.py`), Streamlit live Chromium browser verification (`http://localhost:8501`), Excel workbook verification (`openpyxl`), and automated integration/rerun tests (`tests/test_05_dashboard_and_integration.py`, `tests/test_06_automated_dashboard.py`).
+- **Outcome:** **PASSED** across every pipeline stage and UI surface.
 
-## Verified Integration Flows
+## Verified End-to-End Results
 
-1. **Synthetic Multi-Module Chain (`test_end_to_end_pipeline_and_rerun_recovery`):**
-   - Linked `run_mission_01` -> `run_mission_02` -> `run_mission_04` -> `run_mission_05` sequentially in isolated `tmp_path` directories using `data/test_fixtures/synthetic_*.csv`.
-   - Verified `14` Power BI CSV outputs generated and headline KPI counts reconciled cleanly against filtered ETL & Detection outputs.
-2. **Restart & Rerun Recovery (`test_end_to_end_pipeline_and_rerun_recovery`):**
-   - Executed the complete Mission 01 -> 02 -> 04 -> 05 flow **twice consecutively** targeting the identical output directory.
-   - Asserted exact equality of `cleaned_transactions` length, `suspicious_transactions` length, and all 9 `kpi_summary` metrics between Run 1 and Run 2 (zero duplicate row drift).
-3. **Canonical Cross-Stage Parity (`Data/Raw/` <-> `final_handover/`):**
-   - Verified `run_mission_01` reproduces `320` customers, `418` accounts, `12` branches matching `final_handover/` primary keys 100%.
-   - Verified `run_mission_02` reproduces `1,258` final accepted transactions, `3` quarantined rows, `227` inactive/blocked rows with `reconciliation_passed=True`.
-   - Verified `run_mission_04` evaluates all 7 detection rules (`R01`-`R07`) across both accepted (`FINAL_ACCEPTED`: `28` alerts) and review (`ETL_INACTIVE_BLOCKED_REVIEW`: `227` alerts) streams -> `255` total alerts across `76` accounts.
-4. **End-to-End 9-Stage Orchestrator (`demo/run_demo.py`):**
-   - Verified execution exit code `0` for Stages 1, 2, 3, 6, 7, 8, and 9 on canonical data, while Stages 4–5 cleanly reported missing MySQL `.env` credentials without substituting SQLite or fabricating CSV outputs.
+1. **Master Data -> Transaction ETL Parity:**
+   - Verified `320` customers, `418` clean accounts (`2` invalid separated), `12` branches, and `1,258` accepted transactions (`3` quarantined, `227` inactive/blocked held cleanly, `reconciliation_passed=True`).
+2. **Live MySQL Database & 15 SQL Investigation Queries (`Stage 4-5`):**
+   - `MySQL Load & Verification PASSED`: `Branches = 12`, `Customers = 320`, `Accounts = 418`, `Transactions = 1,258` (`count_match = True` across all 4 tables in `reports/mission_03/database_verification_report.csv`).
+   - All `15` SQL query result CSVs (`01` through `15`) generated successfully inside `reports/mission_03/` and `demo/outputs/03_database/queries/`.
+3. **Suspicious Detection & Risk Classification (`Stage 6-7`):**
+   - `255` distinct flagged transactions (`286` individual rule alerts across `R01`–`R07`) across `76` unique accounts (`6` High Risk, `63` Medium Risk, `7` Low Risk; `R04 Not-Evaluable Pairs: 0`).
+4. **Interactive Dashboard & 8-Sheet Excel Workbook (`Stage 8` + `dashboard/`):**
+   - `dashboard/run_dashboard.ps1 -ValidateOnly` exited `0`, passing all `6` cross-dataset checks and writing `dashboard/Banking_Transaction_Intelligence_Dashboard.xlsx` (`212,164` bytes, `8` worksheets verified).
+   - Live Chromium browser verification confirmed all `5` Streamlit tabs, Plotly charts, untruncated KPIs, and dynamic sidebar filters rendered cleanly with `0` exceptions.
+5. **Idempotent Rerun Recovery:**
+   - Verified consecutively executing the pipeline twice in `test_end_to_end_pipeline_and_rerun_recovery` produces identical record counts and KPIs with zero duplicate growth.

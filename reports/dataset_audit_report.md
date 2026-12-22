@@ -2,7 +2,7 @@
 
 **Project:** Banking Transaction Intelligence and Data Engineering  
 **Audit Date:** 2026-12-22  
-**Sources Audited:** `Data/Raw/` (from `origin/main` PR #1 `day02/premchand`) and `final_handover/` (`final_handover.zip`, identical to `output/final_handover/`)
+**Sources Audited:** `Data/Raw/` (canonical raw inputs) and `output/final_handover/` (canonical prepared dataset baseline)
 
 ---
 

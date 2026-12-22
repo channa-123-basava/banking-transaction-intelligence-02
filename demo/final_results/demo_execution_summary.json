@@ -1,5 +1,5 @@
 {
-  "executed_utc": "2026-12-22 07:55:47 UTC",
+  "executed_utc": "2026-12-22 11:21:31 UTC",
   "dataset_inspection": {
     "raw_files": {
       "customers.csv": {
@@ -163,12 +163,17 @@
     "reconciliation_passed": true
   },
   "mission_03_mysql": {
-    "connected": false,
+    "connected": true,
     "database_name": "Banking_Transaction_System",
-    "verification_passed": false,
-    "table_counts": {},
-    "query_output_count": 0,
-    "message": "MySQL connection unavailable (root@127.0.0.1:3306): (1045, \"Access denied for user 'root'@'localhost' (using password: NO)\"). Configure .env from .env.example or start Docker Compose (`docker compose up -d`)."
+    "verification_passed": true,
+    "table_counts": {
+      "Branches": 12,
+      "Customers": 320,
+      "Accounts": 418,
+      "Transactions": 1258
+    },
+    "query_output_count": 15,
+    "message": "MySQL schema, data loading, verification, and all 15 SQL queries succeeded."
   },
   "mission_04_detection": {
     "total_alerts": 255,
