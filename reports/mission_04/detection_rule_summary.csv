@@ -1,0 +1,8 @@
+rule_id,description,rule_weight,final_accepted_alerts,inactive_blocked_stream_alerts,total_alerts,unique_accounts_flagged,evaluable_status
+R01,High-Value Transaction exceeding configured threshold,25,8,0,8,3,Evaluated
+R02,Rapid Consecutive Transactions within short minute interval,25,4,12,16,2,Evaluated
+R03,High Daily Transaction Frequency (>10 transactions in one day),30,0,12,12,1,Evaluated
+R04,Geographical Anomaly across distant locations in short interval,35,4,1,5,4,Evaluated
+R05,Repeated Failed Transactions Followed by Success,25,7,0,7,7,Evaluated
+R06,Transaction Attempted on Inactive or Blocked Account,40,0,227,227,56,Evaluated
+R07,Unusual Debit Spike compared to historical account debit mean,30,10,1,11,11,Evaluated

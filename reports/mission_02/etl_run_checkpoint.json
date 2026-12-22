@@ -1,0 +1,8 @@
+{
+  "source_file": "C:\\Users\\khamu\\OneDrive\\Desktop\\banking-transaction-intelligence-02\\Data\\Raw\\transactions.csv",
+  "source_sha256": "a5cf79718570d11fc58de016e64c4ed737f07288c3f13af8e1e06207d61e2d2b",
+  "completed_at_utc": "2026-12-22T07:43:47.667315+00:00",
+  "final_accepted_count": 1258,
+  "quarantined_count": 3,
+  "reconciliation_passed": true
+}

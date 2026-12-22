@@ -1,0 +1,4 @@
+risk_category,flagged_transaction_count,unique_accounts_affected,total_flagged_amount,pct_of_alerts,action_note
+High Risk,19,6,387545.15,7.45,"Alert indicates investigation priority, NOT proof of fraud."
+Medium Risk,223,66,500460.48,87.45,"Alert indicates investigation priority, NOT proof of fraud."
+Low Risk,13,8,577243.62,5.1,"Alert indicates investigation priority, NOT proof of fraud."

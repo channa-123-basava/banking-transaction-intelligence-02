@@ -1,0 +1,4 @@
+dataset_name,raw_records,clean_records,invalid_records,reconciliation_diff,special_review_notes
+Branch Master,12,12,0,0,All 12 branches valid
+Customer Master,320,320,0,0,2 customer rows retained with SQL NULL email/phone
+Account Master,420,418,2,0,1 negative-balance account retained for review; 2 FK rejections
