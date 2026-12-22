@@ -1,7 +1,5 @@
 # Banking Transaction Intelligence
 
-## HCLTech Hackathon - Day 02
-
 ## Project Overview
 Banking Transaction Intelligence and Data Engineering.
 
