@@ -47,7 +47,7 @@ To simplify visual validation and allow instant CSV verification outside Power B
 2. `dim_branches[branch_name]` -> `dim_accounts[branch_name]`
    - Cardinality: **One-to-Many (1:*)**
    - Cross-filter direction: **Single**
-   - Note: Branch names were standardized in Mission 01 (`branch_name` has 12 unique values matching `dim_branches`).
+   - Note: Branch names were standardized during Master Data Management (`branch_name` has 12 unique values matching `dim_branches`).
 3. `dim_accounts[account_id]` -> `fact_transactions[account_id]`
    - Cardinality: **One-to-Many (1:*)**
    - Cross-filter direction: **Single**
@@ -61,4 +61,4 @@ To simplify visual validation and allow instant CSV verification outside Power B
 
 - `dim_customers[email]` and `dim_customers[phone_number]` contain legitimate blank/NULL values (2 customers). Display as `"Not Provided"` in UI tooltips only; preserve NULLs in the data model.
 - `dim_accounts[available_balance]` uses Decimal Currency (`INR`); negative balances (e.g., `ACC00016` overdraft `-3493.85`) are intentionally retained.
-- `transaction_investigation_table[risk_category]` sets unflagged accepted transactions to `"None"` (`"Not Flagged"`) and flagged alerts to `"High Risk"`, `"Medium Risk"`, or `"Low Risk"`.
+- `transaction_investigation_table[risk_category]` sets unflagged transactions to `"Normal / Unflagged"` and flagged alerts to `"High Risk"`, `"Medium Risk"`, or `"Low Risk"`.

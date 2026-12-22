@@ -19,7 +19,7 @@ Place horizontally across the top header or in a collapsible left filter rail:
 1. **Date** (`Dim_Date[Date]` - Between/Dropdown date range slicer; `2026-10-01` to `2026-12-20`)
 2. **Branch** (`dim_branches[branch_name]` - Multi-select dropdown covering all 12 standardized branches)
 3. **Transaction Mode** (`fact_transactions[transaction_mode]` and synced `transaction_investigation_table[transaction_mode]` covering `upi`, `imps`, `card`, `neft`, `atm`)
-4. **Risk Category** (`transaction_investigation_table[risk_category]` covering `High Risk`, `Medium Risk`, `Low Risk`, `None`)
+4. **Risk Category** (`transaction_investigation_table[risk_category]` covering `High Risk`, `Medium Risk`, `Low Risk`, `Normal / Unflagged`)
 5. *(Optional Investigation Stream Toggle)*: `transaction_investigation_table[source_stream]` (`FINAL_ACCEPTED` vs `ETL_INACTIVE_BLOCKED_REVIEW`)
 
 ## 3. Recommended Page Structure
@@ -65,7 +65,7 @@ Place horizontally across the top header or in a collapsible left filter rail:
   - Stacked X-Axis Values: `final_accepted_alerts`, `inactive_blocked_stream_alerts`
   - Tooltips: `description`, `rule_weight`, `unique_accounts_flagged`, `evaluable_status`
 - **Detailed Transaction Investigation Table** (Interactive Power BI Table visual):
-  - Source: `transaction_investigation_table.csv` (filtered by Risk Category != `"None"` by default, or switchable to all `1,485` rows)
+  - Source: `transaction_investigation_table.csv` (filtered by Risk Category != `"Normal / Unflagged"` by default, or switchable to all `1,485` rows)
   - Columns: `transaction_id`, `account_id`, `customer_id`, `branch_name`, `account_status`, `transaction_date`, `transaction_type`, `transaction_amount`, `transaction_mode`, `transaction_location`, `transaction_status`, `detection_rule_id`, `risk_category`, `risk_score`, `reason_for_flagging`, `investigation_status`, `source_stream`
   - Conditional Formatting: Background pill tint on `risk_category` (`High Risk`, `Medium Risk`, `Low Risk`) and data bars on `risk_score` (`0–100`).
 
