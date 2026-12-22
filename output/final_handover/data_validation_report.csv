@@ -1,0 +1,15 @@
+Validation,Issue Count
+Duplicate customer records,0
+Duplicate account records,0
+Duplicate branch records,0
+Duplicate transaction records,2
+Invalid customer references,0
+Invalid branch references,0
+Invalid transaction account references,1
+Transactions linked to rejected accounts,1
+Invalid transaction amounts,0
+Invalid transaction dates,0
+Invalid transaction times,0
+Invalid transaction types,0
+Invalid transaction statuses,0
+Invalid transaction modes,0

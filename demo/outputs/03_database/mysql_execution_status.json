@@ -1,0 +1,13 @@
+{
+  "connected": true,
+  "database_name": "Banking_Transaction_System",
+  "verification_passed": true,
+  "table_counts": {
+    "Branches": 12,
+    "Customers": 320,
+    "Accounts": 418,
+    "Transactions": 1258
+  },
+  "query_output_count": 15,
+  "message": "MySQL schema, data loading, verification, and all 15 SQL queries succeeded."
+}

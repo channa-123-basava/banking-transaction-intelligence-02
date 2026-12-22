@@ -1,0 +1,17 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status
+SYN_T001,SYN_A001,2026-10-01,09:00:00,debit,60000.00,neft,Supplier Co,Bengaluru,success
+SYN_T002,SYN_A001,2026-10-01,09:03:00,debit,500.00,upi,Coffee Shop,Bengaluru,success
+SYN_T003,SYN_A001,2026-10-01,09:20:00,debit,1200.00,card,Airport Desk,Mumbai,success
+SYN_T004,SYN_A001,2026-10-01,10:00:00,debit,400.00,upi,Local Mart,UnknownPlanetCity,success
+SYN_T005,SYN_A002,2026-10-02,11:00:00,debit,1000.00,upi,Store One,Mumbai,failed
+SYN_T006,SYN_A002,2026-10-02,11:30:00,debit,1000.00,upi,Store Two,Mumbai,failed
+SYN_T007,SYN_A002,2026-10-02,12:00:00,debit,1200.00,upi,Store Three,Mumbai,success
+SYN_T008,SYN_A002,2026-10-03,14:00:00,debit,1500.00,card,Utility Pay,Mumbai,pending
+SYN_T009,SYN_A003,2026-10-04,08:00:00,debit,2000.00,atm,ATM Cash,Bengaluru,success
+SYN_T010,SYN_A004,2026-10-05,08:15:00,credit,3000.00,imps,Transfer In,Mumbai,success
+SYN_T011,SYN_A999,2026-10-06,10:00:00,debit,450.00,upi,Bad FK Ref,Bengaluru,success
+SYN_T012,SYN_A001,2026-10-07,10:00:00,debit,900.00,upi,Conflicting Row,Bengaluru,success
+SYN_T012,SYN_A001,2026-10-07,10:00:00,debit,1900.00,upi,Conflicting Row,Bengaluru,success
+SYN_T013,SYN_A001,2026-10-08,12:00:00,credit,-250.00,card,Refund Reversal Demo,Bengaluru,success
+SYN_T013,SYN_A001,2026-10-08,12:00:00,credit,-250.00,card,Refund Reversal Demo,Bengaluru,success
+SYN_T014,SYN_A001,2026-10-09,99:99:99,debit,200.00,upi,Bad Timestamp,Bengaluru,success

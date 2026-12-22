@@ -1,0 +1,1259 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,account_status
+TXN000001,ACC00318,2026-10-27,09:28:02,debit,275000.0,upi,Utility Payments,Chennai,failed,active
+TXN000002,ACC00104,2026-11-29,02:27:39,debit,1002.93,card,ATM Cash,Chennai,success,active
+TXN000003,ACC00259,2026-10-07,23:22:00,debit,895.11,upi,City Fuel,Hyderabad,failed,active
+TXN000004,ACC00279,2026-11-24,13:38:45,debit,3388.25,neft,City Fuel,Mysuru,success,active
+TXN000005,ACC00366,2026-11-09,19:22:32,debit,191.62,neft,Salary Payer,Kochi,success,active
+TXN000006,ACC00066,2026-10-13,14:15:41,credit,827.57,atm,Salary Payer,New Delhi,success,active
+TXN000007,ACC00310,2026-12-05,20:55:07,credit,748.63,card,Grocery Mart,New Delhi,success,active
+TXN000008,ACC00082,2026-10-12,22:22:01,debit,3165.51,imps,City Fuel,Pune,failed,active
+TXN000010,ACC00370,2026-11-29,04:21:00,debit,7303.4,imps,Travel Desk,Hyderabad,success,active
+TXN000011,ACC00027,2026-11-19,10:52:20,credit,2350.1,neft,ATM Cash,Mysuru,success,active
+TXN000012,ACC00063,2026-10-17,03:12:27,debit,804.14,upi,ATM Cash,Pune,success,active
+TXN000013,ACC00342,2026-10-08,09:51:46,debit,1540.19,imps,Utility Payments,Hyderabad,success,active
+TXN000014,ACC00008,2026-11-22,21:46:39,debit,850.59,imps,Grocery Mart,Pune,success,active
+TXN000016,ACC00211,2026-11-30,21:29:05,debit,319.83,card,Salary Payer,New Delhi,failed,active
+TXN000018,ACC00363,2026-11-16,22:26:24,debit,1911.59,neft,Cafe Central,Bengaluru,failed,active
+TXN000019,ACC00357,2026-12-08,16:31:27,debit,4128.86,upi,City Fuel,Chennai,pending,active
+TXN000020,ACC00137,2026-11-27,18:29:01,debit,134.03,upi,Utility Payments,Kochi,success,active
+TXN000034,ACC00162,2026-11-18,11:49:53,debit,550.5,neft,ATM Cash,Pune,success,active
+TXN000035,ACC00250,2026-11-14,15:41:31,debit,2985.27,upi,Salary Payer,Kochi,success,active
+TXN000036,ACC00137,2026-10-16,10:14:27,debit,651.06,card,ATM Cash,Bengaluru,success,active
+TXN000037,ACC00401,2026-11-20,05:14:49,debit,507.9,upi,City Fuel,Hyderabad,success,active
+TXN000038,ACC00302,2026-10-31,04:42:42,debit,704.58,upi,Utility Payments,Bengaluru,success,active
+TXN000039,ACC00311,2026-12-07,18:59:34,debit,3550.49,upi,Cafe Central,New Delhi,success,active
+TXN000040,ACC00302,2026-10-24,20:15:17,credit,1061.25,atm,Utility Payments,Bengaluru,success,active
+TXN000041,ACC00031,2026-12-16,14:00:00,debit,2400.0,atm,Utility Payments,Hyderabad,failed,active
+TXN000042,ACC00031,2026-12-16,14:02:00,debit,2400.0,atm,Salary Payer,Mumbai,failed,active
+TXN000043,ACC00031,2026-12-16,14:04:00,debit,2400.0,card,Salary Payer,Chennai,failed,active
+TXN000044,ACC00031,2026-12-16,14:06:00,debit,2400.0,atm,Online Store,Chennai,success,active
+TXN000045,ACC00030,2026-11-02,17:04:27,debit,4162.38,neft,Online Store,Kochi,success,active
+TXN000046,ACC00124,2026-12-14,22:12:23,credit,3415.5,card,City Fuel,Kochi,success,active
+TXN000047,ACC00242,2026-11-03,13:32:06,debit,661.4,imps,Utility Payments,Bengaluru,success,active
+TXN000049,ACC00396,2026-11-26,09:54:23,credit,336.12,upi,ATM Cash,Pune,success,active
+TXN000050,ACC00258,2026-11-16,05:10:29,debit,987.38,neft,Online Store,Chennai,success,active
+TXN000051,ACC00173,2026-11-16,19:23:53,credit,647.95,card,City Fuel,Mysuru,success,active
+TXN000052,ACC00180,2026-11-19,01:44:34,debit,810.06,neft,Grocery Mart,Hyderabad,success,active
+TXN000053,ACC00257,2026-11-01,11:18:36,credit,572.55,upi,Grocery Mart,Hyderabad,success,active
+TXN000054,ACC00333,2026-11-16,10:17:23,debit,909.51,imps,Grocery Mart,Chennai,success,active
+TXN000055,ACC00117,2026-11-10,11:18:34,debit,2063.65,imps,City Fuel,Mysuru,success,active
+TXN000057,ACC00242,2026-12-04,19:41:44,credit,187.85,card,Salary Payer,Mumbai,success,active
+TXN000058,ACC00004,2026-10-06,08:39:48,debit,574.72,imps,Travel Desk,Chennai,success,active
+TXN000059,ACC00384,2026-11-17,20:16:09,debit,265.23,imps,Cafe Central,Mysuru,success,active
+TXN000060,ACC00240,2026-10-08,13:39:17,credit,1546.98,imps,Utility Payments,Kochi,success,active
+TXN000061,ACC00042,2026-12-17,09:00:00,credit,2004.84,imps,Travel Desk,Bengaluru,success,active
+TXN000062,ACC00042,2026-12-17,09:12:00,credit,1566.42,neft,City Fuel,Mumbai,success,active
+TXN000063,ACC00285,2026-11-09,12:09:56,debit,551.47,atm,ATM Cash,New Delhi,success,active
+TXN000064,ACC00385,2026-11-01,09:03:52,credit,1551.31,imps,Salary Payer,Pune,failed,active
+TXN000065,ACC00015,2026-10-20,23:29:52,debit,757.4,neft,Cafe Central,Mysuru,success,active
+TXN000066,ACC00174,2026-10-15,03:48:49,debit,388.3,atm,Online Store,New Delhi,success,active
+TXN000067,ACC00076,2026-11-14,00:56:23,debit,2545.11,upi,Cafe Central,Bengaluru,success,active
+TXN000068,ACC00242,2026-12-16,20:51:41,debit,2746.35,imps,Travel Desk,Kochi,success,active
+TXN000069,ACC00211,2026-11-25,12:01:23,debit,3130.34,imps,City Fuel,Chennai,success,active
+TXN000070,ACC00200,2026-11-29,19:33:42,credit,659.61,upi,Cafe Central,Hyderabad,success,active
+TXN000080,ACC00231,2026-11-24,09:25:10,debit,7017.68,upi,Grocery Mart,New Delhi,success,active
+TXN000081,ACC00181,2026-10-21,17:50:47,debit,379.0,upi,City Fuel,Bengaluru,success,active
+TXN000082,ACC00234,2026-10-26,03:09:23,debit,689.81,neft,Salary Payer,Mumbai,success,active
+TXN000083,ACC00029,2026-11-12,21:53:00,credit,490.35,upi,Travel Desk,Chennai,success,active
+TXN000085,ACC00200,2026-10-03,08:33:16,debit,3399.6,imps,ATM Cash,Kochi,success,active
+TXN000086,ACC00252,2026-11-18,11:47:10,credit,5313.64,upi,Salary Payer,Chennai,success,active
+TXN000087,ACC00232,2026-10-05,12:15:42,credit,601.37,atm,Online Store,Bengaluru,failed,active
+TXN000088,ACC00181,2026-10-08,13:59:05,credit,588.16,imps,Travel Desk,Pune,pending,active
+TXN000089,ACC00124,2026-10-25,20:32:10,debit,381.03,card,Travel Desk,New Delhi,success,active
+TXN000091,ACC00050,2026-11-08,18:10:12,debit,94000.0,upi,Grocery Mart,Chennai,success,active
+TXN000092,ACC00050,2026-12-03,04:46:29,debit,94100.0,neft,Cafe Central,Kochi,success,active
+TXN000093,ACC00050,2026-12-21,00:56:13,debit,94200.0,atm,Salary Payer,Pune,pending,active
+TXN000094,ACC00050,2026-10-03,17:31:50,debit,94300.0,imps,Salary Payer,New Delhi,success,active
+TXN000095,ACC00050,2026-10-09,01:34:52,debit,94400.0,neft,City Fuel,Chennai,success,active
+TXN000096,ACC00050,2026-11-03,19:54:52,debit,94500.0,upi,Utility Payments,Mysuru,success,active
+TXN000097,ACC00389,2026-11-11,16:31:40,debit,153.52,imps,Salary Payer,Hyderabad,success,active
+TXN000098,ACC00274,2026-11-16,12:26:39,debit,878.92,neft,Grocery Mart,Mysuru,success,active
+TXN000099,ACC00184,2026-12-01,22:36:06,debit,6113.75,upi,ATM Cash,Pune,success,active
+TXN000100,ACC00264,2026-11-18,07:01:04,debit,975.05,neft,Online Store,New Delhi,success,active
+TXN000114,ACC00131,2026-11-28,19:05:00,debit,666.1,neft,Salary Payer,Hyderabad,success,active
+TXN000117,ACC00069,2026-12-09,08:32:40,debit,1881.28,upi,Travel Desk,Pune,success,active
+TXN000118,ACC00259,2026-12-01,18:20:59,credit,102.66,neft,Grocery Mart,Kochi,success,active
+TXN000120,ACC00005,2026-11-06,14:36:07,debit,2847.63,card,City Fuel,Pune,success,active
+TXN000121,ACC00369,2026-10-23,05:38:19,debit,2258.14,upi,Cafe Central,New Delhi,success,active
+TXN000122,ACC00256,2026-11-16,17:47:11,debit,330.82,upi,Online Store,Mumbai,success,active
+TXN000123,ACC00144,2026-12-14,03:01:02,credit,376.28,upi,ATM Cash,Mysuru,success,active
+TXN000124,ACC00309,2026-10-17,20:12:41,debit,608.7,card,Utility Payments,Mumbai,success,active
+TXN000125,ACC00260,2026-11-04,00:26:01,debit,1460.04,upi,Online Store,Chennai,success,active
+TXN000126,ACC00323,2026-11-09,13:31:16,debit,158.87,upi,Utility Payments,Mumbai,success,active
+TXN000127,ACC00035,2026-12-02,14:15:26,debit,1196.05,neft,Travel Desk,Kochi,success,active
+TXN000130,ACC00128,2026-12-12,22:58:58,credit,2049.44,imps,Grocery Mart,Mumbai,success,active
+TXN000131,ACC00101,2026-12-16,17:03:27,credit,1515.84,upi,ATM Cash,Mysuru,success,active
+TXN000132,ACC00177,2026-10-21,05:49:48,debit,705.1,upi,ATM Cash,Hyderabad,success,active
+TXN000133,ACC00305,2026-11-12,17:07:13,debit,174.83,upi,Cafe Central,Mumbai,success,active
+TXN000134,ACC00076,2026-12-10,10:32:27,debit,1384.94,upi,Grocery Mart,New Delhi,success,active
+TXN000135,ACC00409,2026-10-17,19:45:41,debit,467.28,card,Salary Payer,New Delhi,success,active
+TXN000136,ACC00177,2026-10-29,15:57:38,credit,679.7,neft,Salary Payer,Chennai,success,active
+TXN000137,ACC00064,2026-11-10,06:31:22,credit,1956.91,imps,Travel Desk,Pune,success,active
+TXN000138,ACC00030,2026-11-20,01:11:47,debit,5000.7,upi,Travel Desk,Mysuru,failed,active
+TXN000139,ACC00361,2026-11-01,10:32:26,credit,1166.71,imps,Online Store,Mysuru,success,active
+TXN000140,ACC00048,2026-12-02,05:45:12,debit,2109.2,card,ATM Cash,Kochi,success,active
+TXN000141,ACC00176,2026-10-31,14:53:13,debit,285.87,upi,Utility Payments,Bengaluru,success,active
+TXN000142,ACC00281,2026-11-18,01:04:46,debit,1549.25,card,Cafe Central,Pune,success,active
+TXN000144,ACC00111,2026-10-23,10:18:48,debit,4143.22,imps,ATM Cash,Hyderabad,success,active
+TXN000145,ACC00046,2026-11-03,07:32:45,debit,705.95,upi,Travel Desk,Kochi,success,active
+TXN000146,ACC00299,2026-10-23,22:27:39,credit,951.81,imps,ATM Cash,Pune,success,active
+TXN000149,ACC00077,2026-11-26,12:12:19,credit,399.88,card,Grocery Mart,Kochi,success,active
+TXN000150,ACC00237,2026-11-12,02:24:24,debit,15547.16,atm,Travel Desk,New Delhi,success,active
+TXN000151,ACC00071,2026-12-08,02:50:24,debit,412.16,card,Salary Payer,Kochi,success,active
+TXN000152,ACC00165,2026-11-23,13:17:55,credit,1136.04,card,Utility Payments,New Delhi,success,active
+TXN000154,ACC00335,2026-12-13,10:01:01,debit,1583.86,upi,Cafe Central,Mysuru,success,active
+TXN000155,ACC00265,2026-11-05,05:55:07,debit,1002.5,upi,Salary Payer,Hyderabad,failed,active
+TXN000156,ACC00330,2026-12-12,05:07:16,debit,1007.51,upi,Salary Payer,Pune,success,active
+TXN000157,ACC00023,2026-10-12,09:19:31,debit,958.21,upi,Grocery Mart,Mumbai,success,active
+TXN000158,ACC00158,2026-11-14,00:07:09,debit,397.05,card,Grocery Mart,New Delhi,success,active
+TXN000159,ACC00113,2026-10-16,02:18:32,debit,10406.85,upi,City Fuel,Pune,success,active
+TXN000160,ACC00262,2026-10-26,07:28:32,credit,972.64,imps,Cafe Central,Pune,success,active
+TXN000161,ACC00346,2026-10-28,05:24:01,credit,2201.58,neft,Salary Payer,Chennai,success,active
+TXN000162,ACC00096,2026-11-10,22:23:06,debit,867.27,neft,ATM Cash,New Delhi,success,active
+TXN000163,ACC00324,2026-11-27,03:11:08,debit,850.0,upi,City Fuel,Bengaluru,failed,active
+TXN000164,ACC00244,2026-12-12,23:34:37,credit,768.59,neft,ATM Cash,Pune,success,active
+TXN000166,ACC00035,2026-11-30,02:23:58,debit,1032.13,neft,Online Store,Kochi,success,active
+TXN000167,ACC00417,2026-11-03,04:52:37,debit,806.73,upi,Salary Payer,Pune,success,active
+TXN000170,ACC00077,2026-11-05,23:28:22,debit,680.52,neft,City Fuel,Chennai,success,active
+TXN000171,ACC00414,2026-11-24,15:17:58,debit,493.52,atm,Utility Payments,Pune,success,active
+TXN000172,ACC00372,2026-11-18,01:24:55,credit,5128.3,upi,Cafe Central,Hyderabad,success,active
+TXN000173,ACC00056,2026-11-02,13:36:42,debit,508.06,imps,Cafe Central,Chennai,success,active
+TXN000175,ACC00309,2026-10-13,16:07:27,debit,3197.62,card,Online Store,Hyderabad,success,active
+TXN000177,ACC00080,2026-10-21,20:52:02,debit,305.88,upi,Salary Payer,Kochi,success,active
+TXN000178,ACC00152,2026-10-23,17:46:59,debit,309.77,upi,Online Store,Hyderabad,success,active
+TXN000179,ACC00155,2026-11-15,00:52:09,credit,2863.4,upi,City Fuel,Mysuru,success,active
+TXN000180,ACC00122,2026-10-10,16:36:03,debit,343.58,card,Online Store,Pune,success,active
+TXN000181,ACC00404,2026-10-14,14:15:41,credit,1793.68,neft,ATM Cash,Mysuru,success,active
+TXN000182,ACC00086,2026-11-03,14:28:21,debit,1358.79,upi,Salary Payer,Pune,failed,active
+TXN000183,ACC00297,2026-10-29,16:30:35,debit,1767.17,neft,Cafe Central,Bengaluru,success,active
+TXN000184,ACC00383,2026-11-17,04:54:33,credit,1942.22,upi,ATM Cash,Kochi,success,active
+TXN000185,ACC00334,2026-11-28,21:55:40,debit,476.43,neft,Grocery Mart,Kochi,success,active
+TXN000186,ACC00336,2026-12-04,11:44:19,debit,456.9,neft,Cafe Central,Mysuru,success,active
+TXN000187,ACC00067,2026-11-28,02:54:14,credit,2477.31,upi,Salary Payer,Bengaluru,success,active
+TXN000188,ACC00056,2026-11-23,00:09:59,debit,645.91,imps,Utility Payments,Kochi,success,active
+TXN000189,ACC00329,2026-12-08,05:07:48,debit,77.47,upi,Travel Desk,Hyderabad,success,active
+TXN000191,ACC00312,2026-12-01,10:07:19,credit,429.98,neft,Travel Desk,Mysuru,success,active
+TXN000192,ACC00176,2026-11-14,19:01:57,debit,1933.59,card,Salary Payer,Chennai,success,active
+TXN000193,ACC00220,2026-11-23,21:55:09,credit,4879.62,atm,ATM Cash,Hyderabad,success,active
+TXN000194,ACC00007,2026-10-08,18:11:08,debit,1232.45,card,Cafe Central,Hyderabad,success,active
+TXN000195,ACC00123,2026-11-08,21:47:31,debit,3280.55,upi,Travel Desk,Hyderabad,failed,active
+TXN000196,ACC00222,2026-10-17,08:41:09,debit,1413.46,card,Utility Payments,Mumbai,success,active
+TXN000198,ACC00055,2026-11-25,21:08:47,credit,419.01,imps,Travel Desk,New Delhi,success,active
+TXN000199,ACC00019,2026-11-23,23:54:06,debit,1202.05,upi,Grocery Mart,New Delhi,success,active
+TXN000200,ACC00089,2026-11-30,14:06:15,credit,2375.97,card,ATM Cash,Chennai,success,active
+TXN000202,ACC00293,2026-12-08,06:09:34,debit,3836.13,atm,Travel Desk,New Delhi,success,active
+TXN000204,ACC00108,2026-10-17,15:15:07,credit,9598.59,neft,Utility Payments,Chennai,success,active
+TXN000205,ACC00252,2026-10-22,22:56:30,credit,10119.28,upi,Cafe Central,Mumbai,success,active
+TXN000206,ACC00375,2026-11-02,19:11:39,debit,1606.92,imps,Utility Payments,Hyderabad,success,active
+TXN000207,ACC00148,2026-11-25,17:13:42,debit,2106.12,imps,Utility Payments,Chennai,success,active
+TXN000208,ACC00277,2026-11-20,21:10:36,credit,3990.5,neft,Travel Desk,Hyderabad,success,active
+TXN000209,ACC00291,2026-12-08,06:44:05,credit,369.74,upi,Online Store,Mumbai,success,active
+TXN000210,ACC00350,2026-11-28,14:11:03,credit,326.36,card,Travel Desk,Kochi,success,active
+TXN000211,ACC00408,2026-12-01,05:29:03,debit,4257.42,upi,ATM Cash,Mysuru,success,active
+TXN000212,ACC00259,2026-12-19,13:55:09,credit,1593.98,neft,Travel Desk,New Delhi,success,active
+TXN000213,ACC00245,2026-10-17,14:36:47,credit,966.32,upi,Cafe Central,Mysuru,success,active
+TXN000214,ACC00365,2026-12-16,19:08:18,debit,1225.52,upi,Salary Payer,Mumbai,failed,active
+TXN000216,ACC00152,2026-10-05,11:49:39,credit,1001.68,upi,Utility Payments,Kochi,success,active
+TXN000217,ACC00265,2026-10-11,05:51:58,debit,570.75,neft,Online Store,Hyderabad,success,active
+TXN000218,ACC00231,2026-12-01,02:37:49,debit,3035.32,neft,City Fuel,Kochi,success,active
+TXN000219,ACC00097,2026-11-22,14:28:14,credit,3278.14,imps,Grocery Mart,Mysuru,success,active
+TXN000220,ACC00217,2026-10-24,17:04:05,debit,2157.45,imps,Utility Payments,Pune,success,active
+TXN000221,ACC00262,2026-11-02,18:39:35,credit,1799.85,upi,Travel Desk,New Delhi,success,active
+TXN000222,ACC00380,2026-11-13,02:19:04,credit,271.14,upi,Travel Desk,Kochi,success,active
+TXN000223,ACC00244,2026-12-02,18:15:17,debit,2187.78,neft,ATM Cash,Kochi,failed,active
+TXN000224,ACC00070,2026-10-27,21:29:45,debit,2274.23,imps,Online Store,Chennai,success,active
+TXN000226,ACC00243,2026-12-11,17:46:56,debit,10079.0,upi,Salary Payer,Mumbai,success,active
+TXN000227,ACC00121,2026-10-21,02:34:19,credit,223.06,imps,Grocery Mart,Bengaluru,success,active
+TXN000228,ACC00317,2026-11-05,05:23:23,debit,821.82,upi,Travel Desk,Bengaluru,pending,active
+TXN000229,ACC00162,2026-10-29,17:35:28,debit,576.94,neft,Salary Payer,New Delhi,success,active
+TXN000230,ACC00156,2026-10-10,13:10:18,credit,1440.16,upi,Travel Desk,Pune,success,active
+TXN000231,ACC00353,2026-11-04,03:23:16,debit,1228.32,imps,Grocery Mart,Bengaluru,failed,active
+TXN000232,ACC00365,2026-12-09,20:00:36,credit,959.03,atm,Travel Desk,Mumbai,success,active
+TXN000233,ACC00221,2026-11-22,09:28:47,debit,3386.68,imps,Cafe Central,Mumbai,success,active
+TXN000234,ACC00157,2026-10-31,01:22:15,debit,402.86,upi,Cafe Central,Bengaluru,success,active
+TXN000235,ACC00363,2026-11-01,05:08:59,credit,427.9,neft,City Fuel,Hyderabad,success,active
+TXN000236,ACC00073,2026-10-11,16:43:37,debit,435.19,upi,Utility Payments,Pune,success,active
+TXN000239,ACC00359,2026-10-20,22:40:45,credit,1154.51,upi,Online Store,Bengaluru,success,active
+TXN000240,ACC00177,2026-11-06,10:23:44,credit,1027.12,imps,City Fuel,Mumbai,success,active
+TXN000241,ACC00350,2026-10-18,23:10:27,debit,551.97,upi,Travel Desk,Mysuru,success,active
+TXN000242,ACC00007,2026-10-26,15:40:55,debit,2903.77,upi,City Fuel,Bengaluru,success,active
+TXN000244,ACC00030,2026-11-10,02:49:38,debit,3507.46,imps,Travel Desk,Bengaluru,success,active
+TXN000246,ACC00083,2026-12-10,11:27:37,debit,1183.0,upi,ATM Cash,Hyderabad,success,active
+TXN000247,ACC00405,2026-10-17,03:50:12,credit,690.36,neft,Salary Payer,New Delhi,success,active
+TXN000248,ACC00324,2026-11-11,06:13:35,credit,1203.46,imps,Cafe Central,Kochi,success,active
+TXN000250,ACC00375,2026-10-14,21:19:22,debit,803.25,imps,City Fuel,Kochi,success,active
+TXN000251,ACC00106,2026-10-06,10:54:24,debit,2035.33,upi,Cafe Central,Kochi,success,active
+TXN000252,ACC00230,2026-11-23,04:08:43,debit,537.67,card,Cafe Central,Hyderabad,success,active
+TXN000253,ACC00036,2026-10-06,10:19:00,debit,2589.06,neft,Cafe Central,Pune,success,active
+TXN000254,ACC00045,2026-11-13,23:04:48,debit,678.64,atm,Travel Desk,New Delhi,success,active
+TXN000255,ACC00102,2026-11-14,17:05:52,debit,2840.34,atm,Salary Payer,Chennai,success,active
+TXN000259,ACC00070,2026-10-19,02:14:39,debit,276.95,neft,Grocery Mart,Bengaluru,success,active
+TXN000260,ACC00315,2026-10-25,18:49:45,debit,654.44,neft,Cafe Central,Bengaluru,success,active
+TXN000261,ACC00003,2026-11-14,07:55:12,debit,303.5,upi,Online Store,Bengaluru,failed,active
+TXN000262,ACC00123,2026-11-08,10:44:32,debit,304.07,imps,Travel Desk,Mumbai,failed,active
+TXN000263,ACC00074,2026-12-05,22:23:52,debit,2256.46,atm,Salary Payer,Mumbai,success,active
+TXN000266,ACC00379,2026-12-13,01:15:05,debit,823.07,neft,Utility Payments,Hyderabad,success,active
+TXN000267,ACC00281,2026-10-27,09:37:15,debit,666.98,neft,Utility Payments,Pune,failed,active
+TXN000268,ACC00359,2026-10-14,04:56:57,debit,6313.02,card,Cafe Central,Bengaluru,success,active
+TXN000270,ACC00023,2026-11-27,18:17:38,debit,323.07,card,Online Store,Bengaluru,success,active
+TXN000272,ACC00346,2026-11-28,15:26:11,credit,976.76,neft,Utility Payments,Pune,success,active
+TXN000273,ACC00019,2026-10-02,22:16:18,debit,9309.34,upi,Travel Desk,Mysuru,success,active
+TXN000274,ACC00041,2026-11-25,06:22:42,debit,716.08,upi,City Fuel,New Delhi,success,active
+TXN000275,ACC00351,2026-11-18,15:00:27,debit,2824.21,atm,Utility Payments,Pune,success,active
+TXN000276,ACC00027,2026-11-08,15:09:09,credit,3576.71,upi,Cafe Central,New Delhi,success,active
+TXN000277,ACC00403,2026-12-02,16:48:16,debit,719.58,upi,Travel Desk,Bengaluru,success,active
+TXN000279,ACC00280,2026-12-15,07:48:19,debit,2543.68,imps,Grocery Mart,Pune,pending,active
+TXN000280,ACC00226,2026-12-04,10:03:11,debit,2153.59,upi,Online Store,Kochi,success,active
+TXN000281,ACC00038,2026-11-26,04:16:32,credit,295.71,imps,Travel Desk,Kochi,success,active
+TXN000282,ACC00175,2026-10-21,03:37:41,credit,392.12,card,Online Store,Pune,success,active
+TXN000284,ACC00380,2026-10-20,21:32:05,credit,2198.18,imps,City Fuel,Mysuru,failed,active
+TXN000285,ACC00188,2026-11-26,01:16:43,debit,932.78,imps,ATM Cash,Mumbai,success,active
+TXN000286,ACC00353,2026-11-11,18:34:50,credit,1030.55,upi,City Fuel,Bengaluru,success,active
+TXN000287,ACC00327,2026-11-16,01:04:46,credit,223.31,upi,Online Store,Chennai,success,active
+TXN000289,ACC00261,2026-11-18,04:27:59,credit,751.48,imps,Travel Desk,Mysuru,success,active
+TXN000290,ACC00259,2026-10-06,01:16:49,debit,618.73,imps,City Fuel,Mysuru,success,active
+TXN000292,ACC00325,2026-10-06,17:08:51,debit,2172.14,upi,Grocery Mart,Kochi,failed,active
+TXN000293,ACC00374,2026-10-25,04:20:00,credit,11726.57,upi,Utility Payments,Bengaluru,success,active
+TXN000294,ACC00232,2026-10-14,14:18:21,credit,1187.95,imps,Travel Desk,Kochi,success,active
+TXN000295,ACC00135,2026-12-06,02:23:11,credit,3697.46,upi,Online Store,Mysuru,success,active
+TXN000296,ACC00413,2026-11-09,07:02:04,debit,528.49,neft,Online Store,Hyderabad,success,active
+TXN000297,ACC00405,2026-12-09,01:46:54,credit,227.02,imps,Utility Payments,Chennai,success,active
+TXN000301,ACC00169,2026-10-06,16:13:05,credit,555.32,upi,Salary Payer,Hyderabad,success,active
+TXN000302,ACC00084,2026-10-06,04:32:04,debit,171.7,card,ATM Cash,Pune,success,active
+TXN000303,ACC00217,2026-12-05,14:17:59,debit,6877.6,upi,Cafe Central,Kochi,success,active
+TXN000304,ACC00348,2026-11-24,16:10:42,credit,708.0,card,Cafe Central,Mysuru,success,active
+TXN000305,ACC00095,2026-11-15,23:28:40,credit,235.66,atm,Cafe Central,Pune,failed,active
+TXN000306,ACC00419,2026-10-28,00:07:52,debit,2975.51,atm,City Fuel,Hyderabad,success,active
+TXN000307,ACC00055,2026-11-30,08:41:00,credit,584.87,neft,Utility Payments,Kochi,success,active
+TXN000308,ACC00042,2026-10-04,12:37:56,credit,3605.32,upi,Salary Payer,Pune,success,active
+TXN000309,ACC00410,2026-12-02,06:48:29,debit,582.08,atm,Grocery Mart,Chennai,success,active
+TXN000310,ACC00043,2026-12-07,04:01:03,credit,705.64,card,Salary Payer,Mysuru,success,active
+TXN000311,ACC00309,2026-12-21,01:56:43,debit,1711.0,imps,Cafe Central,Mysuru,success,active
+TXN000312,ACC00321,2026-10-12,20:08:08,debit,2193.42,upi,Online Store,Hyderabad,success,active
+TXN000313,ACC00139,2026-11-17,06:17:11,debit,2613.6,imps,Grocery Mart,Chennai,success,active
+TXN000315,ACC00130,2026-11-09,16:12:38,debit,2056.2,imps,Grocery Mart,Mumbai,success,active
+TXN000316,ACC00029,2026-12-02,09:15:33,debit,2554.54,atm,Cafe Central,Hyderabad,success,active
+TXN000317,ACC00283,2026-11-17,02:33:09,credit,1481.14,upi,City Fuel,Mumbai,success,active
+TXN000318,ACC00374,2026-11-16,22:32:45,debit,1050.84,card,Travel Desk,Kochi,failed,active
+TXN000319,ACC00419,2026-10-26,22:48:55,debit,285.63,atm,City Fuel,Bengaluru,success,active
+TXN000320,ACC00337,2026-11-30,15:31:55,debit,2206.52,upi,Salary Payer,Kochi,failed,active
+TXN000321,ACC00326,2026-12-09,10:05:00,credit,1264.17,imps,Cafe Central,Bengaluru,success,active
+TXN000322,ACC00371,2026-10-20,01:12:06,credit,801.42,upi,Grocery Mart,Bengaluru,success,active
+TXN000323,ACC00324,2026-12-20,02:37:21,debit,4349.28,card,ATM Cash,New Delhi,success,active
+TXN000324,ACC00274,2026-10-15,16:58:47,debit,290.66,upi,Travel Desk,Mumbai,success,active
+TXN000325,ACC00419,2026-12-19,14:40:08,debit,6273.17,imps,City Fuel,Mysuru,success,active
+TXN000327,ACC00174,2026-11-20,00:49:16,debit,1664.9,card,Salary Payer,Pune,success,active
+TXN000328,ACC00381,2026-10-07,07:50:16,credit,816.44,card,ATM Cash,New Delhi,success,active
+TXN000329,ACC00131,2026-11-14,19:02:45,credit,228.82,card,Online Store,Kochi,failed,active
+TXN000330,ACC00126,2026-10-24,16:11:08,debit,1054.04,upi,Grocery Mart,New Delhi,success,active
+TXN000331,ACC00064,2026-12-04,19:58:40,credit,1693.83,card,Utility Payments,Hyderabad,failed,active
+TXN000332,ACC00116,2026-11-08,04:17:38,credit,2383.26,card,Salary Payer,Mysuru,success,active
+TXN000333,ACC00250,2026-10-29,11:10:26,credit,994.23,neft,Cafe Central,Hyderabad,success,active
+TXN000334,ACC00373,2026-10-20,02:07:31,debit,135.3,atm,ATM Cash,Hyderabad,success,active
+TXN000335,ACC00058,2026-10-31,02:30:09,credit,259.39,upi,Salary Payer,Hyderabad,success,active
+TXN000336,ACC00286,2026-10-02,03:26:57,debit,9433.47,neft,Online Store,Hyderabad,success,active
+TXN000337,ACC00322,2026-10-20,06:14:21,debit,406.45,imps,Grocery Mart,Chennai,success,active
+TXN000338,ACC00377,2026-11-28,07:39:53,debit,5049.52,atm,Travel Desk,Mumbai,success,active
+TXN000339,ACC00316,2026-12-17,13:42:55,debit,476.24,atm,Cafe Central,New Delhi,success,active
+TXN000340,ACC00066,2026-12-04,07:07:06,debit,1009.84,neft,Cafe Central,Pune,pending,active
+TXN000342,ACC00400,2026-10-24,19:36:52,debit,533.68,card,Salary Payer,Pune,success,active
+TXN000343,ACC00382,2026-10-25,11:07:58,debit,5956.36,upi,Salary Payer,Pune,success,active
+TXN000344,ACC00258,2026-11-11,13:24:16,debit,1307.31,upi,ATM Cash,Bengaluru,success,active
+TXN000345,ACC00405,2026-12-17,11:40:02,debit,1921.48,upi,Salary Payer,Mysuru,success,active
+TXN000346,ACC00281,2026-10-23,19:05:06,credit,927.41,card,Online Store,Chennai,success,active
+TXN000348,ACC00384,2026-10-16,01:00:04,credit,5876.95,upi,Travel Desk,Mysuru,success,active
+TXN000349,ACC00071,2026-10-13,16:17:04,debit,1062.86,upi,City Fuel,Mumbai,success,active
+TXN000350,ACC00160,2026-10-02,11:50:20,credit,6834.32,atm,Cafe Central,Bengaluru,success,active
+TXN000351,ACC00101,2026-10-06,05:29:11,debit,657.47,upi,ATM Cash,Pune,success,active
+TXN000352,ACC00303,2026-12-20,18:20:57,debit,2602.16,imps,Cafe Central,Mumbai,failed,active
+TXN000353,ACC00013,2026-10-27,03:56:57,debit,1976.56,upi,Travel Desk,Bengaluru,success,active
+TXN000354,ACC00269,2026-10-26,14:10:38,credit,416.3,neft,Utility Payments,Kochi,success,active
+TXN000355,ACC00364,2026-11-26,17:34:42,debit,1500.88,atm,City Fuel,New Delhi,success,active
+TXN000356,ACC00331,2026-11-15,19:10:29,credit,1220.93,atm,City Fuel,Bengaluru,success,active
+TXN000357,ACC00129,2026-11-04,12:08:19,credit,516.36,atm,Salary Payer,Mumbai,success,active
+TXN000358,ACC00377,2026-12-18,02:38:39,debit,1733.68,upi,ATM Cash,Chennai,success,active
+TXN000359,ACC00153,2026-11-08,00:02:16,debit,1402.89,upi,Cafe Central,New Delhi,success,active
+TXN000360,ACC00286,2026-10-09,02:09:11,debit,1127.11,upi,Utility Payments,Pune,success,active
+TXN000361,ACC00213,2026-12-08,15:01:37,credit,1131.64,upi,Utility Payments,Chennai,success,active
+TXN000362,ACC00029,2026-10-12,10:02:05,debit,1107.64,card,Travel Desk,Mumbai,success,active
+TXN000363,ACC00002,2026-10-11,10:27:21,debit,839.08,upi,ATM Cash,Pune,success,active
+TXN000364,ACC00077,2026-11-20,17:43:34,credit,1393.86,upi,Travel Desk,Hyderabad,success,active
+TXN000365,ACC00393,2026-11-14,11:14:29,debit,636.56,upi,Salary Payer,Mysuru,success,active
+TXN000366,ACC00401,2026-10-01,23:22:45,debit,17271.44,imps,Salary Payer,New Delhi,success,active
+TXN000367,ACC00173,2026-12-18,11:51:28,debit,296.09,card,Cafe Central,Pune,success,active
+TXN000371,ACC00097,2026-10-28,01:55:03,credit,323.72,atm,Cafe Central,Mysuru,success,active
+TXN000372,ACC00016,2026-10-17,00:28:35,debit,1855.52,card,Grocery Mart,Bengaluru,success,active
+TXN000374,ACC00161,2026-12-06,22:31:32,debit,1691.89,upi,Salary Payer,Hyderabad,success,active
+TXN000375,ACC00123,2026-12-04,14:26:17,debit,4172.8,atm,Online Store,New Delhi,success,active
+TXN000376,ACC00320,2026-11-09,01:11:44,debit,4088.07,upi,Utility Payments,Hyderabad,success,active
+TXN000377,ACC00140,2026-12-11,02:05:05,credit,772.05,upi,Grocery Mart,Bengaluru,success,active
+TXN000378,ACC00317,2026-12-04,07:19:00,debit,1471.47,card,Travel Desk,Mysuru,success,active
+TXN000379,ACC00083,2026-12-19,10:47:42,debit,187.9,upi,City Fuel,Kochi,success,active
+TXN000380,ACC00037,2026-10-12,19:33:36,debit,1338.22,imps,Utility Payments,Bengaluru,success,active
+TXN000381,ACC00137,2026-10-17,20:55:24,credit,547.85,card,Utility Payments,Bengaluru,success,active
+TXN000382,ACC00256,2026-10-08,20:53:30,credit,1005.88,atm,Online Store,Mumbai,success,active
+TXN000383,ACC00095,2026-11-17,05:04:56,credit,224.67,upi,ATM Cash,Mysuru,pending,active
+TXN000384,ACC00061,2026-11-09,06:41:01,debit,1816.87,neft,Travel Desk,Mumbai,success,active
+TXN000385,ACC00315,2026-10-07,05:27:22,debit,222.17,imps,Salary Payer,Bengaluru,success,active
+TXN000386,ACC00208,2026-10-16,08:20:31,credit,1405.69,upi,Cafe Central,New Delhi,success,active
+TXN000387,ACC00182,2026-11-16,21:48:17,debit,355.49,upi,City Fuel,Pune,success,active
+TXN000388,ACC00101,2026-12-14,12:11:20,debit,518.2,neft,Salary Payer,New Delhi,success,active
+TXN000389,ACC00008,2026-11-30,19:22:09,credit,3845.78,card,Online Store,Hyderabad,success,active
+TXN000390,ACC00023,2026-10-16,02:41:30,debit,2181.83,upi,Travel Desk,Bengaluru,failed,active
+TXN000391,ACC00287,2026-11-06,16:49:47,debit,3824.58,upi,Utility Payments,Bengaluru,success,active
+TXN000392,ACC00034,2026-10-12,14:52:46,credit,5765.96,card,Cafe Central,New Delhi,success,active
+TXN000393,ACC00104,2026-10-28,09:53:01,debit,559.57,upi,Utility Payments,New Delhi,success,active
+TXN000394,ACC00383,2026-11-13,02:53:02,debit,5426.08,upi,Utility Payments,Hyderabad,success,active
+TXN000395,ACC00145,2026-10-02,07:12:29,credit,279.92,neft,City Fuel,Bengaluru,pending,active
+TXN000396,ACC00313,2026-10-25,08:33:33,credit,2555.75,upi,Cafe Central,Kochi,success,active
+TXN000397,ACC00145,2026-12-16,11:33:40,debit,740.01,upi,Utility Payments,Chennai,failed,active
+TXN000398,ACC00392,2026-10-15,16:51:19,credit,478.04,neft,Salary Payer,Chennai,success,active
+TXN000399,ACC00346,2026-10-15,08:16:35,debit,2240.53,imps,Utility Payments,Pune,success,active
+TXN000400,ACC00198,2026-12-10,14:07:18,debit,3118.01,neft,Travel Desk,New Delhi,failed,active
+TXN000402,ACC00174,2026-10-27,15:23:08,debit,1502.46,neft,Online Store,New Delhi,success,active
+TXN000403,ACC00397,2026-10-31,10:00:53,debit,1382.93,imps,Grocery Mart,Mysuru,success,active
+TXN000404,ACC00151,2026-11-13,00:52:51,debit,2052.61,imps,ATM Cash,New Delhi,success,active
+TXN000405,ACC00352,2026-10-01,03:21:30,debit,1642.15,imps,Grocery Mart,Kochi,success,active
+TXN000406,ACC00259,2026-11-29,10:36:00,debit,2082.57,imps,Online Store,Chennai,success,active
+TXN000407,ACC00271,2026-11-24,21:31:27,credit,1486.23,card,Travel Desk,Bengaluru,success,active
+TXN000408,ACC00148,2026-10-25,22:01:17,debit,2815.19,card,Cafe Central,New Delhi,success,active
+TXN000409,ACC00350,2026-10-12,20:28:55,credit,238.12,upi,Cafe Central,Mysuru,success,active
+TXN000411,ACC00343,2026-11-16,16:57:32,debit,303.73,card,Salary Payer,Hyderabad,success,active
+TXN000412,ACC00337,2026-12-16,22:31:26,credit,1598.31,upi,Travel Desk,Pune,success,active
+TXN000413,ACC00067,2026-10-12,06:52:08,credit,6259.97,upi,ATM Cash,Bengaluru,success,active
+TXN000414,ACC00368,2026-11-02,16:14:58,debit,754.39,neft,Utility Payments,Hyderabad,failed,active
+TXN000416,ACC00102,2026-12-10,22:51:04,debit,2582.43,imps,Online Store,Chennai,success,active
+TXN000417,ACC00413,2026-11-29,02:04:41,debit,153.28,neft,ATM Cash,Pune,success,active
+TXN000418,ACC00222,2026-11-09,15:51:04,debit,719.02,upi,Online Store,Hyderabad,success,active
+TXN000420,ACC00094,2026-11-10,21:02:52,credit,66.89,card,City Fuel,Kochi,success,active
+TXN000421,ACC00154,2026-12-06,19:24:30,debit,456.32,upi,Grocery Mart,Mysuru,success,active
+TXN000422,ACC00016,2026-10-31,06:52:30,credit,3644.08,imps,Online Store,Pune,success,active
+TXN000423,ACC00291,2026-11-29,02:47:39,debit,3304.36,upi,City Fuel,Kochi,success,active
+TXN000425,ACC00281,2026-11-14,01:28:17,credit,2928.36,neft,Utility Payments,Mysuru,success,active
+TXN000426,ACC00231,2026-11-20,05:26:37,debit,1502.83,upi,Utility Payments,New Delhi,success,active
+TXN000427,ACC00153,2026-10-06,18:42:03,credit,2112.01,imps,Utility Payments,Mumbai,success,active
+TXN000428,ACC00305,2026-10-06,20:16:51,credit,883.9,imps,Online Store,New Delhi,success,active
+TXN000429,ACC00366,2026-11-10,08:16:39,credit,1360.78,upi,Travel Desk,Hyderabad,success,active
+TXN000430,ACC00037,2026-10-09,09:20:09,credit,643.96,upi,ATM Cash,New Delhi,success,active
+TXN000431,ACC00161,2026-10-29,12:40:05,credit,4287.6,imps,City Fuel,New Delhi,success,active
+TXN000432,ACC00419,2026-12-11,21:41:55,debit,5550.03,imps,City Fuel,Mumbai,success,active
+TXN000433,ACC00363,2026-11-05,19:43:33,debit,4817.03,neft,Grocery Mart,Bengaluru,success,active
+TXN000435,ACC00077,2026-11-06,05:44:04,debit,466.95,upi,ATM Cash,New Delhi,success,active
+TXN000436,ACC00196,2026-10-13,13:59:19,credit,4345.84,upi,Travel Desk,Chennai,success,active
+TXN000437,ACC00055,2026-11-06,07:26:00,credit,2087.89,imps,Utility Payments,Kochi,success,active
+TXN000438,ACC00364,2026-11-18,14:18:15,debit,1683.42,imps,Grocery Mart,Kochi,success,active
+TXN000439,ACC00218,2026-12-02,04:02:02,debit,643.14,imps,Grocery Mart,Mumbai,success,active
+TXN000440,ACC00103,2026-12-12,08:06:52,debit,1855.04,upi,Utility Payments,Mysuru,success,active
+TXN000441,ACC00038,2026-10-13,08:01:40,credit,409.41,neft,Online Store,Kochi,success,active
+TXN000442,ACC00310,2026-11-27,18:15:19,debit,2284.87,imps,Cafe Central,Pune,success,active
+TXN000443,ACC00341,2026-12-16,19:02:41,debit,4812.09,upi,Grocery Mart,Mysuru,success,active
+TXN000444,ACC00370,2026-12-06,13:38:00,debit,6192.2,neft,City Fuel,Mysuru,success,active
+TXN000445,ACC00408,2026-10-03,00:09:59,credit,2461.49,neft,Cafe Central,Bengaluru,success,active
+TXN000446,ACC00343,2026-11-22,18:17:56,credit,304.29,upi,Online Store,Mysuru,success,active
+TXN000447,ACC00331,2026-10-17,21:01:01,debit,1476.35,upi,Online Store,Bengaluru,success,active
+TXN000448,ACC00341,2026-10-07,19:15:27,debit,10297.76,upi,City Fuel,Pune,success,active
+TXN000449,ACC00420,2026-11-08,18:20:00,debit,508.46,card,Grocery Mart,Mysuru,success,active
+TXN000450,ACC00195,2026-11-01,06:43:45,credit,1142.32,upi,Online Store,New Delhi,success,active
+TXN000452,ACC00345,2026-11-01,07:28:18,debit,2246.51,upi,Travel Desk,New Delhi,success,active
+TXN000453,ACC00049,2026-12-05,23:48:26,debit,14474.68,upi,Travel Desk,Chennai,success,active
+TXN000454,ACC00291,2026-11-11,10:47:33,debit,582.38,upi,Utility Payments,Chennai,success,active
+TXN000456,ACC00056,2026-11-26,10:48:49,credit,4122.13,upi,Utility Payments,Bengaluru,success,active
+TXN000457,ACC00072,2026-11-05,21:10:55,debit,366.55,upi,Cafe Central,Mysuru,success,active
+TXN000458,ACC00048,2026-10-25,13:17:26,debit,995.49,upi,Utility Payments,Pune,success,active
+TXN000459,ACC00378,2026-10-28,16:04:50,debit,1134.96,atm,Salary Payer,Bengaluru,success,active
+TXN000460,ACC00325,2026-12-14,13:32:41,debit,3415.19,upi,Travel Desk,Kochi,failed,active
+TXN000461,ACC00043,2026-10-17,17:13:40,debit,2240.08,neft,Utility Payments,Bengaluru,success,active
+TXN000462,ACC00263,2026-10-26,17:47:12,debit,1914.22,imps,Grocery Mart,Hyderabad,success,active
+TXN000463,ACC00278,2026-11-20,11:17:35,debit,810.43,imps,Grocery Mart,Chennai,success,active
+TXN000464,ACC00219,2026-12-21,00:57:51,credit,4084.7,upi,Salary Payer,Kochi,success,active
+TXN000465,ACC00255,2026-11-13,14:22:07,debit,67902.22,card,Utility Payments,Pune,success,active
+TXN000466,ACC00382,2026-11-16,19:13:43,debit,2419.42,imps,Online Store,New Delhi,failed,active
+TXN000467,ACC00218,2026-12-01,18:20:23,debit,1338.99,upi,Cafe Central,Bengaluru,failed,active
+TXN000468,ACC00278,2026-11-04,20:54:24,debit,331.01,atm,Travel Desk,New Delhi,failed,active
+TXN000469,ACC00240,2026-12-19,13:23:00,credit,640.67,imps,Utility Payments,New Delhi,success,active
+TXN000470,ACC00167,2026-11-20,15:58:43,debit,978.76,upi,Online Store,Hyderabad,success,active
+TXN000471,ACC00375,2026-10-03,13:44:29,debit,710.1,atm,Salary Payer,Mysuru,success,active
+TXN000472,ACC00174,2026-11-05,19:36:40,debit,1192.64,neft,Grocery Mart,Pune,success,active
+TXN000473,ACC00336,2026-11-08,06:31:57,debit,7172.55,upi,Salary Payer,New Delhi,success,active
+TXN000474,ACC00255,2026-11-19,16:07:59,debit,4218.21,card,Cafe Central,Chennai,success,active
+TXN000476,ACC00320,2026-12-13,18:54:36,credit,362.03,upi,City Fuel,Chennai,failed,active
+TXN000477,ACC00310,2026-12-09,04:04:32,credit,4616.39,upi,ATM Cash,New Delhi,success,active
+TXN000479,ACC00259,2026-11-20,20:50:06,debit,215.62,card,City Fuel,Bengaluru,success,active
+TXN000480,ACC00214,2026-11-18,09:47:30,debit,2471.13,imps,ATM Cash,Chennai,success,active
+TXN000482,ACC00306,2026-12-16,03:22:50,debit,107.14,neft,ATM Cash,Chennai,success,active
+TXN000483,ACC00370,2026-12-19,11:29:02,credit,531.36,atm,ATM Cash,Mysuru,success,active
+TXN000484,ACC00297,2026-12-20,00:01:28,debit,1085.23,atm,City Fuel,Mumbai,success,active
+TXN000485,ACC00325,2026-10-01,03:37:42,credit,2526.3,upi,ATM Cash,Bengaluru,success,active
+TXN000486,ACC00349,2026-10-25,19:36:13,debit,723.61,card,ATM Cash,Pune,success,active
+TXN000487,ACC00155,2026-11-28,14:48:09,debit,527.35,atm,Grocery Mart,Pune,success,active
+TXN000488,ACC00027,2026-10-19,07:20:53,debit,2507.82,atm,Online Store,Hyderabad,success,active
+TXN000489,ACC00142,2026-11-30,13:32:53,credit,758.75,neft,Travel Desk,Mumbai,success,active
+TXN000490,ACC00318,2026-11-06,05:08:19,debit,2084.02,imps,Travel Desk,Kochi,success,active
+TXN000491,ACC00343,2026-11-23,11:25:28,debit,398.81,upi,City Fuel,Mysuru,success,active
+TXN000494,ACC00032,2026-11-23,13:16:20,debit,1560.12,card,Cafe Central,Mysuru,success,active
+TXN000495,ACC00271,2026-10-13,12:16:17,debit,3048.65,upi,Cafe Central,Bengaluru,success,active
+TXN000496,ACC00286,2026-10-04,19:56:29,credit,711.52,upi,Salary Payer,New Delhi,failed,active
+TXN000497,ACC00214,2026-11-13,22:30:37,credit,547.24,atm,Utility Payments,Kochi,success,active
+TXN000498,ACC00301,2026-11-05,12:31:42,credit,4725.45,card,Cafe Central,Bengaluru,success,active
+TXN000499,ACC00207,2026-11-19,12:04:54,credit,264.29,card,ATM Cash,Mumbai,pending,active
+TXN000500,ACC00220,2026-12-12,04:17:58,debit,4236.36,neft,Cafe Central,Mysuru,success,active
+TXN000501,ACC00254,2026-10-27,19:47:51,credit,4539.19,upi,Travel Desk,Hyderabad,success,active
+TXN000502,ACC00334,2026-10-02,11:33:50,debit,2864.33,upi,City Fuel,Kochi,failed,active
+TXN000503,ACC00105,2026-10-19,07:10:45,credit,609.23,neft,Travel Desk,Mysuru,success,active
+TXN000504,ACC00127,2026-12-21,03:13:18,credit,535.65,upi,ATM Cash,New Delhi,success,active
+TXN000505,ACC00176,2026-12-12,10:16:19,debit,982.35,neft,Travel Desk,New Delhi,success,active
+TXN000506,ACC00085,2026-11-19,09:08:49,debit,331.94,card,Online Store,Mumbai,success,active
+TXN000507,ACC00141,2026-11-04,06:43:44,debit,463.27,atm,Utility Payments,Pune,success,active
+TXN000508,ACC00148,2026-10-13,01:02:45,debit,2309.38,upi,Grocery Mart,Pune,success,active
+TXN000509,ACC00132,2026-11-21,19:37:24,credit,2320.06,upi,Travel Desk,Mumbai,success,active
+TXN000510,ACC00173,2026-11-18,17:23:54,debit,424.29,upi,Salary Payer,Pune,success,active
+TXN000511,ACC00213,2026-12-13,19:59:23,debit,2383.02,imps,Online Store,Kochi,pending,active
+TXN000512,ACC00293,2026-10-10,11:44:46,credit,1908.94,upi,Grocery Mart,Kochi,success,active
+TXN000513,ACC00128,2026-11-01,07:26:48,debit,5485.62,upi,ATM Cash,Hyderabad,success,active
+TXN000515,ACC00202,2026-11-08,02:15:02,debit,3493.23,upi,Cafe Central,Chennai,success,active
+TXN000516,ACC00303,2026-11-08,23:34:52,debit,1952.91,imps,City Fuel,Chennai,success,active
+TXN000517,ACC00049,2026-11-30,21:18:57,debit,3229.0,neft,Travel Desk,Hyderabad,success,active
+TXN000518,ACC00074,2026-10-20,10:40:17,credit,334.58,neft,Utility Payments,Bengaluru,success,active
+TXN000519,ACC00191,2026-10-22,03:00:30,debit,1073.04,neft,ATM Cash,Kochi,success,active
+TXN000520,ACC00154,2026-12-20,05:26:56,debit,1165.63,upi,Salary Payer,Chennai,success,active
+TXN000522,ACC00067,2026-10-21,05:36:11,credit,1889.16,upi,Grocery Mart,Hyderabad,success,active
+TXN000525,ACC00306,2026-10-02,21:54:36,debit,1015.42,atm,Travel Desk,New Delhi,failed,active
+TXN000526,ACC00105,2026-11-17,16:26:21,debit,580.72,upi,Cafe Central,Mysuru,success,active
+TXN000527,ACC00145,2026-10-29,03:50:19,debit,3630.72,imps,Travel Desk,Chennai,success,active
+TXN000528,ACC00221,2026-10-24,23:30:37,debit,1719.4,upi,Salary Payer,Chennai,success,active
+TXN000529,ACC00218,2026-10-21,06:43:27,credit,437.64,card,City Fuel,Pune,success,active
+TXN000530,ACC00333,2026-10-13,20:24:40,debit,998.56,upi,City Fuel,Hyderabad,failed,active
+TXN000531,ACC00164,2026-10-28,13:46:53,credit,212.02,card,City Fuel,Kochi,success,active
+TXN000532,ACC00282,2026-10-18,16:54:38,credit,1255.6,imps,Salary Payer,Chennai,success,active
+TXN000533,ACC00372,2026-10-12,04:12:06,debit,993.88,upi,City Fuel,Pune,success,active
+TXN000534,ACC00126,2026-12-01,23:31:35,credit,682.34,upi,Utility Payments,Mumbai,success,active
+TXN000535,ACC00346,2026-12-03,09:28:35,debit,5911.18,upi,Salary Payer,Pune,success,active
+TXN000536,ACC00140,2026-10-25,01:34:49,debit,381.4,card,Utility Payments,Mumbai,success,active
+TXN000537,ACC00141,2026-10-07,05:15:48,credit,2456.25,card,Grocery Mart,Kochi,success,active
+TXN000538,ACC00275,2026-11-11,12:38:16,debit,10793.59,upi,Online Store,Mumbai,success,active
+TXN000539,ACC00262,2026-11-28,00:06:48,debit,3559.12,upi,Grocery Mart,Pune,success,active
+TXN000540,ACC00231,2026-11-23,04:26:03,credit,1174.34,upi,Utility Payments,Mysuru,success,active
+TXN000542,ACC00041,2026-10-20,09:16:14,credit,310.42,imps,Cafe Central,Mysuru,success,active
+TXN000543,ACC00382,2026-11-05,20:45:17,credit,803.08,upi,ATM Cash,Bengaluru,success,active
+TXN000544,ACC00368,2026-12-17,05:54:18,credit,609.72,upi,Grocery Mart,Kochi,failed,active
+TXN000545,ACC00373,2026-11-14,04:45:19,credit,590.2,card,Salary Payer,Mysuru,success,active
+TXN000547,ACC00372,2026-12-12,10:40:52,debit,1094.17,imps,Online Store,New Delhi,success,active
+TXN000549,ACC00032,2026-12-14,21:28:53,credit,351.5,card,City Fuel,New Delhi,success,active
+TXN000550,ACC00084,2026-10-21,16:23:14,debit,612.63,neft,Utility Payments,Mumbai,success,active
+TXN000552,ACC00159,2026-10-28,03:58:22,debit,996.76,upi,City Fuel,Hyderabad,success,active
+TXN000553,ACC00395,2026-10-09,13:52:21,credit,7603.95,card,Travel Desk,New Delhi,success,active
+TXN000554,ACC00140,2026-12-09,14:44:17,debit,1528.81,neft,Online Store,Kochi,success,active
+TXN000555,ACC00258,2026-10-04,08:55:47,debit,241.39,card,Grocery Mart,Kochi,success,active
+TXN000556,ACC00114,2026-12-04,21:22:19,debit,1841.22,imps,Utility Payments,Chennai,success,active
+TXN000557,ACC00271,2026-12-15,13:17:16,debit,2091.56,imps,Travel Desk,Kochi,success,active
+TXN000558,ACC00239,2026-12-11,01:03:44,debit,1069.42,imps,ATM Cash,Chennai,success,active
+TXN000559,ACC00064,2026-10-01,04:59:25,credit,360.18,card,ATM Cash,Mysuru,success,active
+TXN000560,ACC00195,2026-11-29,11:05:11,credit,7030.79,upi,Travel Desk,Bengaluru,success,active
+TXN000561,ACC00045,2026-12-02,02:35:20,debit,415.76,upi,Grocery Mart,Chennai,success,active
+TXN000562,ACC00374,2026-10-31,22:36:36,credit,2346.72,imps,Cafe Central,Mumbai,success,active
+TXN000563,ACC00296,2026-10-29,09:41:02,credit,1480.37,neft,Online Store,Mumbai,failed,active
+TXN000564,ACC00396,2026-10-20,14:37:05,debit,2210.14,neft,ATM Cash,New Delhi,success,active
+TXN000565,ACC00368,2026-12-04,13:14:45,credit,6679.9,imps,Salary Payer,Pune,failed,active
+TXN000566,ACC00093,2026-12-21,10:17:17,credit,2125.24,neft,Grocery Mart,Bengaluru,success,active
+TXN000568,ACC00043,2026-10-04,10:44:53,debit,3662.83,upi,Travel Desk,Mumbai,success,active
+TXN000569,ACC00404,2026-10-08,05:25:34,debit,644.77,card,Utility Payments,Mumbai,success,active
+TXN000570,ACC00330,2026-12-20,16:32:03,debit,1427.33,upi,Online Store,Pune,success,active
+TXN000571,ACC00286,2026-10-07,03:39:19,debit,332.59,neft,City Fuel,Mysuru,success,active
+TXN000574,ACC00363,2026-10-16,18:57:59,debit,1751.25,upi,City Fuel,Bengaluru,success,active
+TXN000575,ACC00043,2026-11-17,18:53:51,debit,220.88,upi,City Fuel,Chennai,failed,active
+TXN000577,ACC00404,2026-11-03,19:48:56,credit,534.09,atm,Travel Desk,New Delhi,success,active
+TXN000578,ACC00106,2026-11-18,11:09:38,credit,4357.65,upi,Salary Payer,Mumbai,success,active
+TXN000579,ACC00180,2026-11-16,12:40:51,credit,852.38,card,Travel Desk,Pune,success,active
+TXN000580,ACC00019,2026-10-13,10:43:49,credit,394.01,upi,City Fuel,Mumbai,success,active
+TXN000581,ACC00262,2026-12-03,19:51:57,credit,1307.41,neft,Online Store,Kochi,failed,active
+TXN000582,ACC00345,2026-11-19,05:33:42,debit,484.81,neft,Online Store,Kochi,success,active
+TXN000584,ACC00245,2026-10-18,21:26:34,debit,1212.61,upi,City Fuel,Mumbai,failed,active
+TXN000585,ACC00278,2026-11-24,13:54:10,debit,1041.4,card,City Fuel,Mumbai,success,active
+TXN000587,ACC00188,2026-11-08,17:57:47,debit,443.66,upi,Online Store,Kochi,success,active
+TXN000588,ACC00233,2026-12-05,10:38:12,debit,333.9,imps,Salary Payer,Hyderabad,success,active
+TXN000590,ACC00107,2026-12-05,12:00:05,debit,403.56,upi,Travel Desk,Pune,success,active
+TXN000591,ACC00198,2026-10-10,17:12:15,debit,403.42,imps,ATM Cash,Kochi,success,active
+TXN000592,ACC00253,2026-12-10,21:45:18,debit,2798.27,atm,Salary Payer,Mysuru,success,active
+TXN000593,ACC00240,2026-11-17,04:51:05,debit,2048.91,upi,Cafe Central,Kochi,success,active
+TXN000594,ACC00013,2026-12-01,12:45:27,debit,345.91,card,Travel Desk,Bengaluru,pending,active
+TXN000595,ACC00121,2026-10-13,18:37:27,credit,652.53,upi,Online Store,Chennai,success,active
+TXN000597,ACC00292,2026-10-24,06:00:55,debit,7160.39,upi,Grocery Mart,Bengaluru,success,active
+TXN000598,ACC00309,2026-10-20,03:09:59,debit,2998.93,imps,City Fuel,Bengaluru,success,active
+TXN000599,ACC00417,2026-11-09,07:24:05,debit,795.65,imps,Salary Payer,Hyderabad,success,active
+TXN000600,ACC00283,2026-10-26,05:48:03,debit,2156.4,card,Online Store,Pune,success,active
+TXN000601,ACC00244,2026-11-04,18:50:30,debit,312.25,upi,Grocery Mart,Chennai,success,active
+TXN000602,ACC00140,2026-10-19,08:13:39,credit,618.54,imps,Online Store,Chennai,success,active
+TXN000603,ACC00156,2026-10-24,15:39:56,debit,1345.96,neft,Online Store,Hyderabad,success,active
+TXN000604,ACC00348,2026-10-31,23:24:40,credit,1904.99,upi,ATM Cash,Mumbai,success,active
+TXN000605,ACC00197,2026-11-24,19:28:47,debit,1099.42,upi,Grocery Mart,Mumbai,success,active
+TXN000606,ACC00301,2026-10-30,11:29:42,debit,1553.11,imps,Grocery Mart,Kochi,success,active
+TXN000608,ACC00054,2026-10-09,23:39:05,debit,1029.08,neft,City Fuel,Bengaluru,success,active
+TXN000610,ACC00082,2026-11-04,05:21:31,credit,791.35,upi,ATM Cash,Chennai,success,active
+TXN000611,ACC00255,2026-11-26,22:11:57,credit,1528.34,card,Cafe Central,Hyderabad,success,active
+TXN000612,ACC00268,2026-11-13,03:55:20,credit,1827.7,imps,Grocery Mart,Hyderabad,success,active
+TXN000613,ACC00235,2026-11-20,16:00:13,debit,1477.87,atm,ATM Cash,New Delhi,success,active
+TXN000614,ACC00122,2026-11-26,07:00:01,credit,372.93,imps,Grocery Mart,Hyderabad,failed,active
+TXN000615,ACC00243,2026-12-07,03:06:33,debit,446.34,atm,City Fuel,Mysuru,success,active
+TXN000616,ACC00051,2026-10-10,15:32:38,credit,1806.02,imps,Grocery Mart,Pune,success,active
+TXN000618,ACC00066,2026-10-02,06:07:00,debit,1411.51,atm,ATM Cash,Mysuru,failed,active
+TXN000619,ACC00033,2026-10-23,04:04:18,debit,802.98,upi,ATM Cash,Mumbai,success,active
+TXN000620,ACC00070,2026-11-11,04:16:01,debit,1516.77,atm,City Fuel,Bengaluru,success,active
+TXN000622,ACC00201,2026-12-04,15:37:56,debit,4487.02,upi,City Fuel,Pune,success,active
+TXN000623,ACC00230,2026-10-21,19:56:34,debit,1460.59,card,Online Store,Hyderabad,success,active
+TXN000624,ACC00256,2026-12-08,03:52:33,credit,620.51,upi,City Fuel,Pune,success,active
+TXN000625,ACC00185,2026-10-19,01:43:25,credit,1025.78,upi,ATM Cash,Hyderabad,success,active
+TXN000626,ACC00075,2026-10-26,09:59:25,debit,715.49,upi,Salary Payer,Hyderabad,success,active
+TXN000627,ACC00009,2026-10-07,06:08:41,debit,4499.27,neft,Salary Payer,Mysuru,success,active
+TXN000629,ACC00413,2026-11-04,15:06:32,debit,1415.68,neft,Grocery Mart,Pune,success,active
+TXN000630,ACC00119,2026-11-15,00:32:43,debit,2151.08,imps,Grocery Mart,New Delhi,success,active
+TXN000631,ACC00086,2026-10-31,13:17:16,debit,577.8,upi,Salary Payer,Chennai,success,active
+TXN000632,ACC00131,2026-10-11,07:48:56,debit,1471.02,card,Travel Desk,Mumbai,success,active
+TXN000634,ACC00094,2026-11-04,14:47:24,debit,256.19,imps,Travel Desk,Kochi,success,active
+TXN000635,ACC00208,2026-11-16,11:17:17,debit,1560.4,upi,Cafe Central,Bengaluru,success,active
+TXN000636,ACC00330,2026-10-07,10:42:41,debit,1157.75,imps,City Fuel,Pune,success,active
+TXN000638,ACC00404,2026-11-05,06:21:40,credit,1255.93,upi,Online Store,Mumbai,success,active
+TXN000639,ACC00151,2026-12-10,15:30:39,debit,1570.53,upi,Salary Payer,Hyderabad,success,active
+TXN000640,ACC00207,2026-10-06,14:02:57,debit,4616.27,upi,City Fuel,Mysuru,success,active
+TXN000641,ACC00160,2026-12-12,12:22:43,debit,372.6,upi,City Fuel,Chennai,success,active
+TXN000642,ACC00018,2026-11-22,16:30:14,credit,860.79,card,ATM Cash,Kochi,success,active
+TXN000643,ACC00164,2026-10-07,06:31:25,debit,2360.48,neft,Online Store,Hyderabad,success,active
+TXN000644,ACC00110,2026-11-11,06:56:22,credit,1960.44,neft,Online Store,Mysuru,success,active
+TXN000645,ACC00202,2026-12-09,09:26:36,debit,1918.7,card,Salary Payer,Chennai,success,active
+TXN000646,ACC00067,2026-10-22,05:22:48,credit,19026.29,card,Travel Desk,Hyderabad,failed,active
+TXN000647,ACC00312,2026-10-12,10:40:42,credit,2239.79,imps,Cafe Central,Hyderabad,success,active
+TXN000649,ACC00404,2026-12-06,00:53:40,debit,891.52,upi,Salary Payer,New Delhi,success,active
+TXN000650,ACC00036,2026-10-01,08:13:56,credit,449.03,upi,Cafe Central,Kochi,success,active
+TXN000651,ACC00050,2026-11-15,07:16:33,debit,885.08,upi,Salary Payer,Mumbai,success,active
+TXN000652,ACC00406,2026-10-01,06:09:37,debit,2469.97,upi,Grocery Mart,Kochi,success,active
+TXN000653,ACC00357,2026-11-24,11:08:22,credit,1820.43,upi,Grocery Mart,New Delhi,success,active
+TXN000656,ACC00218,2026-11-22,09:12:00,debit,833.97,upi,ATM Cash,Mysuru,failed,active
+TXN000659,ACC00223,2026-11-12,21:28:42,debit,2809.4,atm,ATM Cash,New Delhi,success,active
+TXN000660,ACC00012,2026-12-12,11:17:58,debit,443.08,imps,Grocery Mart,New Delhi,success,active
+TXN000661,ACC00294,2026-10-19,00:34:59,credit,2597.6,imps,Online Store,Mysuru,success,active
+TXN000662,ACC00327,2026-10-08,20:49:55,debit,632.25,upi,ATM Cash,New Delhi,success,active
+TXN000663,ACC00126,2026-11-04,06:30:08,credit,1937.05,upi,Travel Desk,Mysuru,success,active
+TXN000664,ACC00049,2026-12-09,15:28:30,debit,1000.28,upi,Salary Payer,New Delhi,success,active
+TXN000665,ACC00060,2026-11-28,12:50:55,debit,5801.02,upi,Travel Desk,Mysuru,success,active
+TXN000667,ACC00188,2026-10-04,09:52:08,debit,1448.98,card,Travel Desk,Mysuru,success,active
+TXN000668,ACC00223,2026-11-14,04:25:08,credit,2222.96,upi,Cafe Central,Chennai,success,active
+TXN000669,ACC00404,2026-11-30,19:45:42,debit,505.75,upi,Online Store,Mysuru,success,active
+TXN000670,ACC00026,2026-10-20,12:06:22,credit,1126.81,imps,Cafe Central,Hyderabad,success,active
+TXN000671,ACC00087,2026-11-11,16:05:48,debit,928.36,neft,Salary Payer,Kochi,success,active
+TXN000672,ACC00350,2026-11-07,21:31:32,debit,725.01,upi,Utility Payments,Pune,pending,active
+TXN000673,ACC00227,2026-11-26,19:09:30,credit,780.77,upi,Salary Payer,Pune,success,active
+TXN000674,ACC00012,2026-10-03,11:48:51,credit,3684.96,card,ATM Cash,New Delhi,success,active
+TXN000675,ACC00296,2026-10-24,09:33:23,credit,666.11,upi,City Fuel,Mumbai,success,active
+TXN000676,ACC00059,2026-10-15,07:24:31,credit,2135.4,neft,Travel Desk,New Delhi,success,active
+TXN000677,ACC00329,2026-12-15,13:23:39,credit,1660.04,imps,Salary Payer,Bengaluru,success,active
+TXN000678,ACC00336,2026-12-03,10:29:13,debit,299.77,upi,Cafe Central,Kochi,success,active
+TXN000680,ACC00196,2026-10-23,22:03:12,debit,294.86,upi,City Fuel,Kochi,failed,active
+TXN000681,ACC00113,2026-10-26,13:14:32,debit,2271.26,upi,Salary Payer,Hyderabad,success,active
+TXN000682,ACC00371,2026-12-01,19:05:08,debit,729.83,upi,Grocery Mart,Mumbai,success,active
+TXN000683,ACC00235,2026-10-08,21:39:31,debit,1222.15,card,Utility Payments,Mumbai,success,active
+TXN000684,ACC00267,2026-12-04,14:14:30,debit,332.19,upi,Cafe Central,Chennai,success,active
+TXN000685,ACC00058,2026-11-27,00:36:29,debit,1369.75,upi,City Fuel,Pune,success,active
+TXN000686,ACC00262,2026-10-06,06:26:20,debit,3062.39,card,Salary Payer,New Delhi,success,active
+TXN000687,ACC00244,2026-10-24,15:24:29,debit,540.79,upi,Cafe Central,Kochi,success,active
+TXN000688,ACC00123,2026-12-05,02:21:04,debit,660.39,card,Grocery Mart,Mysuru,success,active
+TXN000689,ACC00323,2026-12-16,04:49:11,debit,1909.55,imps,Online Store,Pune,success,active
+TXN000691,ACC00303,2026-10-18,21:19:12,debit,106.25,imps,City Fuel,Chennai,success,active
+TXN000692,ACC00404,2026-11-30,02:52:52,debit,9094.33,imps,Travel Desk,Mysuru,success,active
+TXN000693,ACC00239,2026-12-10,07:06:25,credit,2056.07,upi,Online Store,Kochi,success,active
+TXN000694,ACC00045,2026-10-28,23:37:56,credit,2433.09,card,Cafe Central,Mysuru,success,active
+TXN000695,ACC00233,2026-12-01,17:06:04,debit,1049.91,card,Cafe Central,Pune,success,active
+TXN000696,ACC00223,2026-10-04,14:12:59,credit,189.55,card,City Fuel,Hyderabad,failed,active
+TXN000697,ACC00232,2026-10-11,22:40:06,debit,2379.68,neft,Cafe Central,Kochi,success,active
+TXN000699,ACC00263,2026-11-13,03:07:41,debit,2087.94,neft,Grocery Mart,Chennai,pending,active
+TXN000700,ACC00111,2026-12-21,06:55:20,credit,973.79,upi,Utility Payments,Mumbai,pending,active
+TXN000701,ACC00235,2026-10-28,02:25:29,debit,1537.69,atm,Cafe Central,New Delhi,success,active
+TXN000702,ACC00250,2026-11-24,03:11:25,debit,558.36,neft,Grocery Mart,Pune,success,active
+TXN000704,ACC00336,2026-11-16,03:59:31,credit,369.3,upi,ATM Cash,Chennai,failed,active
+TXN000705,ACC00371,2026-11-28,04:34:04,debit,11447.99,atm,Online Store,Pune,success,active
+TXN000706,ACC00327,2026-11-21,04:54:03,debit,11361.08,neft,Cafe Central,Chennai,success,active
+TXN000707,ACC00335,2026-11-23,03:41:29,debit,6202.45,atm,Online Store,Hyderabad,success,active
+TXN000708,ACC00365,2026-12-19,15:22:05,credit,4339.35,card,ATM Cash,Chennai,pending,active
+TXN000709,ACC00102,2026-11-18,10:03:34,debit,1113.71,imps,City Fuel,Pune,success,active
+TXN000710,ACC00124,2026-10-18,05:00:22,credit,3891.49,upi,Cafe Central,New Delhi,success,active
+TXN000711,ACC00224,2026-10-18,01:26:13,debit,1100.83,upi,Grocery Mart,Pune,success,active
+TXN000712,ACC00196,2026-10-12,11:03:59,debit,256.33,imps,Grocery Mart,Chennai,success,active
+TXN000713,ACC00295,2026-11-08,23:52:58,credit,5449.08,atm,Online Store,Kochi,success,active
+TXN000714,ACC00004,2026-11-14,10:43:04,debit,3747.43,card,City Fuel,Pune,success,active
+TXN000715,ACC00059,2026-12-08,07:00:14,debit,1174.57,upi,Utility Payments,Mumbai,success,active
+TXN000717,ACC00346,2026-12-09,10:43:20,credit,674.38,atm,City Fuel,Mumbai,success,active
+TXN000718,ACC00127,2026-10-11,04:38:42,credit,196.15,imps,Grocery Mart,Pune,success,active
+TXN000719,ACC00131,2026-10-22,08:56:51,credit,3118.42,card,Travel Desk,Kochi,success,active
+TXN000720,ACC00236,2026-11-03,05:18:32,credit,243.88,card,ATM Cash,Kochi,success,active
+TXN000721,ACC00201,2026-11-16,04:03:29,debit,1614.58,atm,City Fuel,Mysuru,failed,active
+TXN000722,ACC00072,2026-12-05,03:24:09,credit,521.29,imps,Grocery Mart,Pune,success,active
+TXN000723,ACC00211,2026-10-20,14:17:15,debit,290.99,upi,Salary Payer,Hyderabad,failed,active
+TXN000724,ACC00345,2026-12-21,04:11:55,debit,1538.18,neft,ATM Cash,Bengaluru,success,active
+TXN000726,ACC00344,2026-10-21,13:38:15,debit,2802.28,atm,City Fuel,Mysuru,success,active
+TXN000727,ACC00271,2026-12-06,10:57:05,credit,341.17,card,Online Store,Hyderabad,success,active
+TXN000728,ACC00369,2026-10-27,17:53:13,credit,568.32,upi,Grocery Mart,Kochi,success,active
+TXN000729,ACC00105,2026-12-20,04:24:18,credit,111.31,upi,Utility Payments,Kochi,success,active
+TXN000730,ACC00020,2026-11-04,21:43:47,debit,136.41,neft,City Fuel,New Delhi,success,active
+TXN000731,ACC00048,2026-10-21,22:26:39,debit,7318.73,card,Grocery Mart,Mumbai,success,active
+TXN000732,ACC00417,2026-11-27,15:36:28,debit,9736.12,upi,Cafe Central,Kochi,success,active
+TXN000734,ACC00105,2026-10-15,08:46:38,debit,531.75,upi,ATM Cash,Chennai,success,active
+TXN000735,ACC00359,2026-10-18,13:48:07,credit,899.24,imps,Salary Payer,Chennai,success,active
+TXN000736,ACC00130,2026-10-06,09:39:18,debit,2903.22,neft,Salary Payer,Kochi,success,active
+TXN000737,ACC00251,2026-12-07,20:31:22,credit,724.59,upi,Travel Desk,Pune,success,active
+TXN000738,ACC00105,2026-10-04,19:53:26,credit,1537.07,imps,City Fuel,Chennai,success,active
+TXN000739,ACC00040,2026-11-12,18:41:08,debit,1196.61,imps,Online Store,Bengaluru,pending,active
+TXN000740,ACC00113,2026-11-25,22:45:28,credit,686.21,neft,Cafe Central,Pune,success,active
+TXN000741,ACC00096,2026-11-12,06:39:14,debit,716.09,upi,Salary Payer,Pune,success,active
+TXN000742,ACC00233,2026-10-29,06:20:22,debit,1625.09,upi,Salary Payer,Chennai,success,active
+TXN000743,ACC00009,2026-10-07,17:26:56,credit,456.28,card,ATM Cash,Bengaluru,success,active
+TXN000744,ACC00101,2026-10-15,16:10:32,debit,1904.03,imps,Online Store,Kochi,success,active
+TXN000745,ACC00239,2026-11-10,10:39:49,debit,756.29,imps,Online Store,Kochi,success,active
+TXN000746,ACC00166,2026-10-26,20:11:17,credit,1376.59,imps,Grocery Mart,Chennai,success,active
+TXN000747,ACC00268,2026-10-26,22:07:23,credit,4836.58,card,Online Store,Pune,success,active
+TXN000748,ACC00276,2026-11-04,19:29:58,credit,1024.34,upi,City Fuel,Hyderabad,success,active
+TXN000749,ACC00406,2026-11-30,16:45:09,credit,3040.58,atm,Travel Desk,Pune,success,active
+TXN000750,ACC00352,2026-11-06,14:12:07,credit,201.94,imps,Grocery Mart,Bengaluru,success,active
+TXN000751,ACC00096,2026-10-12,18:39:16,debit,757.21,upi,Online Store,Mysuru,success,active
+TXN000752,ACC00291,2026-11-30,16:48:54,debit,1245.99,upi,Travel Desk,New Delhi,success,active
+TXN000753,ACC00264,2026-12-12,04:46:23,debit,8294.36,neft,Travel Desk,Mysuru,success,active
+TXN000754,ACC00250,2026-11-03,15:36:25,debit,170.72,card,Utility Payments,Hyderabad,success,active
+TXN000755,ACC00336,2026-12-21,04:05:01,debit,1100.8,imps,Utility Payments,Kochi,success,active
+TXN000756,ACC00063,2026-12-06,09:26:38,debit,5201.43,upi,Cafe Central,Mumbai,success,active
+TXN000757,ACC00158,2026-11-05,13:03:09,credit,552.79,card,Salary Payer,Chennai,success,active
+TXN000758,ACC00343,2026-12-16,10:10:22,credit,979.62,upi,Salary Payer,Hyderabad,success,active
+TXN000759,ACC00375,2026-10-28,06:17:43,debit,1688.74,upi,Cafe Central,Kochi,success,active
+TXN000760,ACC00016,2026-10-09,07:28:32,debit,1457.54,card,Online Store,Kochi,success,active
+TXN000762,ACC00111,2026-10-02,14:09:04,credit,1897.84,card,ATM Cash,Chennai,success,active
+TXN000763,ACC00071,2026-11-25,04:28:06,debit,4572.31,imps,Salary Payer,New Delhi,success,active
+TXN000764,ACC00024,2026-12-01,18:34:50,credit,845.55,imps,Grocery Mart,Mysuru,success,active
+TXN000765,ACC00226,2026-11-05,04:09:13,debit,577.94,upi,Salary Payer,Bengaluru,success,active
+TXN000766,ACC00281,2026-10-17,07:12:35,debit,967.08,upi,Utility Payments,Hyderabad,success,active
+TXN000767,ACC00224,2026-10-13,14:20:41,debit,380.28,card,City Fuel,Bengaluru,success,active
+TXN000768,ACC00155,2026-11-12,21:26:17,debit,1965.52,card,Grocery Mart,Bengaluru,success,active
+TXN000769,ACC00324,2026-11-18,15:26:33,credit,823.96,upi,Online Store,Mysuru,success,active
+TXN000770,ACC00274,2026-11-08,07:18:54,debit,619.07,upi,City Fuel,Chennai,success,active
+TXN000771,ACC00382,2026-11-25,02:57:42,debit,1995.52,upi,Grocery Mart,Chennai,success,active
+TXN000773,ACC00101,2026-11-10,12:18:19,credit,2618.88,card,Salary Payer,Mysuru,success,active
+TXN000774,ACC00192,2026-11-20,19:53:46,credit,751.19,upi,ATM Cash,Pune,success,active
+TXN000775,ACC00213,2026-11-20,12:20:46,credit,3862.6,atm,City Fuel,Kochi,success,active
+TXN000776,ACC00193,2026-10-27,06:52:35,debit,818.33,card,ATM Cash,Hyderabad,success,active
+TXN000777,ACC00350,2026-10-30,20:57:19,debit,2279.95,neft,Utility Payments,New Delhi,failed,active
+TXN000778,ACC00020,2026-11-12,11:42:57,debit,1450.35,atm,ATM Cash,Mysuru,success,active
+TXN000779,ACC00222,2026-11-14,19:35:53,debit,2550.14,upi,City Fuel,New Delhi,success,active
+TXN000780,ACC00181,2026-11-03,09:25:59,debit,1352.82,upi,Grocery Mart,Mumbai,success,active
+TXN000781,ACC00089,2026-11-20,03:02:31,credit,229.66,upi,Online Store,Chennai,success,active
+TXN000783,ACC00337,2026-11-12,21:38:43,credit,1110.22,upi,Cafe Central,Mumbai,failed,active
+TXN000784,ACC00230,2026-12-04,15:03:25,credit,2669.15,upi,Grocery Mart,Pune,failed,active
+TXN000785,ACC00036,2026-10-12,12:08:30,credit,2416.91,upi,Travel Desk,Bengaluru,success,active
+TXN000786,ACC00032,2026-10-29,00:07:30,credit,559.31,upi,Salary Payer,Chennai,success,active
+TXN000787,ACC00178,2026-10-07,20:45:42,credit,485.51,card,Cafe Central,Pune,success,active
+TXN000788,ACC00281,2026-10-15,19:38:23,debit,2334.04,upi,ATM Cash,Chennai,success,active
+TXN000789,ACC00132,2026-10-01,12:47:02,credit,894.93,atm,City Fuel,Mumbai,success,active
+TXN000790,ACC00130,2026-10-05,09:30:28,credit,3091.55,card,Cafe Central,Hyderabad,success,active
+TXN000791,ACC00362,2026-11-04,06:03:01,credit,1014.14,upi,Travel Desk,Hyderabad,success,active
+TXN000792,ACC00007,2026-10-09,16:47:26,debit,3372.5,atm,Utility Payments,Bengaluru,success,active
+TXN000793,ACC00034,2026-10-07,09:59:14,debit,1850.67,card,Grocery Mart,Mumbai,success,active
+TXN000794,ACC00066,2026-11-10,12:19:26,credit,1616.43,neft,Salary Payer,Chennai,success,active
+TXN000795,ACC00414,2026-11-08,11:43:34,credit,833.8,upi,ATM Cash,New Delhi,failed,active
+TXN000797,ACC00067,2026-10-04,01:40:27,debit,3995.22,imps,ATM Cash,Mysuru,success,active
+TXN000798,ACC00131,2026-10-19,04:39:31,debit,1148.01,upi,City Fuel,New Delhi,success,active
+TXN000799,ACC00408,2026-11-22,06:31:51,debit,2061.47,upi,Grocery Mart,Kochi,success,active
+TXN000800,ACC00292,2026-10-26,09:09:38,debit,1269.48,upi,Salary Payer,Mysuru,success,active
+TXN000801,ACC00094,2026-10-03,05:42:01,debit,1372.79,card,Salary Payer,New Delhi,success,active
+TXN000802,ACC00102,2026-12-21,09:23:32,debit,6791.39,upi,Grocery Mart,Hyderabad,success,active
+TXN000803,ACC00032,2026-11-22,11:53:57,debit,4030.84,upi,Cafe Central,Mumbai,success,active
+TXN000804,ACC00325,2026-10-17,16:18:59,credit,1312.13,neft,Cafe Central,Kochi,success,active
+TXN000805,ACC00058,2026-10-21,07:42:47,debit,1501.85,card,Online Store,New Delhi,success,active
+TXN000806,ACC00121,2026-10-11,13:20:36,debit,600.72,upi,ATM Cash,Hyderabad,failed,active
+TXN000807,ACC00147,2026-11-15,23:56:39,credit,1019.46,upi,Travel Desk,Chennai,success,active
+TXN000808,ACC00261,2026-11-25,21:11:43,debit,1651.43,atm,Salary Payer,Chennai,success,active
+TXN000809,ACC00255,2026-12-03,03:52:41,debit,2837.32,imps,City Fuel,Pune,success,active
+TXN000810,ACC00336,2026-10-29,11:29:55,credit,2563.74,atm,Utility Payments,Kochi,success,active
+TXN000811,ACC00125,2026-12-19,19:39:06,debit,399.71,card,Travel Desk,Mumbai,success,active
+TXN000812,ACC00162,2026-12-15,03:10:04,credit,3219.5,upi,City Fuel,Bengaluru,success,active
+TXN000813,ACC00164,2026-12-17,11:14:04,debit,1109.01,upi,Salary Payer,Mysuru,success,active
+TXN000814,ACC00020,2026-11-03,17:59:33,debit,451.7,upi,Utility Payments,Pune,failed,active
+TXN000815,ACC00310,2026-11-19,20:54:16,credit,4611.85,upi,Cafe Central,Pune,success,active
+TXN000817,ACC00200,2026-10-08,21:40:10,debit,1577.74,imps,Travel Desk,Pune,success,active
+TXN000818,ACC00419,2026-12-13,02:40:12,credit,2462.16,upi,Cafe Central,Mumbai,failed,active
+TXN000819,ACC00076,2026-10-06,19:50:06,debit,2610.9,imps,Cafe Central,Mysuru,success,active
+TXN000821,ACC00286,2026-12-15,18:13:11,debit,2510.08,neft,Grocery Mart,Mumbai,success,active
+TXN000822,ACC00093,2026-11-25,01:32:26,credit,321.28,upi,Salary Payer,Hyderabad,success,active
+TXN000823,ACC00285,2026-12-01,04:45:41,credit,9043.56,neft,Online Store,Mysuru,success,active
+TXN000824,ACC00318,2026-10-20,08:03:26,debit,3518.03,upi,City Fuel,Bengaluru,success,active
+TXN000825,ACC00153,2026-10-22,02:33:34,credit,728.13,card,Salary Payer,Hyderabad,success,active
+TXN000826,ACC00145,2026-10-08,04:04:40,debit,432.84,card,City Fuel,Mysuru,success,active
+TXN000827,ACC00351,2026-10-28,01:11:58,debit,2007.84,card,ATM Cash,Pune,success,active
+TXN000828,ACC00068,2026-10-21,16:28:10,debit,917.58,card,Utility Payments,Chennai,success,active
+TXN000830,ACC00280,2026-11-10,03:49:13,debit,2548.87,neft,Grocery Mart,Hyderabad,pending,active
+TXN000831,ACC00381,2026-11-16,20:42:36,debit,687.84,upi,Salary Payer,Mumbai,success,active
+TXN000832,ACC00211,2026-12-12,04:57:33,credit,396.98,card,City Fuel,Chennai,success,active
+TXN000834,ACC00227,2026-11-26,00:28:43,debit,710.96,upi,Online Store,Mysuru,success,active
+TXN000835,ACC00106,2026-11-02,18:42:04,debit,1402.62,imps,Grocery Mart,Bengaluru,success,active
+TXN000836,ACC00348,2026-11-15,04:29:23,debit,316.29,upi,Utility Payments,Kochi,success,active
+TXN000837,ACC00258,2026-12-06,20:27:32,debit,941.82,imps,Grocery Mart,Bengaluru,success,active
+TXN000838,ACC00142,2026-11-21,15:38:46,debit,2477.37,upi,Online Store,Pune,success,active
+TXN000839,ACC00263,2026-12-20,19:08:28,debit,2221.49,imps,ATM Cash,New Delhi,failed,active
+TXN000840,ACC00281,2026-11-07,12:31:43,debit,550.95,card,Cafe Central,Mysuru,success,active
+TXN000841,ACC00286,2026-11-04,06:27:51,debit,376.81,neft,ATM Cash,Hyderabad,failed,active
+TXN000842,ACC00154,2026-10-26,00:58:11,debit,1231.22,upi,Travel Desk,Bengaluru,success,active
+TXN000843,ACC00240,2026-11-19,19:16:20,debit,2123.95,upi,Utility Payments,Kochi,success,active
+TXN000844,ACC00018,2026-10-24,03:09:11,credit,1817.42,upi,Cafe Central,Mysuru,success,active
+TXN000845,ACC00170,2026-11-07,12:00:50,credit,726.21,upi,Grocery Mart,Mumbai,success,active
+TXN000846,ACC00159,2026-11-25,01:50:01,debit,1632.43,neft,Online Store,Bengaluru,success,active
+TXN000848,ACC00400,2026-12-16,06:34:57,debit,1487.94,upi,Grocery Mart,Pune,success,active
+TXN000849,ACC00401,2026-11-29,21:26:16,debit,236.71,upi,Online Store,Pune,success,active
+TXN000850,ACC00203,2026-11-11,19:55:41,debit,1485.04,card,City Fuel,Bengaluru,success,active
+TXN000852,ACC00046,2026-11-10,19:33:47,debit,334.49,upi,Cafe Central,Mysuru,success,active
+TXN000853,ACC00203,2026-10-03,18:30:59,credit,1248.53,atm,ATM Cash,Bengaluru,success,active
+TXN000855,ACC00287,2026-11-27,20:05:12,credit,1333.93,card,City Fuel,Mumbai,success,active
+TXN000856,ACC00405,2026-12-11,01:30:24,debit,1471.82,upi,Grocery Mart,Mumbai,success,active
+TXN000857,ACC00196,2026-12-17,20:53:17,debit,3789.43,imps,Utility Payments,Mysuru,success,active
+TXN000858,ACC00382,2026-11-18,16:58:00,debit,1319.2,neft,City Fuel,Chennai,success,active
+TXN000859,ACC00412,2026-12-20,08:07:36,debit,4347.08,imps,Online Store,Mysuru,success,active
+TXN000860,ACC00241,2026-12-04,03:02:53,credit,1077.44,imps,Online Store,Hyderabad,success,active
+TXN000861,ACC00039,2026-12-16,03:54:54,credit,853.94,imps,Salary Payer,Hyderabad,success,active
+TXN000862,ACC00159,2026-12-21,05:34:59,credit,620.68,atm,Online Store,Pune,success,active
+TXN000863,ACC00322,2026-12-14,14:11:05,debit,196.94,atm,City Fuel,Mumbai,success,active
+TXN000864,ACC00244,2026-10-22,01:11:04,debit,1596.84,imps,Travel Desk,Hyderabad,success,active
+TXN000866,ACC00343,2026-11-03,09:12:26,credit,1916.46,neft,City Fuel,Bengaluru,success,active
+TXN000867,ACC00027,2026-10-15,14:59:31,debit,2408.47,upi,Online Store,New Delhi,failed,active
+TXN000868,ACC00362,2026-10-25,16:49:28,debit,801.89,upi,Grocery Mart,New Delhi,success,active
+TXN000869,ACC00151,2026-10-21,17:11:59,credit,949.24,upi,Travel Desk,Mumbai,failed,active
+TXN000870,ACC00344,2026-10-27,08:43:00,credit,3244.26,upi,Online Store,Mumbai,success,active
+TXN000871,ACC00214,2026-10-17,03:23:33,debit,9033.49,atm,Salary Payer,New Delhi,success,active
+TXN000872,ACC00192,2026-10-15,08:46:56,credit,5366.59,upi,City Fuel,Mysuru,success,active
+TXN000873,ACC00031,2026-10-02,15:01:31,credit,2711.47,neft,Cafe Central,Chennai,success,active
+TXN000874,ACC00050,2026-12-12,19:13:15,credit,1255.33,imps,City Fuel,Pune,success,active
+TXN000875,ACC00251,2026-12-04,19:16:00,debit,1494.76,neft,City Fuel,Mumbai,success,active
+TXN000876,ACC00240,2026-11-06,14:26:56,debit,570.49,imps,Utility Payments,Hyderabad,failed,active
+TXN000877,ACC00234,2026-12-06,18:01:51,credit,284.81,upi,Salary Payer,Mysuru,success,active
+TXN000878,ACC00066,2026-12-01,09:35:49,debit,392.76,upi,Online Store,Mumbai,success,active
+TXN000879,ACC00215,2026-12-14,13:02:37,debit,1273.85,imps,Salary Payer,Mumbai,success,active
+TXN000880,ACC00026,2026-11-25,01:49:12,debit,905.07,imps,Grocery Mart,Chennai,success,active
+TXN000881,ACC00061,2026-12-13,13:19:03,debit,278.82,imps,Online Store,Pune,success,active
+TXN000882,ACC00210,2026-10-02,17:22:50,credit,1167.57,imps,Cafe Central,New Delhi,success,active
+TXN000883,ACC00260,2026-10-19,22:56:06,debit,881.45,imps,Utility Payments,Pune,success,active
+TXN000884,ACC00276,2026-11-23,22:19:04,debit,375.08,imps,Cafe Central,Kochi,success,active
+TXN000885,ACC00413,2026-12-11,11:01:50,debit,837.0,imps,ATM Cash,Chennai,success,active
+TXN000886,ACC00359,2026-11-25,01:15:01,credit,879.23,imps,Grocery Mart,Chennai,success,active
+TXN000887,ACC00160,2026-12-18,00:47:30,credit,654.17,upi,ATM Cash,Hyderabad,success,active
+TXN000888,ACC00329,2026-11-17,19:53:07,credit,3061.53,upi,Salary Payer,Hyderabad,success,active
+TXN000889,ACC00041,2026-10-02,02:40:34,debit,180.75,upi,Salary Payer,Kochi,success,active
+TXN000890,ACC00361,2026-10-07,05:32:43,debit,166.37,neft,Online Store,Kochi,success,active
+TXN000891,ACC00163,2026-10-29,22:59:45,debit,1215.96,imps,Online Store,Pune,success,active
+TXN000892,ACC00320,2026-11-07,21:43:31,debit,1334.25,upi,Travel Desk,Mumbai,success,active
+TXN000893,ACC00408,2026-11-06,19:33:10,credit,1815.68,upi,Salary Payer,Hyderabad,success,active
+TXN000894,ACC00296,2026-12-21,01:41:39,credit,707.0,imps,Travel Desk,Mumbai,success,active
+TXN000895,ACC00387,2026-11-18,01:29:53,debit,484.0,upi,Travel Desk,New Delhi,success,active
+TXN000896,ACC00005,2026-10-20,16:51:57,debit,1203.13,card,Utility Payments,New Delhi,success,active
+TXN000897,ACC00072,2026-11-12,07:41:29,debit,779.32,upi,City Fuel,Mysuru,success,active
+TXN000898,ACC00263,2026-11-21,17:42:14,debit,5716.27,upi,City Fuel,Mumbai,success,active
+TXN000899,ACC00228,2026-12-01,13:55:39,debit,876.36,atm,Online Store,Hyderabad,success,active
+TXN000900,ACC00051,2026-12-13,23:59:44,debit,1149.19,upi,Salary Payer,Bengaluru,success,active
+TXN000901,ACC00302,2026-11-18,02:23:28,credit,14406.26,upi,Online Store,New Delhi,success,active
+TXN000903,ACC00417,2026-11-28,10:02:17,debit,2113.62,upi,Salary Payer,Mumbai,success,active
+TXN000904,ACC00066,2026-12-12,02:24:30,credit,2313.02,upi,City Fuel,Mysuru,success,active
+TXN000905,ACC00188,2026-10-07,03:56:35,credit,2518.46,imps,ATM Cash,Hyderabad,failed,active
+TXN000906,ACC00346,2026-10-18,04:25:43,credit,1618.88,upi,Cafe Central,Bengaluru,failed,active
+TXN000908,ACC00313,2026-10-19,00:57:31,debit,1339.88,upi,Utility Payments,Bengaluru,failed,active
+TXN000909,ACC00296,2026-12-03,07:17:13,credit,681.3,card,Cafe Central,Bengaluru,success,active
+TXN000911,ACC00195,2026-11-11,21:30:18,credit,9215.53,card,Travel Desk,Pune,success,active
+TXN000912,ACC00412,2026-11-12,03:49:43,credit,4067.09,card,ATM Cash,Mumbai,success,active
+TXN000913,ACC00218,2026-10-13,13:32:12,credit,1642.41,upi,ATM Cash,New Delhi,success,active
+TXN000914,ACC00376,2026-10-11,18:15:31,credit,2852.15,imps,Travel Desk,Pune,success,active
+TXN000915,ACC00308,2026-10-21,15:02:21,debit,508.17,upi,Travel Desk,Mumbai,success,active
+TXN000916,ACC00056,2026-11-14,10:36:10,credit,934.01,card,ATM Cash,Mumbai,success,active
+TXN000917,ACC00271,2026-11-06,18:20:09,credit,3127.06,atm,Online Store,Mumbai,success,active
+TXN000918,ACC00369,2026-12-09,18:40:47,credit,5362.4,upi,ATM Cash,New Delhi,success,active
+TXN000919,ACC00054,2026-12-03,17:30:01,credit,560.67,card,City Fuel,Pune,failed,active
+TXN000920,ACC00353,2026-11-18,06:46:28,debit,747.26,card,Cafe Central,Mumbai,success,active
+TXN000921,ACC00045,2026-12-14,14:33:55,debit,10736.19,card,Utility Payments,Mumbai,success,active
+TXN000922,ACC00366,2026-11-08,09:22:52,credit,1334.43,upi,Travel Desk,Chennai,success,active
+TXN000924,ACC00064,2026-11-23,01:42:44,debit,1490.49,upi,Travel Desk,Bengaluru,success,active
+TXN000925,ACC00306,2026-10-19,03:37:15,debit,1550.26,atm,Salary Payer,Chennai,success,active
+TXN000926,ACC00050,2026-12-17,18:57:32,debit,892.93,atm,Salary Payer,Pune,success,active
+TXN000927,ACC00239,2026-12-16,00:17:00,credit,3110.55,upi,City Fuel,Mysuru,success,active
+TXN000928,ACC00388,2026-11-25,12:17:18,debit,4711.58,imps,Salary Payer,Mysuru,success,active
+TXN000929,ACC00087,2026-11-22,04:30:36,debit,430.52,upi,Online Store,Kochi,success,active
+TXN000930,ACC00074,2026-10-20,05:21:35,debit,851.97,imps,Cafe Central,Mumbai,success,active
+TXN000931,ACC00178,2026-10-21,09:32:11,debit,3026.25,card,Utility Payments,Chennai,success,active
+TXN000932,ACC00155,2026-11-16,03:08:14,debit,1064.7,neft,Online Store,Hyderabad,failed,active
+TXN000934,ACC00192,2026-12-05,21:48:49,debit,3326.05,upi,Travel Desk,Mysuru,success,active
+TXN000935,ACC00110,2026-10-09,08:44:34,debit,3653.54,upi,Cafe Central,Mysuru,failed,active
+TXN000937,ACC00116,2026-11-01,05:18:17,debit,1498.72,atm,City Fuel,Pune,pending,active
+TXN000938,ACC00009,2026-10-29,07:27:02,debit,361.96,upi,City Fuel,Mumbai,success,active
+TXN000939,ACC00385,2026-10-23,07:09:52,debit,494.98,card,Travel Desk,Bengaluru,success,active
+TXN000941,ACC00155,2026-12-14,10:41:22,credit,1250.64,card,Grocery Mart,Bengaluru,success,active
+TXN000942,ACC00369,2026-11-10,11:17:33,debit,460.87,atm,Cafe Central,New Delhi,pending,active
+TXN000943,ACC00194,2026-11-30,00:07:50,debit,592.31,card,Travel Desk,Chennai,success,active
+TXN000944,ACC00384,2026-11-16,23:36:39,debit,417.78,upi,Cafe Central,New Delhi,pending,active
+TXN000945,ACC00073,2026-12-13,15:19:31,credit,1910.38,upi,Utility Payments,Pune,success,active
+TXN000946,ACC00120,2026-10-20,08:40:08,debit,169.42,card,City Fuel,Kochi,failed,active
+TXN000947,ACC00311,2026-11-25,14:18:02,debit,440.73,card,Travel Desk,Bengaluru,failed,active
+TXN000948,ACC00093,2026-11-27,19:43:25,debit,188.12,atm,Grocery Mart,Hyderabad,success,active
+TXN000949,ACC00346,2026-11-23,09:21:19,credit,1842.76,upi,Travel Desk,Chennai,pending,active
+TXN000951,ACC00170,2026-12-10,03:35:09,credit,1251.04,imps,City Fuel,Mumbai,success,active
+TXN000952,ACC00191,2026-10-30,15:59:59,credit,6244.92,card,Online Store,Chennai,success,active
+TXN000953,ACC00336,2026-12-13,05:05:54,debit,6460.32,upi,Grocery Mart,New Delhi,success,active
+TXN000954,ACC00003,2026-12-15,06:01:38,debit,199.16,upi,Grocery Mart,Mysuru,success,active
+TXN000955,ACC00316,2026-10-07,00:56:29,credit,1633.38,imps,City Fuel,Bengaluru,success,active
+TXN000957,ACC00345,2026-12-13,05:38:49,debit,367.55,atm,Salary Payer,Mysuru,success,active
+TXN000958,ACC00419,2026-11-04,23:26:27,credit,1081.96,neft,City Fuel,New Delhi,success,active
+TXN000959,ACC00329,2026-12-12,15:52:47,credit,4139.34,card,ATM Cash,Mysuru,success,active
+TXN000960,ACC00223,2026-11-28,05:23:51,debit,2207.59,upi,Online Store,New Delhi,success,active
+TXN000961,ACC00196,2026-11-20,06:19:46,debit,592.8,neft,Utility Payments,New Delhi,failed,active
+TXN000962,ACC00164,2026-10-15,02:45:17,debit,2452.92,neft,Online Store,Chennai,failed,active
+TXN000963,ACC00348,2026-12-02,12:59:31,debit,128.55,neft,Travel Desk,Mumbai,failed,active
+TXN000964,ACC00165,2026-12-11,20:12:59,debit,570.81,card,Cafe Central,Hyderabad,success,active
+TXN000965,ACC00241,2026-12-01,02:00:16,debit,531.72,neft,Cafe Central,Kochi,success,active
+TXN000966,ACC00041,2026-10-02,08:59:28,debit,1310.71,neft,Salary Payer,Bengaluru,failed,active
+TXN000967,ACC00134,2026-10-02,11:13:51,credit,989.47,upi,ATM Cash,Bengaluru,success,active
+TXN000968,ACC00112,2026-10-08,18:26:01,credit,1052.08,imps,City Fuel,Mumbai,success,active
+TXN000970,ACC00211,2026-12-04,11:00:07,debit,1239.43,upi,Online Store,Mysuru,success,active
+TXN000971,ACC00301,2026-11-07,09:47:24,debit,2080.02,atm,Grocery Mart,Mumbai,success,active
+TXN000972,ACC00182,2026-12-10,04:23:45,debit,1407.16,neft,ATM Cash,Pune,success,active
+TXN000973,ACC00064,2026-10-11,07:45:35,credit,912.01,card,Utility Payments,Hyderabad,success,active
+TXN000975,ACC00023,2026-12-19,02:35:06,credit,2768.67,card,Utility Payments,Chennai,success,active
+TXN000976,ACC00357,2026-10-19,07:38:25,credit,695.04,upi,Salary Payer,Chennai,success,active
+TXN000977,ACC00324,2026-12-10,07:37:45,credit,1142.07,neft,Travel Desk,Mumbai,success,active
+TXN000978,ACC00095,2026-12-20,05:44:05,debit,3873.47,card,Travel Desk,Pune,success,active
+TXN000979,ACC00111,2026-11-14,09:57:46,credit,402.32,atm,Travel Desk,Pune,success,active
+TXN000980,ACC00012,2026-12-16,20:24:44,debit,7366.53,imps,Cafe Central,Mysuru,success,active
+TXN000981,ACC00154,2026-10-03,13:02:43,debit,317.62,neft,Travel Desk,Hyderabad,success,active
+TXN000982,ACC00017,2026-12-19,16:50:14,debit,858.03,upi,Travel Desk,Mysuru,success,active
+TXN000985,ACC00277,2026-12-10,11:30:30,debit,732.64,upi,Travel Desk,Bengaluru,success,active
+TXN000986,ACC00240,2026-10-10,02:01:39,debit,734.48,upi,Utility Payments,New Delhi,failed,active
+TXN000987,ACC00100,2026-11-04,20:42:08,debit,836.52,upi,City Fuel,Kochi,success,active
+TXN000989,ACC00046,2026-10-16,00:24:59,debit,872.67,card,Cafe Central,Chennai,success,active
+TXN000990,ACC00373,2026-11-26,11:08:21,debit,1061.15,atm,Grocery Mart,Kochi,success,active
+TXN000991,ACC00311,2026-11-13,06:42:58,debit,35.54,card,Grocery Mart,Chennai,success,active
+TXN000992,ACC00267,2026-10-17,06:07:43,credit,1283.26,neft,City Fuel,New Delhi,success,active
+TXN000993,ACC00370,2026-11-07,06:13:04,debit,1233.74,upi,Cafe Central,New Delhi,success,active
+TXN000994,ACC00170,2026-11-09,16:14:00,credit,3424.01,upi,Utility Payments,Chennai,success,active
+TXN000995,ACC00119,2026-11-08,16:20:15,debit,4487.54,card,Cafe Central,Bengaluru,success,active
+TXN000996,ACC00065,2026-10-13,17:51:46,debit,1004.55,neft,Cafe Central,Bengaluru,success,active
+TXN000997,ACC00389,2026-11-12,17:23:01,credit,2741.41,card,Travel Desk,New Delhi,success,active
+TXN000998,ACC00169,2026-10-31,16:38:59,debit,402.8,upi,City Fuel,Mumbai,success,active
+TXN000999,ACC00349,2026-12-21,05:00:16,debit,2610.62,imps,Utility Payments,Bengaluru,success,active
+TXN001000,ACC00140,2026-12-11,19:05:09,credit,683.7,imps,Cafe Central,Mumbai,success,active
+TXN001001,ACC00402,2026-11-16,15:58:45,credit,370.67,card,Online Store,Kochi,success,active
+TXN001002,ACC00366,2026-10-18,00:38:33,debit,1006.68,upi,City Fuel,Chennai,success,active
+TXN001003,ACC00130,2026-12-15,13:30:18,debit,4917.09,card,Grocery Mart,Mumbai,success,active
+TXN001004,ACC00205,2026-10-08,21:49:09,debit,1452.45,atm,Online Store,Hyderabad,success,active
+TXN001005,ACC00334,2026-11-27,08:26:50,credit,5412.62,card,Online Store,Hyderabad,success,active
+TXN001006,ACC00096,2026-12-09,04:18:49,credit,573.22,neft,City Fuel,Pune,success,active
+TXN001008,ACC00122,2026-11-18,01:40:40,debit,631.34,upi,ATM Cash,Pune,success,active
+TXN001010,ACC00058,2026-12-01,23:40:40,debit,1505.2,upi,Cafe Central,Pune,success,active
+TXN001011,ACC00141,2026-11-14,18:04:30,credit,2348.41,atm,Grocery Mart,Mumbai,failed,active
+TXN001012,ACC00386,2026-11-04,21:04:38,debit,1557.35,neft,ATM Cash,Pune,success,active
+TXN001013,ACC00032,2026-10-16,21:51:14,debit,578.72,imps,City Fuel,New Delhi,success,active
+TXN001014,ACC00022,2026-12-11,11:58:43,credit,2922.83,atm,Grocery Mart,Bengaluru,success,active
+TXN001017,ACC00012,2026-10-18,04:54:19,debit,193.4,imps,Online Store,Pune,success,active
+TXN001018,ACC00077,2026-10-02,09:27:37,credit,1996.84,imps,Travel Desk,Mumbai,success,active
+TXN001019,ACC00043,2026-10-28,22:38:59,debit,870.28,imps,Grocery Mart,New Delhi,success,active
+TXN001020,ACC00341,2026-10-31,15:21:41,debit,1063.05,card,Grocery Mart,Chennai,success,active
+TXN001021,ACC00052,2026-12-01,07:56:51,debit,2113.66,neft,Cafe Central,Mysuru,success,active
+TXN001022,ACC00220,2026-12-13,05:43:06,debit,767.86,upi,Utility Payments,Pune,success,active
+TXN001023,ACC00297,2026-10-09,23:09:51,debit,926.25,imps,Salary Payer,Mysuru,failed,active
+TXN001024,ACC00263,2026-11-05,07:04:40,credit,1096.5,upi,Grocery Mart,Pune,success,active
+TXN001025,ACC00275,2026-11-29,11:48:19,debit,5269.83,upi,Utility Payments,Pune,success,active
+TXN001026,ACC00151,2026-11-15,06:34:08,debit,1248.96,imps,City Fuel,Mumbai,success,active
+TXN001027,ACC00374,2026-11-09,13:33:26,credit,352.24,atm,Grocery Mart,Chennai,success,active
+TXN001028,ACC00029,2026-11-22,12:16:12,debit,366.55,atm,Utility Payments,Mumbai,success,active
+TXN001029,ACC00046,2026-11-23,22:45:38,credit,1393.02,card,ATM Cash,Mysuru,success,active
+TXN001031,ACC00029,2026-11-22,14:16:50,debit,254.09,upi,Salary Payer,Bengaluru,success,active
+TXN001032,ACC00081,2026-12-11,07:28:11,credit,2288.23,upi,Cafe Central,New Delhi,success,active
+TXN001033,ACC00073,2026-10-15,06:21:16,debit,2403.06,upi,Utility Payments,Bengaluru,success,active
+TXN001034,ACC00014,2026-10-13,10:37:19,credit,838.71,imps,Travel Desk,Bengaluru,failed,active
+TXN001035,ACC00050,2026-11-13,06:42:38,credit,1625.64,imps,Online Store,Hyderabad,failed,active
+TXN001036,ACC00241,2026-12-18,01:51:20,credit,1462.82,neft,City Fuel,Hyderabad,success,active
+TXN001037,ACC00278,2026-10-06,16:10:10,credit,2213.7,upi,Salary Payer,Bengaluru,success,active
+TXN001038,ACC00035,2026-12-20,05:32:12,debit,2218.86,neft,Grocery Mart,Bengaluru,success,active
+TXN001039,ACC00396,2026-10-11,00:00:28,debit,89.5,upi,Salary Payer,Kochi,success,active
+TXN001040,ACC00041,2026-11-05,00:20:16,debit,952.89,imps,Salary Payer,Pune,success,active
+TXN001042,ACC00337,2026-10-16,05:45:18,debit,803.96,upi,Utility Payments,Pune,success,active
+TXN001043,ACC00219,2026-12-09,11:12:50,credit,1256.65,imps,Cafe Central,New Delhi,success,active
+TXN001044,ACC00207,2026-11-15,19:27:07,credit,2567.53,imps,Travel Desk,New Delhi,success,active
+TXN001045,ACC00046,2026-11-25,02:39:25,debit,1314.12,upi,City Fuel,Hyderabad,success,active
+TXN001046,ACC00102,2026-12-04,20:24:52,debit,5474.85,neft,Online Store,Chennai,success,active
+TXN001047,ACC00358,2026-10-10,02:59:34,debit,3740.54,neft,Utility Payments,Mysuru,success,active
+TXN001048,ACC00147,2026-11-06,03:17:41,debit,1076.46,upi,ATM Cash,New Delhi,success,active
+TXN001049,ACC00015,2026-12-07,21:24:27,debit,994.22,upi,ATM Cash,Mysuru,pending,active
+TXN001053,ACC00022,2026-11-26,06:41:09,debit,1512.06,neft,City Fuel,Hyderabad,success,active
+TXN001054,ACC00049,2026-11-06,07:59:02,debit,1412.15,imps,Salary Payer,New Delhi,success,active
+TXN001055,ACC00022,2026-12-10,06:02:39,debit,2430.51,atm,Utility Payments,New Delhi,failed,active
+TXN001056,ACC00259,2026-11-25,03:02:06,credit,4898.43,upi,ATM Cash,Bengaluru,success,active
+TXN001057,ACC00056,2026-11-03,03:42:04,debit,1180.54,atm,Cafe Central,Mumbai,success,active
+TXN001058,ACC00255,2026-12-04,20:43:56,debit,11853.95,card,Salary Payer,Hyderabad,success,active
+TXN001059,ACC00074,2026-12-17,01:20:45,debit,1529.13,imps,City Fuel,Mumbai,success,active
+TXN001060,ACC00409,2026-10-28,17:46:59,debit,326.94,card,City Fuel,Pune,success,active
+TXN001061,ACC00305,2026-10-28,08:01:17,credit,690.85,upi,ATM Cash,Mumbai,success,active
+TXN001062,ACC00158,2026-10-24,10:25:51,credit,834.85,neft,Utility Payments,New Delhi,success,active
+TXN001063,ACC00181,2026-12-03,17:00:28,debit,2191.03,neft,Salary Payer,Hyderabad,success,active
+TXN001065,ACC00024,2026-12-05,20:25:23,credit,899.67,upi,Online Store,New Delhi,success,active
+TXN001066,ACC00226,2026-11-01,16:25:24,credit,1031.7,imps,Travel Desk,Mysuru,success,active
+TXN001068,ACC00269,2026-12-12,18:28:58,debit,2728.25,imps,Grocery Mart,Mysuru,success,active
+TXN001069,ACC00161,2026-12-20,10:45:20,credit,2301.51,upi,Salary Payer,Chennai,success,active
+TXN001070,ACC00059,2026-12-12,08:15:08,credit,3891.57,neft,Grocery Mart,Kochi,success,active
+TXN001072,ACC00233,2026-11-11,10:26:10,debit,4034.06,upi,Travel Desk,Hyderabad,success,active
+TXN001074,ACC00084,2026-11-07,05:15:36,credit,302.36,upi,Online Store,New Delhi,success,active
+TXN001075,ACC00230,2026-11-05,21:26:34,credit,360.03,card,City Fuel,Kochi,success,active
+TXN001076,ACC00355,2026-10-06,04:51:20,credit,1223.18,atm,Cafe Central,Bengaluru,failed,active
+TXN001077,ACC00114,2026-11-04,14:03:30,credit,4033.45,upi,Grocery Mart,New Delhi,success,active
+TXN001078,ACC00351,2026-10-29,03:25:26,credit,663.72,upi,Online Store,Kochi,success,active
+TXN001079,ACC00304,2026-10-16,13:44:16,debit,752.43,imps,Online Store,Bengaluru,success,active
+TXN001080,ACC00181,2026-12-19,14:46:04,debit,976.51,upi,ATM Cash,Mumbai,success,active
+TXN001081,ACC00371,2026-12-02,08:42:48,debit,2149.15,upi,Utility Payments,Bengaluru,success,active
+TXN001083,ACC00100,2026-12-03,09:09:18,credit,710.94,upi,Utility Payments,Pune,success,active
+TXN001084,ACC00412,2026-11-03,21:07:20,debit,315.64,neft,Utility Payments,Hyderabad,success,active
+TXN001085,ACC00002,2026-11-22,05:53:54,debit,684.22,atm,Online Store,Bengaluru,success,active
+TXN001086,ACC00055,2026-11-01,17:45:40,debit,3934.2,upi,Cafe Central,Kochi,pending,active
+TXN001087,ACC00019,2026-10-16,01:20:07,credit,1327.33,imps,Online Store,Chennai,success,active
+TXN001088,ACC00155,2026-10-24,15:35:12,credit,578.33,atm,Online Store,Kochi,success,active
+TXN001090,ACC00253,2026-10-30,06:33:04,debit,675.05,upi,Online Store,Mumbai,failed,active
+TXN001091,ACC00259,2026-10-19,00:31:26,credit,5013.83,neft,Online Store,New Delhi,success,active
+TXN001092,ACC00036,2026-11-17,14:23:52,debit,4932.53,upi,City Fuel,Pune,success,active
+TXN001093,ACC00217,2026-12-15,02:55:11,debit,1281.79,atm,ATM Cash,Pune,success,active
+TXN001094,ACC00161,2026-10-21,12:01:21,debit,270.82,upi,ATM Cash,Kochi,success,active
+TXN001095,ACC00202,2026-10-16,11:48:55,credit,11962.12,card,ATM Cash,Bengaluru,success,active
+TXN001096,ACC00110,2026-10-18,13:28:24,debit,1785.18,upi,City Fuel,Kochi,success,active
+TXN001097,ACC00085,2026-11-21,23:24:03,debit,876.65,card,Utility Payments,New Delhi,success,active
+TXN001098,ACC00400,2026-12-15,22:19:30,credit,3153.06,card,Online Store,Kochi,success,active
+TXN001099,ACC00235,2026-12-10,12:28:55,debit,2446.23,atm,Salary Payer,Pune,success,active
+TXN001100,ACC00173,2026-12-07,12:09:26,debit,4495.98,upi,Online Store,Pune,success,active
+TXN001101,ACC00031,2026-11-25,06:32:39,debit,624.94,atm,Utility Payments,Mumbai,success,active
+TXN001102,ACC00321,2026-10-07,13:44:12,credit,1666.49,card,Utility Payments,New Delhi,success,active
+TXN001104,ACC00163,2026-10-22,09:38:00,debit,2359.81,neft,ATM Cash,Kochi,success,active
+TXN001105,ACC00281,2026-10-02,10:56:00,credit,1184.47,upi,Salary Payer,Bengaluru,success,active
+TXN001106,ACC00056,2026-12-04,01:29:25,credit,1605.21,card,Utility Payments,Chennai,failed,active
+TXN001107,ACC00224,2026-11-08,01:45:16,credit,1046.96,upi,Salary Payer,Mysuru,success,active
+TXN001108,ACC00363,2026-12-03,15:33:18,credit,942.95,upi,Salary Payer,Pune,failed,active
+TXN001109,ACC00195,2026-11-23,23:55:54,debit,508.65,upi,Cafe Central,Mumbai,success,active
+TXN001111,ACC00097,2026-12-17,20:09:19,credit,5376.02,card,Travel Desk,Bengaluru,success,active
+TXN001112,ACC00024,2026-11-28,17:21:08,debit,694.6,imps,Salary Payer,Pune,success,active
+TXN001113,ACC00211,2026-10-12,16:27:29,credit,2108.1,upi,Online Store,New Delhi,success,active
+TXN001114,ACC00154,2026-12-06,00:45:16,debit,1867.18,upi,ATM Cash,Kochi,success,active
+TXN001115,ACC00056,2026-12-16,22:30:18,debit,1221.82,imps,Utility Payments,Mysuru,success,active
+TXN001117,ACC00075,2026-11-06,11:40:50,debit,329.77,upi,Online Store,Chennai,success,active
+TXN001118,ACC00144,2026-11-15,18:34:26,debit,555.03,atm,Travel Desk,Mumbai,success,active
+TXN001121,ACC00105,2026-12-19,17:04:24,debit,1750.58,imps,Travel Desk,Pune,success,active
+TXN001122,ACC00134,2026-11-29,14:27:26,credit,1176.19,upi,Cafe Central,Mysuru,success,active
+TXN001123,ACC00214,2026-11-03,13:10:31,credit,135.61,imps,Salary Payer,Chennai,success,active
+TXN001124,ACC00103,2026-10-17,16:51:30,credit,195.61,upi,City Fuel,Kochi,success,active
+TXN001125,ACC00408,2026-11-01,22:39:25,debit,1209.13,card,Online Store,Pune,success,active
+TXN001126,ACC00003,2026-10-03,00:13:14,debit,8694.88,atm,City Fuel,Mumbai,success,active
+TXN001129,ACC00017,2026-11-06,06:28:39,credit,750.02,upi,Travel Desk,New Delhi,success,active
+TXN001130,ACC00049,2026-10-31,16:58:24,credit,1280.8,upi,Utility Payments,Bengaluru,success,active
+TXN001132,ACC00121,2026-12-19,09:50:47,debit,857.52,imps,ATM Cash,Kochi,success,active
+TXN001133,ACC00140,2026-12-04,21:11:35,credit,607.83,card,Cafe Central,Bengaluru,success,active
+TXN001135,ACC00131,2026-11-19,17:10:19,debit,1268.46,upi,Online Store,Mumbai,success,active
+TXN001136,ACC00305,2026-11-25,19:53:04,credit,3609.07,atm,Cafe Central,Bengaluru,success,active
+TXN001137,ACC00124,2026-11-03,00:49:07,credit,610.79,atm,Grocery Mart,Bengaluru,success,active
+TXN001138,ACC00111,2026-12-07,03:00:52,debit,4947.68,upi,City Fuel,Mysuru,success,active
+TXN001139,ACC00116,2026-11-05,10:38:16,debit,1593.4,card,Grocery Mart,Bengaluru,failed,active
+TXN001140,ACC00139,2026-11-26,10:16:23,debit,1872.05,card,City Fuel,Bengaluru,success,active
+TXN001141,ACC00352,2026-10-01,07:35:08,debit,1382.47,upi,City Fuel,Bengaluru,success,active
+TXN001142,ACC00104,2026-10-10,15:25:08,debit,731.08,imps,Grocery Mart,New Delhi,success,active
+TXN001144,ACC00402,2026-10-31,17:04:48,credit,778.53,upi,Salary Payer,Chennai,success,active
+TXN001145,ACC00275,2026-10-27,03:51:05,debit,3163.85,neft,City Fuel,Kochi,success,active
+TXN001146,ACC00081,2026-10-11,22:31:27,debit,989.25,upi,Cafe Central,New Delhi,success,active
+TXN001147,ACC00365,2026-11-26,15:36:01,debit,271.37,upi,Grocery Mart,Chennai,success,active
+TXN001148,ACC00077,2026-11-15,06:48:30,credit,226.01,card,Travel Desk,Bengaluru,success,active
+TXN001149,ACC00069,2026-10-11,21:17:16,debit,215.57,neft,City Fuel,Pune,pending,active
+TXN001151,ACC00291,2026-12-14,02:35:17,credit,383.18,atm,ATM Cash,Bengaluru,success,active
+TXN001152,ACC00080,2026-11-02,05:12:26,credit,1636.12,card,Salary Payer,Pune,success,active
+TXN001153,ACC00317,2026-12-15,15:20:26,credit,1389.33,atm,ATM Cash,Kochi,success,active
+TXN001154,ACC00066,2026-11-13,05:31:41,debit,1136.03,card,Cafe Central,Mysuru,success,active
+TXN001155,ACC00329,2026-10-20,14:42:31,debit,1878.83,card,Salary Payer,New Delhi,success,active
+TXN001156,ACC00041,2026-10-24,13:47:13,credit,1419.85,upi,Salary Payer,Hyderabad,success,active
+TXN001157,ACC00196,2026-11-17,16:19:23,debit,80.66,imps,Utility Payments,Hyderabad,success,active
+TXN001158,ACC00269,2026-12-12,08:35:08,credit,876.88,imps,Travel Desk,Mumbai,success,active
+TXN001159,ACC00112,2026-12-15,14:45:36,debit,1854.0,imps,Travel Desk,Chennai,success,active
+TXN001160,ACC00258,2026-10-30,08:42:51,debit,6249.66,upi,ATM Cash,Mumbai,success,active
+TXN001161,ACC00290,2026-10-11,20:49:06,debit,6545.01,upi,Travel Desk,Kochi,success,active
+TXN001162,ACC00274,2026-10-09,16:50:23,debit,310.09,upi,Grocery Mart,Kochi,success,active
+TXN001163,ACC00167,2026-11-22,23:19:13,credit,854.29,neft,Cafe Central,Bengaluru,success,active
+TXN001164,ACC00325,2026-12-21,06:28:26,debit,253.13,imps,ATM Cash,Hyderabad,success,active
+TXN001165,ACC00308,2026-11-12,06:40:41,debit,5540.75,imps,Travel Desk,Hyderabad,success,active
+TXN001166,ACC00138,2026-10-17,11:03:13,debit,3337.1,neft,Grocery Mart,Mumbai,success,active
+TXN001167,ACC00309,2026-12-20,12:37:53,debit,1720.87,upi,Salary Payer,Chennai,success,active
+TXN001168,ACC00386,2026-11-28,19:42:29,debit,1430.95,upi,Grocery Mart,Mysuru,success,active
+TXN001169,ACC00344,2026-11-21,06:53:10,debit,4820.49,imps,Online Store,Mysuru,success,active
+TXN001170,ACC00308,2026-12-12,21:08:42,credit,4069.7,neft,ATM Cash,Hyderabad,success,active
+TXN001171,ACC00322,2026-12-21,13:20:52,debit,3858.54,imps,Online Store,Pune,success,active
+TXN001172,ACC00338,2026-11-12,02:14:40,credit,1913.48,upi,Salary Payer,Pune,success,active
+TXN001173,ACC00122,2026-11-07,05:47:07,credit,854.72,atm,Travel Desk,Bengaluru,success,active
+TXN001174,ACC00303,2026-10-18,11:02:23,credit,2610.05,card,City Fuel,Mysuru,success,active
+TXN001175,ACC00084,2026-12-14,22:52:19,credit,2740.9,upi,Online Store,Kochi,success,active
+TXN001176,ACC00151,2026-10-06,19:22:44,debit,1001.61,upi,Grocery Mart,Hyderabad,success,active
+TXN001177,ACC00393,2026-10-10,16:35:55,debit,852.99,imps,ATM Cash,Mumbai,success,active
+TXN001178,ACC00119,2026-10-09,09:59:23,debit,3764.29,neft,Travel Desk,Pune,success,active
+TXN001179,ACC00355,2026-11-23,03:43:16,credit,6400.4,card,Cafe Central,Chennai,success,active
+TXN001180,ACC00178,2026-11-16,21:39:28,debit,572.84,card,City Fuel,Hyderabad,success,active
+TXN001181,ACC00089,2026-10-16,08:50:12,debit,931.34,imps,City Fuel,Bengaluru,success,active
+TXN001182,ACC00041,2026-11-23,11:19:42,credit,1721.47,upi,Grocery Mart,Kochi,success,active
+TXN001183,ACC00231,2026-10-30,06:31:45,debit,1971.6,atm,Utility Payments,New Delhi,success,active
+TXN001184,ACC00190,2026-12-10,15:39:47,debit,718.84,card,ATM Cash,Mysuru,success,active
+TXN001185,ACC00215,2026-10-23,06:29:37,credit,7970.64,atm,City Fuel,Bengaluru,success,active
+TXN001186,ACC00019,2026-11-22,03:46:21,debit,1848.44,card,Salary Payer,New Delhi,success,active
+TXN001187,ACC00113,2026-12-11,17:58:37,debit,2061.9,imps,Online Store,Mumbai,success,active
+TXN001188,ACC00002,2026-11-13,04:23:51,credit,7036.63,upi,Cafe Central,Mumbai,success,active
+TXN001189,ACC00128,2026-11-01,01:14:35,debit,773.51,neft,ATM Cash,Mysuru,success,active
+TXN001190,ACC00392,2026-11-21,23:56:31,debit,1109.39,imps,Cafe Central,Pune,success,active
+TXN001191,ACC00064,2026-11-15,19:02:35,debit,346.08,upi,Utility Payments,Chennai,success,active
+TXN001192,ACC00290,2026-11-08,18:48:39,debit,1020.09,upi,Online Store,Bengaluru,success,active
+TXN001193,ACC00003,2026-11-23,16:34:13,debit,273.44,imps,Utility Payments,Pune,failed,active
+TXN001194,ACC00236,2026-10-24,17:37:14,debit,2560.22,upi,City Fuel,Chennai,success,active
+TXN001195,ACC00387,2026-12-11,23:37:13,debit,1844.56,upi,Online Store,Chennai,success,active
+TXN001196,ACC00144,2026-12-16,05:25:51,debit,918.67,imps,Salary Payer,Chennai,success,active
+TXN001197,ACC00083,2026-11-12,05:04:21,debit,1096.17,imps,Travel Desk,Hyderabad,failed,active
+TXN001198,ACC00240,2026-11-25,17:13:09,credit,2595.32,neft,Salary Payer,Bengaluru,success,active
+TXN001200,ACC00375,2026-11-16,05:12:14,debit,1486.48,card,Online Store,New Delhi,success,active
+TXN001201,ACC00357,2026-10-29,00:00:22,debit,2439.41,atm,Grocery Mart,Hyderabad,pending,active
+TXN001202,ACC00274,2026-10-02,07:34:01,debit,203.92,upi,Online Store,Chennai,success,active
+TXN001203,ACC00269,2026-11-20,14:34:37,debit,2404.12,imps,Cafe Central,Mumbai,success,active
+TXN001204,ACC00254,2026-12-06,01:10:19,credit,227.22,upi,Online Store,Bengaluru,success,active
+TXN001205,ACC00309,2026-11-26,20:55:34,credit,1077.51,card,ATM Cash,New Delhi,success,active
+TXN001206,ACC00194,2026-11-03,09:03:27,credit,378.65,neft,Grocery Mart,Pune,pending,active
+TXN001207,ACC00408,2026-11-12,04:46:48,credit,5070.76,atm,Utility Payments,Pune,success,active
+TXN001209,ACC00004,2026-12-02,05:39:18,credit,232.71,neft,Utility Payments,Hyderabad,success,active
+TXN001210,ACC00294,2026-12-05,03:14:18,credit,1384.86,card,Grocery Mart,Chennai,success,active
+TXN001211,ACC00279,2026-10-17,07:36:37,credit,801.35,upi,Utility Payments,Mumbai,success,active
+TXN001212,ACC00413,2026-11-15,04:12:55,debit,269.18,card,Salary Payer,Chennai,success,active
+TXN001213,ACC00167,2026-10-21,02:27:00,debit,2050.45,upi,Salary Payer,New Delhi,failed,active
+TXN001215,ACC00237,2026-11-10,08:39:35,credit,429.99,card,Utility Payments,Mumbai,success,active
+TXN001216,ACC00165,2026-10-27,05:55:10,credit,681.83,atm,ATM Cash,Mumbai,success,active
+TXN001217,ACC00330,2026-12-18,11:59:21,credit,2703.28,upi,Utility Payments,New Delhi,pending,active
+TXN001218,ACC00180,2026-11-16,14:20:13,debit,4426.96,imps,Cafe Central,Kochi,success,active
+TXN001219,ACC00330,2026-11-12,15:15:46,credit,3651.09,card,Online Store,Mumbai,success,active
+TXN001221,ACC00095,2026-11-23,10:39:46,debit,106.99,neft,ATM Cash,Hyderabad,success,active
+TXN001222,ACC00417,2026-11-26,15:50:42,debit,1791.58,imps,Travel Desk,Kochi,success,active
+TXN001223,ACC00222,2026-12-06,09:12:14,debit,5274.15,upi,Salary Payer,Hyderabad,success,active
+TXN001224,ACC00297,2026-11-20,12:04:12,credit,4162.16,neft,Online Store,New Delhi,success,active
+TXN001226,ACC00151,2026-10-06,06:51:30,debit,368.89,upi,Grocery Mart,Mysuru,success,active
+TXN001227,ACC00409,2026-12-04,11:29:36,debit,716.73,card,Cafe Central,Hyderabad,success,active
+TXN001228,ACC00157,2026-12-18,10:35:55,debit,8381.77,upi,ATM Cash,Mumbai,success,active
+TXN001230,ACC00181,2026-11-08,15:19:38,debit,384.58,neft,Grocery Mart,New Delhi,success,active
+TXN001232,ACC00016,2026-11-05,07:43:35,debit,787.48,atm,City Fuel,Pune,failed,active
+TXN001233,ACC00409,2026-11-12,00:06:00,credit,371.76,atm,Cafe Central,Bengaluru,success,active
+TXN001234,ACC00222,2026-12-09,20:04:02,credit,5585.73,imps,Grocery Mart,Hyderabad,success,active
+TXN001235,ACC00163,2026-12-04,12:18:36,credit,1921.87,imps,Grocery Mart,Pune,success,active
+TXN001236,ACC00341,2026-10-20,04:22:53,debit,827.33,imps,Travel Desk,Hyderabad,success,active
+TXN001237,ACC00260,2026-12-02,04:33:53,debit,385.38,atm,ATM Cash,Pune,pending,active
+TXN001238,ACC00278,2026-12-18,18:07:14,credit,9390.06,upi,Grocery Mart,Chennai,success,active
+TXN001240,ACC00084,2026-11-15,09:25:14,debit,4901.65,imps,Utility Payments,Kochi,success,active
+TXN001241,ACC00038,2026-10-13,23:35:13,debit,2962.04,atm,ATM Cash,Pune,success,active
+TXN001242,ACC00306,2026-12-06,19:58:09,credit,719.89,neft,Utility Payments,Bengaluru,success,active
+TXN001244,ACC00303,2026-12-13,10:29:33,debit,5147.75,atm,ATM Cash,New Delhi,success,active
+TXN001245,ACC00055,2026-12-03,02:32:49,debit,5231.83,imps,Cafe Central,Mysuru,failed,active
+TXN001246,ACC00111,2026-11-14,06:03:32,debit,185.51,neft,Online Store,Kochi,success,active
+TXN001248,ACC00262,2026-11-11,01:33:10,credit,1073.61,upi,Salary Payer,Pune,success,active
+TXN001249,ACC00329,2026-11-29,03:54:18,debit,431.25,neft,Grocery Mart,Chennai,success,active
+TXN001250,ACC00257,2026-11-05,03:12:55,credit,1574.58,upi,ATM Cash,Bengaluru,success,active
+TXN001252,ACC00353,2026-10-04,08:23:16,credit,760.17,neft,Utility Payments,Pune,success,active
+TXN001254,ACC00058,2026-11-03,08:13:27,debit,735.25,imps,Online Store,Hyderabad,success,active
+TXN001255,ACC00369,2026-12-17,12:35:59,debit,1128.36,atm,City Fuel,Hyderabad,success,active
+TXN001256,ACC00082,2026-11-20,05:23:29,debit,438.97,upi,Salary Payer,Mysuru,success,active
+TXN001257,ACC00226,2026-11-08,03:06:20,debit,5844.05,atm,Online Store,Kochi,success,active
+TXN001258,ACC00205,2026-12-14,17:50:10,credit,1984.82,upi,Salary Payer,New Delhi,success,active
+TXN001259,ACC00324,2026-11-03,13:26:25,credit,7292.22,card,Online Store,Pune,success,active
+TXN001260,ACC00019,2026-10-30,01:51:55,credit,1032.69,imps,Utility Payments,New Delhi,success,active
+TXN001261,ACC00045,2026-10-07,09:31:47,debit,700.09,imps,ATM Cash,Hyderabad,success,active
+TXN001262,ACC00175,2026-12-20,09:44:56,debit,7033.33,card,Online Store,Mumbai,success,active
+TXN001265,ACC00255,2026-11-06,08:07:59,credit,2490.02,upi,Grocery Mart,Bengaluru,success,active
+TXN001266,ACC00063,2026-10-02,13:00:41,credit,351.52,upi,Grocery Mart,New Delhi,success,active
+TXN001267,ACC00412,2026-12-13,15:36:49,debit,2468.32,card,Online Store,Mumbai,failed,active
+TXN001268,ACC00194,2026-12-19,20:13:33,credit,2171.88,card,Grocery Mart,Bengaluru,success,active
+TXN001269,ACC00406,2026-12-07,07:40:01,debit,4312.73,imps,Utility Payments,Mumbai,success,active
+TXN001271,ACC00022,2026-10-18,10:51:09,credit,4446.97,upi,Salary Payer,Pune,success,active
+TXN001272,ACC00213,2026-12-07,06:34:30,credit,1085.26,card,City Fuel,Bengaluru,success,active
+TXN001273,ACC00178,2026-11-26,20:20:10,debit,511.49,upi,Travel Desk,New Delhi,success,active
+TXN001274,ACC00210,2026-11-04,14:45:45,debit,9996.45,neft,Salary Payer,Mumbai,success,active
+TXN001275,ACC00131,2026-10-28,22:04:07,debit,263.3,upi,ATM Cash,Hyderabad,success,active
+TXN001276,ACC00235,2026-10-03,22:10:36,credit,291.05,upi,Salary Payer,Mysuru,success,active
+TXN001277,ACC00207,2026-12-06,18:56:03,debit,2132.67,imps,Salary Payer,New Delhi,pending,active
+TXN001278,ACC00079,2026-11-03,12:41:37,debit,6154.79,card,Salary Payer,Mumbai,success,active
+TXN001279,ACC00122,2026-11-15,07:06:25,debit,1464.91,imps,Cafe Central,Chennai,success,active
+TXN001280,ACC00062,2026-10-22,13:47:33,debit,3292.17,atm,Cafe Central,Mumbai,success,active
+TXN001281,ACC00355,2026-11-17,01:38:26,debit,164.71,atm,Utility Payments,New Delhi,success,active
+TXN001282,ACC00285,2026-10-11,05:46:55,credit,735.43,card,Cafe Central,Mysuru,success,active
+TXN001283,ACC00163,2026-11-11,23:10:17,debit,186.06,neft,Utility Payments,Mumbai,pending,active
+TXN001284,ACC00167,2026-12-16,04:39:13,debit,2644.96,atm,Grocery Mart,Chennai,success,active
+TXN001285,ACC00034,2026-10-28,11:21:52,debit,257.95,imps,Travel Desk,New Delhi,success,active
+TXN001286,ACC00122,2026-12-19,12:31:03,debit,337.71,upi,ATM Cash,Bengaluru,success,active
+TXN001287,ACC00389,2026-10-20,00:51:13,debit,2026.42,upi,ATM Cash,Hyderabad,success,active
+TXN001288,ACC00014,2026-10-28,20:42:37,debit,3504.57,card,Online Store,Mysuru,failed,active
+TXN001289,ACC00062,2026-10-04,13:33:19,debit,1033.84,neft,Salary Payer,Kochi,success,active
+TXN001291,ACC00219,2026-10-27,20:04:53,debit,2075.15,upi,Grocery Mart,Hyderabad,success,active
+TXN001292,ACC00014,2026-12-03,11:35:53,debit,977.08,card,Travel Desk,New Delhi,failed,active
+TXN001294,ACC00315,2026-10-12,02:58:28,credit,2132.16,neft,Salary Payer,Chennai,success,active
+TXN001295,ACC00145,2026-11-23,05:06:03,debit,2237.46,upi,Utility Payments,Mysuru,success,active
+TXN001296,ACC00161,2026-10-30,00:25:19,debit,2963.2,card,City Fuel,Mysuru,success,active
+TXN001297,ACC00266,2026-11-13,14:18:27,debit,1655.84,card,Grocery Mart,Bengaluru,success,active
+TXN001298,ACC00252,2026-10-07,07:58:59,debit,376.72,neft,ATM Cash,Kochi,success,active
+TXN001299,ACC00380,2026-11-09,22:30:07,debit,2417.14,upi,Travel Desk,Pune,success,active
+TXN001300,ACC00105,2026-12-11,09:36:38,debit,1210.29,imps,Grocery Mart,New Delhi,success,active
+TXN001301,ACC00116,2026-10-26,17:30:21,debit,747.89,card,ATM Cash,Mumbai,success,active
+TXN001302,ACC00066,2026-10-25,17:14:07,credit,902.68,imps,Grocery Mart,Chennai,success,active
+TXN001303,ACC00280,2026-12-12,07:38:42,debit,607.74,card,Salary Payer,Bengaluru,success,active
+TXN001306,ACC00293,2026-12-13,01:14:11,credit,448.77,atm,City Fuel,Kochi,success,active
+TXN001307,ACC00159,2026-11-19,00:01:30,debit,872.38,imps,Utility Payments,Hyderabad,success,active
+TXN001308,ACC00083,2026-12-19,12:26:39,credit,6086.03,upi,ATM Cash,Kochi,success,active
+TXN001309,ACC00227,2026-11-15,09:35:00,credit,3478.24,upi,Salary Payer,Hyderabad,success,active
+TXN001310,ACC00184,2026-10-21,16:20:03,debit,234.9,imps,Online Store,Mumbai,success,active
+TXN001313,ACC00384,2026-10-26,13:44:36,debit,374.65,upi,Utility Payments,Mumbai,success,active
+TXN001315,ACC00116,2026-10-14,16:07:52,debit,1127.52,upi,Online Store,Pune,success,active
+TXN001317,ACC00020,2026-10-23,08:44:45,debit,5950.69,imps,Utility Payments,New Delhi,success,active
+TXN001318,ACC00062,2026-10-18,13:59:15,debit,507.34,atm,Utility Payments,Pune,success,active
+TXN001320,ACC00215,2026-10-25,11:22:10,credit,130.59,upi,Cafe Central,Bengaluru,success,active
+TXN001321,ACC00275,2026-11-22,00:59:03,credit,838.78,imps,ATM Cash,Kochi,success,active
+TXN001322,ACC00048,2026-10-28,22:09:04,debit,798.54,card,Cafe Central,Chennai,failed,active
+TXN001323,ACC00359,2026-12-01,01:53:27,debit,3836.58,imps,Travel Desk,Kochi,success,active
+TXN001324,ACC00204,2026-12-11,05:08:57,debit,4439.52,upi,Utility Payments,Kochi,success,active
+TXN001325,ACC00066,2026-12-02,21:19:24,credit,3147.06,neft,Salary Payer,Mysuru,success,active
+TXN001326,ACC00131,2026-11-17,10:14:22,credit,314.02,upi,Cafe Central,Bengaluru,success,active
+TXN001327,ACC00096,2026-11-19,00:20:17,debit,2871.58,upi,Salary Payer,Chennai,failed,active
+TXN001328,ACC00190,2026-10-06,02:29:06,credit,2016.35,upi,Travel Desk,Bengaluru,success,active
+TXN001329,ACC00198,2026-10-29,13:52:05,debit,227.87,upi,City Fuel,Pune,success,active
+TXN001331,ACC00194,2026-12-05,10:56:08,credit,3422.03,imps,Online Store,Kochi,failed,active
+TXN001332,ACC00382,2026-10-05,00:21:11,credit,1012.22,upi,Utility Payments,New Delhi,success,active
+TXN001333,ACC00403,2026-10-08,05:58:48,debit,335.23,imps,Utility Payments,Kochi,success,active
+TXN001335,ACC00405,2026-10-27,09:45:42,debit,1744.18,neft,Travel Desk,Kochi,pending,active
+TXN001336,ACC00344,2026-11-18,15:43:11,debit,1115.6,atm,Salary Payer,Hyderabad,success,active
+TXN001337,ACC00345,2026-11-02,02:42:26,credit,256.73,imps,Cafe Central,New Delhi,success,active
+TXN001338,ACC00095,2026-11-22,13:16:08,debit,7986.89,upi,Online Store,Kochi,success,active
+TXN001339,ACC00185,2026-12-19,07:06:18,credit,3308.39,atm,Salary Payer,New Delhi,success,active
+TXN001340,ACC00148,2026-12-13,06:59:27,credit,866.64,atm,Online Store,Pune,success,active
+TXN001341,ACC00041,2026-12-10,15:02:30,debit,902.26,card,Online Store,Mumbai,success,active
+TXN001342,ACC00032,2026-11-04,04:32:06,debit,1736.26,imps,Travel Desk,Pune,success,active
+TXN001343,ACC00262,2026-11-27,19:05:28,debit,391.65,card,Travel Desk,New Delhi,success,active
+TXN001344,ACC00177,2026-11-23,01:23:15,credit,1673.51,imps,Cafe Central,Pune,success,active
+TXN001346,ACC00281,2026-11-18,21:59:36,debit,1129.43,card,Grocery Mart,Chennai,success,active
+TXN001347,ACC00036,2026-10-29,10:49:25,debit,376.69,card,Travel Desk,Pune,success,active
+TXN001348,ACC00353,2026-11-12,04:59:39,debit,396.2,atm,Online Store,New Delhi,success,active
+TXN001351,ACC00406,2026-10-22,01:43:19,debit,1491.3,neft,Utility Payments,Chennai,success,active
+TXN001352,ACC00269,2026-12-13,20:07:55,debit,162.17,upi,Travel Desk,Mumbai,success,active
+TXN001354,ACC00075,2026-11-23,21:35:49,debit,1922.17,imps,Utility Payments,Chennai,success,active
+TXN001355,ACC00180,2026-12-09,20:24:22,debit,1471.65,upi,Utility Payments,Hyderabad,success,active
+TXN001356,ACC00016,2026-12-20,18:55:34,debit,140.61,atm,City Fuel,Bengaluru,success,active
+TXN001357,ACC00071,2026-12-16,17:44:10,credit,1490.9,neft,Cafe Central,Bengaluru,success,active
+TXN001358,ACC00333,2026-11-16,17:45:57,debit,1748.58,card,Cafe Central,Chennai,success,active
+TXN001359,ACC00060,2026-10-27,07:58:59,debit,4375.44,card,Grocery Mart,New Delhi,success,active
+TXN001360,ACC00071,2026-10-15,09:56:11,debit,629.4,imps,Utility Payments,Kochi,success,active
+TXN001361,ACC00212,2026-12-04,02:10:47,debit,128.76,atm,ATM Cash,Pune,success,active
+TXN001362,ACC00039,2026-11-19,13:51:18,credit,447.3,upi,Grocery Mart,Chennai,success,active
+TXN001363,ACC00108,2026-11-11,14:44:19,debit,404.61,imps,Travel Desk,Mysuru,success,active
+TXN001365,ACC00266,2026-11-02,16:56:45,debit,80.1,neft,ATM Cash,Chennai,success,active
+TXN001366,ACC00405,2026-12-21,14:16:59,debit,774.06,card,Grocery Mart,Chennai,success,active
+TXN001368,ACC00259,2026-12-08,02:44:33,debit,1220.74,imps,Travel Desk,New Delhi,failed,active
+TXN001369,ACC00101,2026-10-07,14:45:43,debit,2970.0,imps,Grocery Mart,Pune,success,active
+TXN001370,ACC00160,2026-11-13,08:09:00,credit,234.68,card,Salary Payer,Pune,success,active
+TXN001371,ACC00074,2026-10-30,15:02:59,debit,244.21,atm,Salary Payer,Hyderabad,success,active
+TXN001372,ACC00350,2026-11-18,07:57:11,debit,5101.26,atm,Grocery Mart,Mysuru,pending,active
+TXN001373,ACC00078,2026-12-18,06:22:25,debit,1341.06,upi,City Fuel,New Delhi,success,active
+TXN001374,ACC00086,2026-12-21,06:58:20,credit,1343.82,neft,ATM Cash,New Delhi,success,active
+TXN001375,ACC00195,2026-10-24,15:41:20,credit,396.17,upi,Travel Desk,Pune,success,active
+TXN001376,ACC00181,2026-10-11,09:32:02,credit,1340.48,neft,Salary Payer,Mumbai,success,active
+TXN001377,ACC00132,2026-10-07,22:02:24,debit,385.32,imps,Cafe Central,Mysuru,success,active
+TXN001379,ACC00124,2026-12-05,15:51:51,credit,18542.69,neft,Cafe Central,Kochi,success,active
+TXN001380,ACC00384,2026-10-29,00:20:08,credit,1966.36,upi,Cafe Central,Bengaluru,success,active
+TXN001381,ACC00244,2026-11-13,03:55:36,debit,642.3,upi,Salary Payer,Kochi,success,active
+TXN001382,ACC00387,2026-10-21,22:46:26,credit,96.19,upi,Grocery Mart,Mysuru,success,active
+TXN001384,ACC00274,2026-10-22,17:16:14,credit,5737.98,card,Grocery Mart,Mysuru,success,active
+TXN001388,ACC00203,2026-10-20,06:52:20,debit,5336.31,imps,Grocery Mart,New Delhi,success,active
+TXN001390,ACC00104,2026-11-28,13:50:17,debit,808.62,neft,City Fuel,Chennai,success,active
+TXN001391,ACC00041,2026-10-31,01:41:43,debit,1301.95,upi,Cafe Central,Hyderabad,success,active
+TXN001392,ACC00372,2026-12-01,17:07:39,credit,647.01,imps,Utility Payments,Mumbai,success,active
+TXN001393,ACC00189,2026-12-02,04:28:54,debit,682.79,card,Online Store,Chennai,success,active
+TXN001394,ACC00059,2026-11-04,18:31:39,credit,1829.65,upi,City Fuel,Kochi,success,active
+TXN001395,ACC00277,2026-11-21,15:46:54,debit,1458.69,atm,ATM Cash,Bengaluru,success,active
+TXN001396,ACC00023,2026-10-25,22:37:35,debit,10214.93,upi,Salary Payer,Mysuru,success,active
+TXN001397,ACC00190,2026-10-27,10:39:21,debit,1879.66,atm,ATM Cash,New Delhi,success,active
+TXN001398,ACC00296,2026-10-24,19:24:38,debit,3832.01,imps,Salary Payer,Hyderabad,failed,active
+TXN001399,ACC00303,2026-10-03,01:50:08,credit,415.18,upi,Travel Desk,Hyderabad,success,active
+TXN001400,ACC00191,2026-12-05,21:28:53,credit,2049.1,card,Salary Payer,New Delhi,success,active
+TXN001401,ACC00156,2026-11-05,22:14:25,credit,588.17,imps,ATM Cash,Bengaluru,success,active
+TXN001402,ACC00353,2026-11-01,18:02:49,debit,1799.84,upi,Grocery Mart,New Delhi,success,active
+TXN001403,ACC00078,2026-10-02,07:35:08,debit,2412.73,imps,Online Store,Mumbai,success,active
+TXN001404,ACC00032,2026-11-10,23:49:01,debit,1273.94,imps,Utility Payments,Chennai,success,active
+TXN001405,ACC00066,2026-11-18,14:04:39,debit,13457.96,neft,ATM Cash,Mysuru,success,active
+TXN001406,ACC00337,2026-11-12,16:17:15,credit,5054.22,atm,Salary Payer,New Delhi,success,active
+TXN001407,ACC00198,2026-11-30,17:09:12,debit,3933.34,card,ATM Cash,Chennai,success,active
+TXN001408,ACC00016,2026-11-18,19:12:13,credit,2602.65,atm,Online Store,New Delhi,success,active
+TXN001409,ACC00071,2026-12-06,16:54:47,debit,7068.2,upi,Salary Payer,Pune,success,active
+TXN001410,ACC00012,2026-12-18,04:16:14,debit,288.02,upi,ATM Cash,Kochi,success,active
+TXN001411,ACC00343,2026-10-05,18:39:05,debit,4770.87,upi,Salary Payer,Pune,success,active
+TXN001412,ACC00194,2026-10-17,04:24:27,credit,449.78,imps,Cafe Central,Mysuru,failed,active
+TXN001413,ACC00029,2026-10-24,22:12:33,credit,689.29,upi,ATM Cash,Mysuru,success,active
+TXN001414,ACC00093,2026-11-05,09:49:58,debit,2124.71,imps,Online Store,Bengaluru,success,active
+TXN001415,ACC00259,2026-10-01,11:07:26,credit,4159.79,atm,Utility Payments,Pune,success,active
+TXN001416,ACC00250,2026-11-20,09:18:18,debit,382.38,card,Online Store,Chennai,failed,active
+TXN001417,ACC00345,2026-10-25,07:22:41,debit,725.93,atm,Online Store,Pune,success,active
+TXN001419,ACC00030,2026-10-22,04:37:23,credit,1005.9,card,Utility Payments,Mumbai,success,active
+TXN001420,ACC00015,2026-11-30,03:07:33,debit,2847.03,upi,City Fuel,Chennai,success,active
+TXN001421,ACC00166,2026-11-02,17:30:21,debit,37643.95,imps,Grocery Mart,Mumbai,success,active
+TXN001422,ACC00306,2026-10-14,03:45:13,debit,1843.31,upi,Salary Payer,Pune,success,active
+TXN001423,ACC00279,2026-11-11,19:53:16,debit,581.03,card,Utility Payments,Mysuru,success,active
+TXN001424,ACC00089,2026-10-09,18:41:19,credit,331.45,neft,Cafe Central,Mysuru,success,active
+TXN001425,ACC00277,2026-11-18,04:42:43,debit,875.46,upi,Travel Desk,Mumbai,success,active
+TXN001426,ACC00276,2026-10-25,11:20:01,debit,473.31,upi,Grocery Mart,Pune,success,active
+TXN001427,ACC00081,2026-10-11,23:27:08,debit,1934.39,atm,Travel Desk,New Delhi,success,active
+TXN001428,ACC00315,2026-10-04,08:58:23,debit,1904.59,imps,ATM Cash,New Delhi,success,active
+TXN001429,ACC00178,2026-12-21,11:45:47,debit,762.67,imps,ATM Cash,Chennai,success,active
+TXN001431,ACC00165,2026-10-11,15:55:57,debit,580.88,upi,ATM Cash,Mysuru,success,active
+TXN001432,ACC00324,2026-10-25,19:38:55,debit,1075.53,atm,City Fuel,Hyderabad,success,active
+TXN001433,ACC00293,2026-10-13,14:01:21,debit,2296.55,neft,Online Store,Bengaluru,success,active
+TXN001434,ACC00113,2026-10-01,10:48:39,credit,2957.37,upi,Travel Desk,Kochi,success,active
+TXN001435,ACC00318,2026-10-26,10:22:43,debit,4348.46,upi,Online Store,Mysuru,success,active
+TXN001436,ACC00164,2026-10-22,02:30:49,debit,1860.31,card,ATM Cash,New Delhi,success,active
+TXN001437,ACC00194,2026-11-09,04:02:56,credit,3466.54,atm,Travel Desk,New Delhi,success,active
+TXN001438,ACC00037,2026-12-02,03:04:07,debit,623.22,imps,Cafe Central,Hyderabad,success,active
+TXN001439,ACC00419,2026-10-31,19:09:49,debit,3035.35,atm,Online Store,Hyderabad,success,active
+TXN001440,ACC00353,2026-10-01,17:16:57,debit,2995.09,atm,Salary Payer,Mysuru,success,active
+TXN001441,ACC00082,2026-11-09,06:14:49,debit,5502.11,neft,Salary Payer,Kochi,pending,active
+TXN001442,ACC00236,2026-11-03,08:44:32,credit,228.51,upi,Cafe Central,Pune,success,active
+TXN001444,ACC00212,2026-10-04,13:30:44,credit,2760.43,card,Utility Payments,Chennai,success,active
+TXN001445,ACC00089,2026-12-13,04:57:55,debit,85.51,card,Utility Payments,Bengaluru,success,active
+TXN001447,ACC00113,2026-10-02,15:25:11,debit,3497.5,upi,Utility Payments,Mumbai,success,active
+TXN001448,ACC00141,2026-10-11,01:38:41,credit,681.04,upi,City Fuel,New Delhi,success,active
+TXN001449,ACC00157,2026-11-21,02:02:06,credit,788.25,upi,ATM Cash,Kochi,success,active
+TXN001450,ACC00375,2026-12-01,17:17:03,debit,414.0,card,Utility Payments,Hyderabad,success,active
+TXN001451,ACC00211,2026-10-27,19:08:47,credit,719.43,imps,ATM Cash,Chennai,success,active
+TXN001452,ACC00303,2026-11-07,03:56:31,debit,740.58,neft,Utility Payments,Kochi,success,active
+TXN001453,ACC00379,2026-11-25,02:22:37,credit,612.26,card,ATM Cash,Kochi,success,active
+TXN001456,ACC00382,2026-10-05,03:55:12,credit,913.15,upi,Utility Payments,Pune,success,active
+TXN001458,ACC00417,2026-11-24,23:45:01,credit,817.14,card,Cafe Central,Kochi,success,active
+TXN001459,ACC00271,2026-10-08,00:23:21,debit,1709.83,card,City Fuel,Mumbai,success,active
+TXN001460,ACC00056,2026-12-16,08:01:53,debit,680.7,upi,Salary Payer,Pune,success,active
+TXN001461,ACC00048,2026-10-22,21:46:52,debit,672.1,upi,City Fuel,Pune,success,active
+TXN001462,ACC00335,2026-12-07,03:37:24,credit,220.44,neft,Travel Desk,Pune,success,active
+TXN001463,ACC00133,2026-11-21,17:30:18,debit,251.8,upi,ATM Cash,Bengaluru,success,active
+TXN001464,ACC00338,2026-12-15,15:53:14,credit,362.49,neft,Online Store,Bengaluru,success,active
+TXN001465,ACC00393,2026-12-08,07:27:51,debit,1456.36,neft,City Fuel,Kochi,success,active
+TXN001466,ACC00271,2026-10-30,06:54:57,debit,3555.23,upi,Travel Desk,Hyderabad,success,active
+TXN001467,ACC00322,2026-10-26,07:13:01,credit,203.03,upi,Cafe Central,Kochi,success,active
+TXN001470,ACC00406,2026-11-08,15:20:52,credit,930.5,atm,Grocery Mart,Chennai,success,active
+TXN001471,ACC00344,2026-11-13,08:01:10,debit,3553.79,neft,ATM Cash,Chennai,success,active
+TXN001472,ACC00086,2026-11-09,09:52:47,debit,775.2,upi,Online Store,Mumbai,success,active
+TXN001474,ACC00210,2026-11-24,12:05:28,debit,5193.84,upi,City Fuel,Chennai,success,active
+TXN001475,ACC00355,2026-11-29,07:21:06,credit,1915.82,upi,Grocery Mart,Mumbai,failed,active
+TXN001476,ACC00220,2026-10-17,23:37:10,debit,566.74,imps,ATM Cash,Chennai,success,active
+TXN001477,ACC00254,2026-11-09,04:26:08,debit,1420.71,imps,Cafe Central,New Delhi,success,active
+TXN001478,ACC00068,2026-11-20,13:38:26,credit,529.77,upi,Cafe Central,Mumbai,success,active
+TXN001480,ACC00304,2026-11-07,16:03:16,debit,2029.08,card,Utility Payments,Hyderabad,pending,active
+TXN001482,ACC00038,2026-10-12,04:07:57,credit,1443.97,upi,Salary Payer,New Delhi,success,active
+TXN001483,ACC00033,2026-12-12,19:43:20,debit,1077.53,atm,Travel Desk,Hyderabad,success,active
+TXN001484,ACC00292,2026-11-09,20:48:31,credit,2089.49,upi,Online Store,New Delhi,success,active
+TXN001485,ACC00188,2026-12-08,08:24:50,credit,2783.17,imps,Salary Payer,Chennai,success,active
+TXN001486,ACC00357,2026-10-31,18:27:17,credit,1953.64,imps,Utility Payments,Hyderabad,success,active
+TXN001487,ACC00029,2026-10-18,14:28:22,debit,894.98,neft,Travel Desk,Bengaluru,success,active
+TXN001488,ACC00147,2026-11-30,00:05:57,credit,3081.99,neft,Salary Payer,Bengaluru,success,active
+TXN001489,ACC00015,2026-11-24,13:00:35,debit,506.2,atm,City Fuel,Hyderabad,success,active
+TXN001491,ACC00361,2026-11-17,06:03:58,debit,49.64,upi,Cafe Central,Chennai,success,active
+TXN001492,ACC00066,2026-11-28,14:46:40,debit,1129.87,upi,Salary Payer,Bengaluru,success,active
+TXN001493,ACC00137,2026-10-12,10:53:17,credit,532.96,imps,Cafe Central,Mysuru,success,active
+TXN001495,ACC00018,2026-11-20,04:13:39,credit,168.81,upi,Travel Desk,New Delhi,success,active
+TXN001496,ACC00400,2026-10-24,21:52:18,credit,634.49,upi,Grocery Mart,New Delhi,success,active
+TXN001497,ACC00373,2026-11-15,07:20:40,debit,1939.66,imps,Salary Payer,Bengaluru,success,active
+TXN001498,ACC00065,2026-10-25,03:15:55,debit,432.75,upi,City Fuel,Mumbai,success,active
+TXN001499,ACC00059,2026-10-22,08:37:06,credit,1824.86,imps,Salary Payer,Kochi,success,active
+TXN001500,ACC00291,2026-10-23,04:55:55,debit,694.35,imps,Utility Payments,Pune,success,active

@@ -1,0 +1,7 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,account_status,rejection_reason
+TXN000108,,2026-11-13,03:28:07,debit,5468.55,upi,ATM Cash,Mumbai,success,,Missing account ID
+TXN000109,ACC00412,,02:05:38,debit,456.07,upi,Salary Payer,Chennai,success,active,Invalid transaction date
+TXN000110,ACC00029,2026-10-19,,credit,3563.28,card,Travel Desk,Chennai,success,active,Invalid transaction time
+TXN000111,ACC00266,2026-12-02,16:14:41,credit,,upi,Online Store,Hyderabad,success,active,Missing or invalid amount
+,ACC00187,2026-11-28,12:34:56,credit,1181.29,imps,Online Store,Mumbai,success,inactive,Missing transaction ID
+TXN000113,ACC00117,,09:32:50,debit,2125.67,imps,Online Store,Pune,success,active,Invalid transaction date

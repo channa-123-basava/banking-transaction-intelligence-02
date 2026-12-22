@@ -1,0 +1,5 @@
+dataset_name,source_file,handover_original_records,handover_clean_records,handover_excluded_records,member1_strict_clean_records,member1_strict_flagged_records,member1_review_flagged_records,member1_reconciliation_diff,reconciliation_passed,notes
+Branch Master,data/handover/clean_branches.csv,12,12,0,12,0,0,0,True,12/12 passed all Member 1 strict checks.
+Customer Master,data/handover/clean_customers.csv,320,320,0,318,2,0,0,True,"2 customers (CUST0008 missing email, CUST0019 missing phone) flagged by strict required-field rule; legitimate retained NULLs per handover."
+Account Master,data/handover/clean_accounts.csv + invalid_accounts.csv,420,418,2,417,1,1,0,True,"418 clean_accounts validated (417 strict + 1 strict cascade ACC00087->CUST0008; 1 negative balance ACC00016 flagged for review) + 2 preserved in invalid_accounts.csv (ACC00011, ACC00021)."
+Transactions (Downstream Preserved),data/handover/final_transactions.csv + quarantined_transactions.csv,1261,1258,3,N/A (Untouched),N/A (Untouched),0,0,True,"Member 2 reported 1,503 original -> 1,261 clean -> 1,258 final + 3 quarantined; preserved untouched for Members 2-4."

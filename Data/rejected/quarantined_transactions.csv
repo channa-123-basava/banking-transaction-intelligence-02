@@ -1,0 +1,4 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,account_status,rejection_reason
+TXN000009,ACC00239,2026-10-24,20:21:04,credit,1160.32,upi,Cafe Central,Mysuru,success,active,Duplicate transaction ID - requires investigation
+TXN001418,ACC00011,2026-10-08,00:31:40,credit,1336.13,card,ATM Cash,Chennai,success,active,Invalid account reference
+TXN000009,ACC00239,2026-10-24,20:21:04,credit,1170.32,upi,Cafe Central,Mysuru,success,active,Duplicate transaction ID - requires investigation

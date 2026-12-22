@@ -1,0 +1,7 @@
+stage_order,pipeline_stage,dataset_domain,input_count,output_accepted_count,removed_or_separated_count,destination_or_disposition,reconciliation_formula,reconciliation_passed
+1,Master Data Cleaning,Branches,12,12,0,clean_branches.csv,12 = 12 + 0,True
+2,Master Data Cleaning,Customers,320,320,0,clean_customers.csv (2 NULL fields preserved),320 = 320 + 0,True
+3,Master Data Cleaning,Accounts,420,418,2,418 clean_accounts.csv + 2 invalid_accounts.csv (ACC00011; ACC00021),420 = 418 + 2,True
+4,Transaction Stage 1: Exact Deduplication,Transactions,1503,1501,2,2 byte-identical rows -> duplicate_transactions.csv,1503 = 1501 + 2,True
+5,Transaction Stage 2: Schema & Status Cleaning,Transactions,1501,1261,240,6 incomplete_transactions.csv + 234 invalid_transactions.csv (227 inactive/blocked + 3 zero/neg + 4 bad domain/FK),1501 = 1261 + 6 + 234,True
+6,Transaction Stage 3: Conflicting ID & Account FK Gate,Transactions,1261,1258,3,1258 final_transactions.csv + 3 quarantined_transactions.csv (2x TXN000009; 1x TXN001418),1261 = 1258 + 3,True

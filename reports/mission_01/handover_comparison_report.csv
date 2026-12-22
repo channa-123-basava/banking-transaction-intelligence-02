@@ -1,0 +1,4 @@
+dataset,regenerated_rows,handover_rows,row_count_match,pk_set_exact_match,only_in_regenerated,only_in_handover
+Customers,320,320,True,True,0,0
+Accounts,418,418,True,True,0,0
+Branches,12,12,True,True,0,0

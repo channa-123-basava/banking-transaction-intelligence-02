@@ -1,0 +1,13 @@
+branch_id,branch_name,city,state,active_or_total_accounts,total_transactions,total_amount
+BR006,Anna Nagar Branch,Chennai,Tamil Nadu,38,136,311846.25
+BR010,Delhi Connaught Branch,New Delhi,Delhi,34,130,492775.77
+BR012,Mysuru Branch,Mysuru,Karnataka,42,121,295846.17
+BR007,Hyderabad Hitech Branch,Hyderabad,Telangana,39,118,201061.91
+BR003,Koramangala Branch,Bengaluru,Karnataka,40,109,760294.42
+BR009,Mumbai Fort Branch,Mumbai,Maharashtra,34,108,194330.51
+BR001,Mg Road Branch,Bengaluru,Karnataka,35,99,221426.82
+BR005,Chennai Central Branch,Chennai,Tamil Nadu,33,98,231021.69
+BR008,Pune Camp Branch,Pune,Maharashtra,32,96,205012.34
+BR004,Indiranagar Branch,Bengaluru,Karnataka,32,87,139400.95
+BR002,Whitefield Branch,Bengaluru,Karnataka,33,84,188112.50
+BR011,Kochi Marine Drive Branch,Kochi,Kerala,26,72,124727.54

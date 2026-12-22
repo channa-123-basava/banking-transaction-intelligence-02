@@ -1,0 +1,3 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance,rejection_reason
+ACC00011,CUST9999,savings,Mysuru Branch,2023-01-20,active,92484.31,"Invalid date, balance, status or customer/branch relationship"
+ACC00021,CUST0211,savings,Unknown Branch,2022-12-13,inactive,31860.08,"Invalid date, balance, status or customer/branch relationship"

@@ -1,0 +1,12 @@
+metric,value
+Total transactions evaluated (accepted + inactive/blocked stream),1485
+Final accepted transactions evaluated,1258
+Total suspicious alerts requiring investigation,255
+Alerts in FINAL_ACCEPTED stream,28
+Alerts in ETL_INACTIVE_BLOCKED_REVIEW stream,227
+Unique accounts flagged for investigation,76
+High-risk accounts,6
+High-risk transaction alerts,19
+Medium-risk transaction alerts,223
+Low-risk transaction alerts,13
+R04 pairs marked not evaluable (missing coords),0

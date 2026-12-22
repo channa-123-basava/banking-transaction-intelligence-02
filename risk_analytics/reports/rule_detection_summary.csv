@@ -1,0 +1,9 @@
+rule_id,rule_name,risk_points,detected_transactions
+R01,High Value Transaction,30,5
+R02,Extreme Value Transaction,50,8
+R03,Rapid Transactions,30,2
+R04,Late Night Transaction,10,275
+R05,Repeated Failed Transactions,30,1
+R06,Unusual Spending,25,9
+R07,Geographic Anomaly,30,4
+R08,Restricted Account Activity,40,0

@@ -1,0 +1,13 @@
+metric,count,stage
+Raw transactions input,1503,Stage 0
+Exact duplicate rows removed,2,Stage 1
+Deduplicated transactions,1501,Stage 1
+Incomplete required fields,6,Stage 2
+Inactive or blocked account references,227,Stage 2
+Negative amounts flagged for reversal/refund review,2,Stage 2
+Zero amount transactions,1,Stage 2
+Invalid domain values / unknown account,4,Stage 2
+Clean transactions before Stage 3 quarantine,1261,Stage 2
+Quarantined conflicting duplicate IDs (TXN000009),2,Stage 3
+Quarantined rejected-account references (TXN001418),1,Stage 3
+Final accepted transactions (MySQL ready),1258,Stage 3

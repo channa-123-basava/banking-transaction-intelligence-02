@@ -1,0 +1,8 @@
+dataset_name,file_status,check_type,target_column,is_primary_key,total_rows,non_missing_count,missing_count,unique_count,duplicate_group_count,extra_duplicate_rows,total_rows_affected,notes
+Customer Master,MISSING_FILE,EXACT_ROW,__ALL_COLUMNS__,False,0,0,0,0,0,0,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Customer Master,MISSING_FILE,PRIMARY_KEY,customer_id,True,0,0,0,0,0,0,0,Missing expected CSV file 'customer_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,EXACT_ROW,__ALL_COLUMNS__,False,0,0,0,0,0,0,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,PRIMARY_KEY,account_id,True,0,0,0,0,0,0,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Account Master,MISSING_FILE,ID_COLUMN,customer_id,False,0,0,0,0,0,0,0,Missing expected CSV file 'account_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Branch Master,MISSING_FILE,EXACT_ROW,__ALL_COLUMNS__,False,0,0,0,0,0,0,0,Missing expected CSV file 'branch_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.
+Branch Master,MISSING_FILE,PRIMARY_KEY,branch_id,True,0,0,0,0,0,0,0,Missing expected CSV file 'branch_master.csv' in C:\Users\khamu\OneDrive\Desktop\banking-transaction-intelligence-02\data\raw.

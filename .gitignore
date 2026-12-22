@@ -1,0 +1,28 @@
+# Python & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Logs & Scratch
+logs/*.log
+demo/logs/*.log
+*.tmp
+
+# OS / IDE / Office Lock Files
+.DS_Store
+Thumbs.db
+~$*
+~$*.xlsx
+
+# Supplied / Local Scratch Handover Copies (Canonical tracked under output/final_handover/)
+data/handover/
+final_handover/
+screenshots/member1/incoming/

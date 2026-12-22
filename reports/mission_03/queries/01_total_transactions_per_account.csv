@@ -1,0 +1,419 @@
+account_id,customer_id,branch_name,account_status,total_transactions,total_amount
+ACC00066,CUST0284,Anna Nagar Branch,active,11,27344.73
+ACC00050,CUST0136,Koramangala Branch,active,10,570158.98
+ACC00259,CUST0052,Koramangala Branch,active,10,20801.46
+ACC00041,CUST0037,Indiranagar Branch,active,9,8816.38
+ACC00281,CUST0266,Mumbai Fort Branch,active,9,12237.97
+ACC00056,CUST0314,Mumbai Fort Branch,active,8,10898.38
+ACC00131,CUST0294,Delhi Connaught Branch,active,8,8478.15
+ACC00029,CUST0013,Kochi Marine Drive Branch,active,7,6357.44
+ACC00032,CUST0256,Mumbai Fort Branch,active,7,10090.69
+ACC00105,CUST0118,Hyderabad Hitech Branch,active,7,6330.95
+ACC00181,CUST0099,Delhi Connaught Branch,active,7,7212.58
+ACC00211,CUST0059,Mysuru Branch,active,7,8205.10
+ACC00240,CUST0193,Mg Road Branch,active,7,10260.80
+ACC00262,CUST0181,Pune Camp Branch,active,7,12166.67
+ACC00271,CUST0192,Mysuru Branch,active,7,15359.73
+ACC00303,CUST0167,Chennai Central Branch,active,7,13574.88
+ACC00324,CUST0285,Hyderabad Hitech Branch,active,7,16736.52
+ACC00336,CUST0040,Chennai Central Branch,active,7,18423.38
+ACC00346,CUST0319,Anna Nagar Branch,active,7,15466.07
+ACC00353,CUST0150,Koramangala Branch,active,7,8957.43
+ACC00382,CUST0034,Mg Road Branch,active,7,14418.95
+ACC00404,CUST0145,Pune Camp Branch,active,7,14720.07
+ACC00419,CUST0171,Whitefield Branch,active,7,21663.81
+ACC00016,CUST0188,Anna Nagar Branch,active,6,10487.88
+ACC00019,CUST0092,Anna Nagar Branch,active,6,15113.86
+ACC00031,CUST0146,Chennai Central Branch,active,6,12936.41
+ACC00064,CUST0087,Anna Nagar Branch,active,6,6759.50
+ACC00071,CUST0228,Mg Road Branch,active,6,15235.83
+ACC00077,CUST0163,Mysuru Branch,active,6,5164.06
+ACC00101,CUST0057,Whitefield Branch,active,6,10184.42
+ACC00111,CUST0218,Mg Road Branch,active,6,12550.36
+ACC00113,CUST0290,Chennai Central Branch,active,6,21881.09
+ACC00122,CUST0257,Anna Nagar Branch,active,6,4005.19
+ACC00140,CUST0017,Indiranagar Branch,active,6,4592.33
+ACC00151,CUST0239,Delhi Connaught Branch,active,6,7191.84
+ACC00155,CUST0009,Pune Camp Branch,active,6,8249.94
+ACC00194,CUST0057,Koramangala Branch,active,6,10481.19
+ACC00196,CUST0057,Delhi Connaught Branch,active,6,9359.92
+ACC00244,CUST0084,Delhi Connaught Branch,active,6,6048.55
+ACC00255,CUST0242,Mysuru Branch,active,6,90830.06
+ACC00274,CUST0207,Delhi Connaught Branch,active,6,8040.64
+ACC00286,CUST0020,Indiranagar Branch,active,6,14491.58
+ACC00291,CUST0149,Mg Road Branch,active,6,6580.00
+ACC00309,CUST0058,Mysuru Branch,active,6,11314.63
+ACC00329,CUST0242,Hyderabad Hitech Branch,active,6,11248.46
+ACC00343,CUST0222,Hyderabad Hitech Branch,active,6,8673.78
+ACC00345,CUST0046,Mysuru Branch,active,6,5619.71
+ACC00350,CUST0129,Delhi Connaught Branch,active,6,9222.67
+ACC00375,CUST0151,Hyderabad Hitech Branch,active,6,6709.49
+ACC00405,CUST0311,Mysuru Branch,active,6,6828.92
+ACC00408,CUST0148,Anna Nagar Branch,active,6,16875.95
+ACC00417,CUST0023,Mumbai Fort Branch,active,6,16060.84
+ACC00012,CUST0093,Mumbai Fort Branch,active,5,11975.99
+ACC00023,CUST0094,Delhi Connaught Branch,active,5,16446.71
+ACC00036,CUST0045,Kochi Marine Drive Branch,active,5,10764.22
+ACC00043,CUST0145,Hyderabad Hitech Branch,active,5,7699.71
+ACC00045,CUST0092,Chennai Central Branch,active,5,14963.77
+ACC00046,CUST0062,Delhi Connaught Branch,active,5,4620.25
+ACC00048,CUST0050,Koramangala Branch,active,5,11894.06
+ACC00049,CUST0009,Delhi Connaught Branch,active,5,21396.91
+ACC00055,CUST0093,Anna Nagar Branch,active,5,12257.80
+ACC00058,CUST0023,Pune Camp Branch,active,5,5371.44
+ACC00059,CUST0301,Chennai Central Branch,active,5,10856.05
+ACC00067,CUST0072,Mg Road Branch,active,5,33647.95
+ACC00074,CUST0057,Delhi Connaught Branch,active,5,5216.35
+ACC00084,CUST0209,Kochi Marine Drive Branch,active,5,8729.24
+ACC00089,CUST0011,Delhi Connaught Branch,active,5,3953.93
+ACC00095,CUST0038,Koramangala Branch,active,5,12427.68
+ACC00096,CUST0313,Whitefield Branch,active,5,5785.37
+ACC00102,CUST0136,Mg Road Branch,active,5,18802.72
+ACC00116,CUST0134,Pune Camp Branch,active,5,7350.79
+ACC00124,CUST0158,Chennai Central Branch,active,5,26841.50
+ACC00145,CUST0273,Kochi Marine Drive Branch,active,5,7320.95
+ACC00154,CUST0054,Mumbai Fort Branch,active,5,5037.97
+ACC00161,CUST0178,Koramangala Branch,active,5,11515.02
+ACC00164,CUST0263,Hyderabad Hitech Branch,active,5,7994.74
+ACC00178,CUST0241,Mumbai Fort Branch,active,5,5358.76
+ACC00188,CUST0241,Koramangala Branch,active,5,8127.05
+ACC00195,CUST0052,Kochi Marine Drive Branch,active,5,18293.46
+ACC00218,CUST0062,Mg Road Branch,active,5,4896.15
+ACC00222,CUST0210,Anna Nagar Branch,active,5,15542.50
+ACC00231,CUST0123,Hyderabad Hitech Branch,active,5,14701.77
+ACC00235,CUST0149,Anna Nagar Branch,active,5,6974.99
+ACC00250,CUST0265,Hyderabad Hitech Branch,active,5,5090.96
+ACC00258,CUST0168,Pune Camp Branch,active,5,9727.56
+ACC00263,CUST0205,Indiranagar Branch,active,5,13036.42
+ACC00269,CUST0004,Koramangala Branch,active,5,6587.72
+ACC00278,CUST0285,Mysuru Branch,active,5,13786.60
+ACC00296,CUST0069,Pune Camp Branch,active,5,7366.79
+ACC00306,CUST0044,Delhi Connaught Branch,active,5,5236.02
+ACC00325,CUST0011,Mg Road Branch,active,5,9678.89
+ACC00330,CUST0035,Pune Camp Branch,active,5,9946.96
+ACC00337,CUST0064,Anna Nagar Branch,active,5,10773.23
+ACC00344,CUST0169,Kochi Marine Drive Branch,active,5,15536.42
+ACC00357,CUST0294,Whitefield Branch,active,5,11037.38
+ACC00359,CUST0296,Indiranagar Branch,active,5,13082.58
+ACC00363,CUST0105,Mumbai Fort Branch,active,5,9850.72
+ACC00369,CUST0307,Delhi Connaught Branch,active,5,9778.09
+ACC00384,CUST0278,Delhi Connaught Branch,active,5,8900.97
+ACC00406,CUST0182,Mysuru Branch,active,5,12245.08
+ACC00413,CUST0119,Delhi Connaught Branch,active,5,3203.63
+ACC00003,CUST0034,Indiranagar Branch,active,4,9470.98
+ACC00015,CUST0148,Pune Camp Branch,active,4,5104.85
+ACC00020,CUST0071,Chennai Central Branch,active,4,7989.15
+ACC00022,CUST0262,Kochi Marine Drive Branch,active,4,11312.37
+ACC00027,CUST0118,Chennai Central Branch,active,4,10843.10
+ACC00030,CUST0108,Mg Road Branch,active,4,13676.44
+ACC00038,CUST0248,Mumbai Fort Branch,active,4,5111.13
+ACC00082,CUST0220,Mysuru Branch,active,4,9897.94
+ACC00083,CUST0255,Koramangala Branch,active,4,8553.10
+ACC00086,CUST0318,Mysuru Branch,active,4,4055.61
+ACC00093,CUST0219,Whitefield Branch,active,4,4759.35
+ACC00104,CUST0017,Whitefield Branch,active,4,3102.20
+ACC00121,CUST0229,Chennai Central Branch,active,4,2333.83
+ACC00123,CUST0054,Mumbai Fort Branch,active,4,8417.81
+ACC00130,CUST0282,Delhi Connaught Branch,active,4,12968.06
+ACC00137,CUST0090,Delhi Connaught Branch,active,4,1865.90
+ACC00141,CUST0073,Mysuru Branch,active,4,5948.97
+ACC00148,CUST0012,Delhi Connaught Branch,active,4,8097.33
+ACC00159,CUST0086,Mysuru Branch,active,4,4122.25
+ACC00160,CUST0264,Hyderabad Hitech Branch,active,4,8095.77
+ACC00163,CUST0146,Chennai Central Branch,active,4,5683.70
+ACC00165,CUST0014,Indiranagar Branch,active,4,2969.56
+ACC00167,CUST0136,Anna Nagar Branch,active,4,6528.46
+ACC00173,CUST0105,Indiranagar Branch,active,4,5864.31
+ACC00174,CUST0241,Mumbai Fort Branch,active,4,4748.30
+ACC00177,CUST0173,Hyderabad Hitech Branch,active,4,4085.43
+ACC00180,CUST0149,Mg Road Branch,active,4,7561.05
+ACC00198,CUST0264,Hyderabad Hitech Branch,active,4,7682.64
+ACC00207,CUST0058,Mumbai Fort Branch,active,4,9580.76
+ACC00213,CUST0305,Pune Camp Branch,active,4,8462.52
+ACC00214,CUST0313,Pune Camp Branch,active,4,12187.47
+ACC00220,CUST0071,Hyderabad Hitech Branch,active,4,10450.58
+ACC00223,CUST0303,Hyderabad Hitech Branch,active,4,7429.50
+ACC00226,CUST0236,Anna Nagar Branch,active,4,9607.28
+ACC00230,CUST0177,Mysuru Branch,active,4,5027.44
+ACC00233,CUST0119,Pune Camp Branch,active,4,7042.96
+ACC00239,CUST0298,Pune Camp Branch,active,4,6992.33
+ACC00275,CUST0250,Anna Nagar Branch,active,4,20066.05
+ACC00277,CUST0269,Chennai Central Branch,active,4,7057.29
+ACC00293,CUST0097,Whitefield Branch,active,4,8490.39
+ACC00297,CUST0286,Mumbai Fort Branch,active,4,7940.81
+ACC00305,CUST0025,Mumbai Fort Branch,active,4,5358.65
+ACC00310,CUST0103,Anna Nagar Branch,active,4,12261.74
+ACC00315,CUST0169,Mysuru Branch,active,4,4913.36
+ACC00318,CUST0085,Delhi Connaught Branch,active,4,284950.51
+ACC00322,CUST0066,Indiranagar Branch,active,4,4664.96
+ACC00341,CUST0034,Anna Nagar Branch,active,4,17000.23
+ACC00348,CUST0015,Koramangala Branch,active,4,3057.83
+ACC00355,CUST0028,Mysuru Branch,active,4,9704.11
+ACC00365,CUST0170,Mg Road Branch,active,4,6795.27
+ACC00366,CUST0158,Mg Road Branch,active,4,3893.51
+ACC00370,CUST0122,Mg Road Branch,active,4,15260.70
+ACC00371,CUST0258,Mg Road Branch,active,4,15128.39
+ACC00372,CUST0128,Kochi Marine Drive Branch,active,4,7863.36
+ACC00373,CUST0255,Whitefield Branch,active,4,3726.31
+ACC00374,CUST0188,Whitefield Branch,active,4,15476.37
+ACC00400,CUST0126,Pune Camp Branch,active,4,5809.17
+ACC00409,CUST0094,Hyderabad Hitech Branch,active,4,1882.71
+ACC00412,CUST0178,Anna Nagar Branch,active,4,11198.13
+ACC00002,CUST0245,Pune Camp Branch,active,3,8559.93
+ACC00004,CUST0154,Pune Camp Branch,active,3,4554.86
+ACC00007,CUST0224,Mysuru Branch,active,3,7508.72
+ACC00009,CUST0194,Anna Nagar Branch,active,3,5317.51
+ACC00014,CUST0083,Hyderabad Hitech Branch,active,3,5320.36
+ACC00018,CUST0132,Mg Road Branch,active,3,2847.02
+ACC00024,CUST0276,Mg Road Branch,active,3,2439.82
+ACC00034,CUST0269,Indiranagar Branch,active,3,7874.58
+ACC00035,CUST0076,Hyderabad Hitech Branch,active,3,4447.04
+ACC00037,CUST0224,Koramangala Branch,active,3,2605.40
+ACC00042,CUST0125,Koramangala Branch,active,3,7176.58
+ACC00062,CUST0254,Hyderabad Hitech Branch,active,3,4833.35
+ACC00063,CUST0080,Whitefield Branch,active,3,6357.09
+ACC00070,CUST0036,Koramangala Branch,active,3,4067.95
+ACC00072,CUST0267,Kochi Marine Drive Branch,active,3,1667.16
+ACC00073,CUST0185,Kochi Marine Drive Branch,active,3,4748.63
+ACC00075,CUST0050,Mg Road Branch,active,3,2967.43
+ACC00076,CUST0136,Chennai Central Branch,active,3,6540.95
+ACC00081,CUST0095,Indiranagar Branch,active,3,5211.87
+ACC00094,CUST0233,Whitefield Branch,active,3,1695.87
+ACC00097,CUST0103,Chennai Central Branch,active,3,8977.88
+ACC00106,CUST0216,Delhi Connaught Branch,active,3,7795.60
+ACC00110,CUST0252,Delhi Connaught Branch,active,3,7399.16
+ACC00119,CUST0076,Mysuru Branch,active,3,10402.91
+ACC00126,CUST0286,Anna Nagar Branch,active,3,3673.43
+ACC00128,CUST0047,Koramangala Branch,active,3,8308.57
+ACC00132,CUST0031,Indiranagar Branch,active,3,3600.31
+ACC00144,CUST0140,Kochi Marine Drive Branch,active,3,1849.98
+ACC00147,CUST0032,Kochi Marine Drive Branch,active,3,5177.91
+ACC00153,CUST0110,Anna Nagar Branch,active,3,4243.03
+ACC00156,CUST0047,Kochi Marine Drive Branch,active,3,3374.29
+ACC00157,CUST0021,Whitefield Branch,active,3,9572.88
+ACC00158,CUST0276,Indiranagar Branch,active,3,1784.69
+ACC00162,CUST0173,Indiranagar Branch,active,3,4346.94
+ACC00170,CUST0237,Pune Camp Branch,active,3,5401.26
+ACC00176,CUST0162,Mumbai Fort Branch,active,3,3201.81
+ACC00190,CUST0039,Anna Nagar Branch,active,3,4614.85
+ACC00191,CUST0244,Delhi Connaught Branch,active,3,9367.06
+ACC00192,CUST0028,Mumbai Fort Branch,active,3,9443.83
+ACC00200,CUST0128,Delhi Connaught Branch,active,3,5636.95
+ACC00202,CUST0317,Anna Nagar Branch,active,3,17374.05
+ACC00203,CUST0274,Hyderabad Hitech Branch,active,3,8069.88
+ACC00210,CUST0126,Anna Nagar Branch,active,3,16357.86
+ACC00215,CUST0306,Mysuru Branch,active,3,9375.08
+ACC00217,CUST0146,Whitefield Branch,active,3,10316.84
+ACC00219,CUST0198,Chennai Central Branch,active,3,7416.50
+ACC00224,CUST0093,Mysuru Branch,active,3,2528.07
+ACC00227,CUST0003,Hyderabad Hitech Branch,active,3,4969.97
+ACC00232,CUST0266,Anna Nagar Branch,active,3,4169.00
+ACC00236,CUST0009,Koramangala Branch,active,3,3032.61
+ACC00241,CUST0120,Pune Camp Branch,active,3,3071.98
+ACC00242,CUST0156,Anna Nagar Branch,active,3,3595.60
+ACC00252,CUST0180,Whitefield Branch,active,3,15809.64
+ACC00254,CUST0124,Mysuru Branch,active,3,6187.12
+ACC00256,CUST0087,Koramangala Branch,active,3,1957.21
+ACC00260,CUST0101,Indiranagar Branch,active,3,2726.87
+ACC00276,CUST0056,Kochi Marine Drive Branch,active,3,1872.73
+ACC00279,CUST0031,Delhi Connaught Branch,active,3,4770.63
+ACC00280,CUST0151,Koramangala Branch,active,3,5700.29
+ACC00285,CUST0152,Mumbai Fort Branch,active,3,10330.46
+ACC00292,CUST0063,Mysuru Branch,active,3,10519.36
+ACC00301,CUST0034,Indiranagar Branch,active,3,8358.58
+ACC00302,CUST0136,Koramangala Branch,active,3,16172.09
+ACC00308,CUST0276,Indiranagar Branch,active,3,10118.62
+ACC00311,CUST0111,Koramangala Branch,active,3,4026.76
+ACC00317,CUST0110,Hyderabad Hitech Branch,active,3,3682.62
+ACC00320,CUST0196,Indiranagar Branch,active,3,5784.35
+ACC00327,CUST0224,Koramangala Branch,active,3,12216.64
+ACC00333,CUST0148,Mumbai Fort Branch,active,3,3656.65
+ACC00334,CUST0199,Mumbai Fort Branch,active,3,8753.38
+ACC00335,CUST0131,Delhi Connaught Branch,active,3,8006.75
+ACC00351,CUST0020,Mysuru Branch,active,3,5495.77
+ACC00352,CUST0104,Hyderabad Hitech Branch,active,3,3226.56
+ACC00361,CUST0257,Kochi Marine Drive Branch,active,3,1382.72
+ACC00368,CUST0311,Hyderabad Hitech Branch,active,3,8044.01
+ACC00380,CUST0062,Anna Nagar Branch,active,3,4886.46
+ACC00387,CUST0185,Whitefield Branch,active,3,2424.75
+ACC00389,CUST0214,Hyderabad Hitech Branch,active,3,4921.35
+ACC00393,CUST0257,Chennai Central Branch,active,3,2945.91
+ACC00396,CUST0297,Whitefield Branch,active,3,2635.76
+ACC00401,CUST0248,Whitefield Branch,active,3,18016.05
+ACC00005,CUST0201,Mysuru Branch,active,2,4050.76
+ACC00008,CUST0077,Mg Road Branch,active,2,4696.37
+ACC00013,CUST0098,Indiranagar Branch,active,2,2322.47
+ACC00017,CUST0117,Anna Nagar Branch,active,2,1608.05
+ACC00026,CUST0054,Chennai Central Branch,active,2,2031.88
+ACC00033,CUST0043,Hyderabad Hitech Branch,active,2,1880.51
+ACC00039,CUST0194,Mumbai Fort Branch,active,2,1301.24
+ACC00051,CUST0129,Chennai Central Branch,active,2,2955.21
+ACC00054,CUST0299,Mysuru Branch,active,2,1589.75
+ACC00060,CUST0045,Mumbai Fort Branch,active,2,10176.46
+ACC00061,CUST0189,Mysuru Branch,active,2,2095.69
+ACC00065,CUST0153,Whitefield Branch,active,2,1437.30
+ACC00068,CUST0213,Pune Camp Branch,active,2,1447.35
+ACC00069,CUST0145,Indiranagar Branch,active,2,2096.85
+ACC00078,CUST0177,Hyderabad Hitech Branch,active,2,3753.79
+ACC00080,CUST0161,Whitefield Branch,active,2,1942.00
+ACC00085,CUST0001,Mumbai Fort Branch,active,2,1208.59
+ACC00087,CUST0008,Delhi Connaught Branch,active,2,1358.88
+ACC00100,CUST0148,Mysuru Branch,active,2,1547.46
+ACC00103,CUST0068,Mg Road Branch,active,2,2050.65
+ACC00108,CUST0114,Hyderabad Hitech Branch,active,2,10003.20
+ACC00112,CUST0267,Pune Camp Branch,active,2,2906.08
+ACC00114,CUST0263,Kochi Marine Drive Branch,active,2,5874.67
+ACC00127,CUST0086,Mg Road Branch,active,2,731.80
+ACC00134,CUST0050,Whitefield Branch,active,2,2165.66
+ACC00139,CUST0164,Mumbai Fort Branch,active,2,4485.65
+ACC00142,CUST0001,Mumbai Fort Branch,active,2,3236.12
+ACC00152,CUST0264,Koramangala Branch,active,2,1311.45
+ACC00166,CUST0030,Pune Camp Branch,active,2,39020.54
+ACC00169,CUST0175,Whitefield Branch,active,2,958.12
+ACC00175,CUST0065,Pune Camp Branch,active,2,7425.45
+ACC00182,CUST0118,Anna Nagar Branch,active,2,1762.65
+ACC00184,CUST0071,Chennai Central Branch,active,2,6348.65
+ACC00185,CUST0201,Anna Nagar Branch,active,2,4334.17
+ACC00201,CUST0224,Mysuru Branch,active,2,6101.60
+ACC00205,CUST0317,Mg Road Branch,active,2,3437.27
+ACC00208,CUST0144,Mysuru Branch,active,2,2966.09
+ACC00212,CUST0281,Hyderabad Hitech Branch,active,2,2889.19
+ACC00221,CUST0152,Mumbai Fort Branch,active,2,5106.08
+ACC00234,CUST0228,Koramangala Branch,active,2,974.62
+ACC00237,CUST0170,Whitefield Branch,active,2,15977.15
+ACC00243,CUST0199,Chennai Central Branch,active,2,10525.34
+ACC00245,CUST0093,Hyderabad Hitech Branch,active,2,2178.93
+ACC00251,CUST0112,Mysuru Branch,active,2,2219.35
+ACC00253,CUST0051,Whitefield Branch,active,2,3473.32
+ACC00257,CUST0043,Chennai Central Branch,active,2,2147.13
+ACC00261,CUST0145,Chennai Central Branch,active,2,2402.91
+ACC00264,CUST0217,Chennai Central Branch,active,2,9269.41
+ACC00265,CUST0271,Indiranagar Branch,active,2,1573.25
+ACC00266,CUST0022,Delhi Connaught Branch,active,2,1735.94
+ACC00267,CUST0116,Whitefield Branch,active,2,1615.45
+ACC00268,CUST0001,Koramangala Branch,active,2,6664.28
+ACC00283,CUST0269,Chennai Central Branch,active,2,3637.54
+ACC00287,CUST0109,Pune Camp Branch,active,2,5158.51
+ACC00290,CUST0188,Mysuru Branch,active,2,7565.10
+ACC00294,CUST0218,Hyderabad Hitech Branch,active,2,3982.46
+ACC00304,CUST0057,Hyderabad Hitech Branch,active,2,2781.51
+ACC00312,CUST0116,Mysuru Branch,active,2,2669.77
+ACC00313,CUST0079,Anna Nagar Branch,active,2,3895.63
+ACC00316,CUST0115,Kochi Marine Drive Branch,active,2,2109.62
+ACC00321,CUST0134,Mg Road Branch,active,2,3859.91
+ACC00323,CUST0257,Pune Camp Branch,active,2,2068.42
+ACC00331,CUST0017,Chennai Central Branch,active,2,2697.28
+ACC00338,CUST0273,Indiranagar Branch,active,2,2275.97
+ACC00349,CUST0068,Whitefield Branch,active,2,3334.23
+ACC00362,CUST0314,Indiranagar Branch,active,2,1816.03
+ACC00364,CUST0160,Mg Road Branch,active,2,3184.30
+ACC00377,CUST0210,Koramangala Branch,active,2,6783.20
+ACC00379,CUST0070,Mumbai Fort Branch,active,2,1435.33
+ACC00381,CUST0315,Chennai Central Branch,active,2,1504.28
+ACC00383,CUST0256,Anna Nagar Branch,active,2,7368.30
+ACC00385,CUST0010,Pune Camp Branch,active,2,2046.29
+ACC00386,CUST0189,Kochi Marine Drive Branch,active,2,2988.30
+ACC00392,CUST0139,Kochi Marine Drive Branch,active,2,1587.43
+ACC00402,CUST0106,Mumbai Fort Branch,active,2,1149.20
+ACC00403,CUST0087,Koramangala Branch,active,2,1054.81
+ACC00414,CUST0103,Chennai Central Branch,active,2,1327.32
+ACC00040,CUST0038,Kochi Marine Drive Branch,active,1,1196.61
+ACC00052,CUST0199,Mg Road Branch,active,1,2113.66
+ACC00079,CUST0078,Whitefield Branch,active,1,6154.79
+ACC00107,CUST0245,Mumbai Fort Branch,active,1,403.56
+ACC00117,CUST0127,Anna Nagar Branch,active,1,2063.65
+ACC00120,CUST0240,Mumbai Fort Branch,active,1,169.42
+ACC00125,CUST0072,Koramangala Branch,active,1,399.71
+ACC00129,CUST0183,Anna Nagar Branch,active,1,516.36
+ACC00133,CUST0105,Anna Nagar Branch,active,1,251.80
+ACC00135,CUST0099,Delhi Connaught Branch,active,1,3697.46
+ACC00138,CUST0022,Kochi Marine Drive Branch,active,1,3337.10
+ACC00189,CUST0308,Indiranagar Branch,active,1,682.79
+ACC00193,CUST0108,Delhi Connaught Branch,active,1,818.33
+ACC00197,CUST0015,Anna Nagar Branch,active,1,1099.42
+ACC00204,CUST0044,Anna Nagar Branch,active,1,4439.52
+ACC00228,CUST0182,Anna Nagar Branch,active,1,876.36
+ACC00282,CUST0153,Indiranagar Branch,active,1,1255.60
+ACC00295,CUST0009,Chennai Central Branch,active,1,5449.08
+ACC00299,CUST0133,Chennai Central Branch,active,1,951.81
+ACC00326,CUST0298,Hyderabad Hitech Branch,active,1,1264.17
+ACC00342,CUST0263,Koramangala Branch,active,1,1540.19
+ACC00358,CUST0258,Koramangala Branch,active,1,3740.54
+ACC00376,CUST0041,Pune Camp Branch,active,1,2852.15
+ACC00378,CUST0103,Anna Nagar Branch,active,1,1134.96
+ACC00388,CUST0115,Mg Road Branch,active,1,4711.58
+ACC00395,CUST0122,Mumbai Fort Branch,active,1,7603.95
+ACC00397,CUST0257,Kochi Marine Drive Branch,active,1,1382.93
+ACC00410,CUST0211,Indiranagar Branch,active,1,582.08
+ACC00420,CUST0031,Chennai Central Branch,active,1,508.46
+ACC00001,CUST0075,Koramangala Branch,blocked,0,0.00
+ACC00006,CUST0147,Delhi Connaught Branch,blocked,0,0.00
+ACC00010,CUST0207,Koramangala Branch,inactive,0,0.00
+ACC00025,CUST0183,Kochi Marine Drive Branch,inactive,0,0.00
+ACC00028,CUST0003,Mysuru Branch,inactive,0,0.00
+ACC00044,CUST0320,Hyderabad Hitech Branch,blocked,0,0.00
+ACC00047,CUST0303,Delhi Connaught Branch,inactive,0,0.00
+ACC00053,CUST0281,Chennai Central Branch,inactive,0,0.00
+ACC00057,CUST0203,Whitefield Branch,inactive,0,0.00
+ACC00088,CUST0320,Indiranagar Branch,active,0,0.00
+ACC00090,CUST0166,Koramangala Branch,active,0,0.00
+ACC00091,CUST0034,Indiranagar Branch,inactive,0,0.00
+ACC00092,CUST0031,Koramangala Branch,active,0,0.00
+ACC00098,CUST0102,Mg Road Branch,inactive,0,0.00
+ACC00099,CUST0096,Mg Road Branch,active,0,0.00
+ACC00109,CUST0104,Whitefield Branch,active,0,0.00
+ACC00115,CUST0300,Indiranagar Branch,inactive,0,0.00
+ACC00118,CUST0103,Hyderabad Hitech Branch,blocked,0,0.00
+ACC00136,CUST0171,Koramangala Branch,inactive,0,0.00
+ACC00143,CUST0028,Pune Camp Branch,blocked,0,0.00
+ACC00146,CUST0248,Mg Road Branch,blocked,0,0.00
+ACC00149,CUST0109,Koramangala Branch,inactive,0,0.00
+ACC00150,CUST0209,Indiranagar Branch,inactive,0,0.00
+ACC00168,CUST0127,Pune Camp Branch,active,0,0.00
+ACC00171,CUST0189,Mysuru Branch,blocked,0,0.00
+ACC00172,CUST0083,Whitefield Branch,active,0,0.00
+ACC00179,CUST0229,Pune Camp Branch,inactive,0,0.00
+ACC00183,CUST0132,Mg Road Branch,blocked,0,0.00
+ACC00186,CUST0067,Whitefield Branch,active,0,0.00
+ACC00187,CUST0208,Mysuru Branch,inactive,0,0.00
+ACC00199,CUST0020,Mg Road Branch,inactive,0,0.00
+ACC00206,CUST0210,Pune Camp Branch,blocked,0,0.00
+ACC00209,CUST0294,Mysuru Branch,inactive,0,0.00
+ACC00216,CUST0280,Mumbai Fort Branch,inactive,0,0.00
+ACC00225,CUST0081,Chennai Central Branch,inactive,0,0.00
+ACC00229,CUST0239,Mysuru Branch,inactive,0,0.00
+ACC00238,CUST0016,Whitefield Branch,inactive,0,0.00
+ACC00246,CUST0134,Mumbai Fort Branch,inactive,0,0.00
+ACC00247,CUST0083,Mumbai Fort Branch,blocked,0,0.00
+ACC00248,CUST0243,Mg Road Branch,blocked,0,0.00
+ACC00249,CUST0034,Koramangala Branch,inactive,0,0.00
+ACC00270,CUST0068,Kochi Marine Drive Branch,inactive,0,0.00
+ACC00272,CUST0287,Hyderabad Hitech Branch,inactive,0,0.00
+ACC00273,CUST0248,Whitefield Branch,active,0,0.00
+ACC00284,CUST0300,Indiranagar Branch,active,0,0.00
+ACC00288,CUST0069,Hyderabad Hitech Branch,inactive,0,0.00
+ACC00289,CUST0152,Delhi Connaught Branch,inactive,0,0.00
+ACC00298,CUST0032,Kochi Marine Drive Branch,inactive,0,0.00
+ACC00300,CUST0067,Mysuru Branch,inactive,0,0.00
+ACC00307,CUST0209,Koramangala Branch,inactive,0,0.00
+ACC00314,CUST0018,Mysuru Branch,blocked,0,0.00
+ACC00319,CUST0298,Mysuru Branch,inactive,0,0.00
+ACC00328,CUST0032,Hyderabad Hitech Branch,inactive,0,0.00
+ACC00332,CUST0037,Chennai Central Branch,blocked,0,0.00
+ACC00339,CUST0309,Hyderabad Hitech Branch,active,0,0.00
+ACC00340,CUST0242,Whitefield Branch,inactive,0,0.00
+ACC00347,CUST0142,Mg Road Branch,inactive,0,0.00
+ACC00354,CUST0304,Mg Road Branch,inactive,0,0.00
+ACC00356,CUST0185,Indiranagar Branch,blocked,0,0.00
+ACC00360,CUST0055,Pune Camp Branch,inactive,0,0.00
+ACC00367,CUST0093,Mysuru Branch,inactive,0,0.00
+ACC00390,CUST0131,Koramangala Branch,inactive,0,0.00
+ACC00391,CUST0141,Pune Camp Branch,active,0,0.00
+ACC00394,CUST0203,Hyderabad Hitech Branch,inactive,0,0.00
+ACC00398,CUST0299,Koramangala Branch,active,0,0.00
+ACC00399,CUST0234,Delhi Connaught Branch,blocked,0,0.00
+ACC00407,CUST0123,Kochi Marine Drive Branch,inactive,0,0.00
+ACC00411,CUST0113,Mysuru Branch,active,0,0.00
+ACC00415,CUST0311,Mumbai Fort Branch,inactive,0,0.00
+ACC00416,CUST0111,Koramangala Branch,inactive,0,0.00
+ACC00418,CUST0122,Mg Road Branch,blocked,0,0.00

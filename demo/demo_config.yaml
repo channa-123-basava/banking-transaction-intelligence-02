@@ -1,0 +1,21 @@
+# End-to-End Demonstration Configuration (demo/run_demo.py)
+
+demo:
+  title: "Banking Transaction Intelligence & Suspicious Activity Investigation Demo"
+  dataset_mode: "canonical_hackathon"
+
+inputs:
+  raw_dir: "Data/Raw"
+  handover_dir: "final_handover"
+  rules_config: "config/detection_rules.yaml"
+  location_coords: "config/location_coordinates.csv"
+
+outputs:
+  base_dir: "demo/outputs"
+  stage_01_master: "demo/outputs/01_master_data_cleaning"
+  stage_02_etl: "demo/outputs/02_transaction_etl"
+  stage_03_database: "demo/outputs/03_database"
+  stage_04_detection: "demo/outputs/04_suspicious_detection"
+  stage_05_dashboard: "demo/outputs/05_dashboard"
+  logs_dir: "demo/logs"
+  final_results_dir: "demo/final_results"

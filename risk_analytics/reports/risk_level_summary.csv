@@ -1,0 +1,5 @@
+risk_level,transaction_count,percentage
+Low,1240,98.57
+Medium,13,1.03
+High,4,0.32
+Critical,1,0.08

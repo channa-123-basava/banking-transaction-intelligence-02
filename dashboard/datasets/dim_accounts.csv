@@ -1,0 +1,419 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+ACC00001,CUST0075,savings,Koramangala Branch,2021-08-15,blocked,39114.79
+ACC00002,CUST0245,savings,Pune Camp Branch,2023-10-26,active,31447.76
+ACC00003,CUST0034,savings,Indiranagar Branch,2020-06-10,active,44512.41
+ACC00004,CUST0154,savings,Pune Camp Branch,2017-03-06,active,29896.57
+ACC00005,CUST0201,savings,Mysuru Branch,2020-02-13,active,51793.05
+ACC00006,CUST0147,savings,Delhi Connaught Branch,2021-03-18,blocked,29018.07
+ACC00007,CUST0224,savings,Mysuru Branch,2022-03-19,active,50400.23
+ACC00008,CUST0077,current,Mg Road Branch,2023-03-05,active,53995.62
+ACC00009,CUST0194,current,Anna Nagar Branch,2019-05-17,active,14134.57
+ACC00010,CUST0207,savings,Koramangala Branch,2022-11-07,inactive,6332.72
+ACC00012,CUST0093,savings,Mumbai Fort Branch,2024-06-11,active,33035.14
+ACC00013,CUST0098,current,Indiranagar Branch,2022-01-02,active,6825.43
+ACC00014,CUST0083,savings,Hyderabad Hitech Branch,2024-10-07,active,15198.38
+ACC00015,CUST0148,current,Pune Camp Branch,2019-02-15,active,49886.19
+ACC00016,CUST0188,savings,Anna Nagar Branch,2023-10-27,active,-250.0
+ACC00017,CUST0117,savings,Anna Nagar Branch,2017-06-10,active,17860.57
+ACC00018,CUST0132,savings,Mg Road Branch,2017-12-26,active,82512.53
+ACC00019,CUST0092,savings,Anna Nagar Branch,2025-04-15,active,11639.62
+ACC00020,CUST0071,savings,Chennai Central Branch,2021-07-21,active,14206.82
+ACC00022,CUST0262,savings,Kochi Marine Drive Branch,2022-10-13,active,36767.29
+ACC00023,CUST0094,current,Delhi Connaught Branch,2023-08-30,active,40017.59
+ACC00024,CUST0276,savings,Mg Road Branch,2019-05-10,active,55769.95
+ACC00025,CUST0183,savings,Kochi Marine Drive Branch,2018-09-16,inactive,31535.3
+ACC00026,CUST0054,savings,Chennai Central Branch,2017-05-29,active,39795.42
+ACC00027,CUST0118,current,Chennai Central Branch,2025-04-15,active,21864.78
+ACC00028,CUST0003,savings,Mysuru Branch,2019-02-22,inactive,28287.03
+ACC00029,CUST0013,current,Kochi Marine Drive Branch,2022-07-07,active,29320.06
+ACC00030,CUST0108,savings,Mg Road Branch,2021-05-12,active,31954.83
+ACC00031,CUST0146,savings,Chennai Central Branch,2018-07-23,active,49912.75
+ACC00032,CUST0256,savings,Mumbai Fort Branch,2020-12-19,active,41945.09
+ACC00033,CUST0043,savings,Hyderabad Hitech Branch,2017-10-19,active,27871.88
+ACC00034,CUST0269,savings,Indiranagar Branch,2018-09-11,active,14082.66
+ACC00035,CUST0076,savings,Hyderabad Hitech Branch,2018-05-04,active,28399.79
+ACC00036,CUST0045,savings,Kochi Marine Drive Branch,2024-11-25,active,26306.88
+ACC00037,CUST0224,current,Koramangala Branch,2022-06-09,active,31399.44
+ACC00038,CUST0248,current,Mumbai Fort Branch,2025-11-14,active,157191.53
+ACC00039,CUST0194,current,Mumbai Fort Branch,2021-03-06,active,17694.02
+ACC00040,CUST0038,savings,Kochi Marine Drive Branch,2018-12-06,active,37715.68
+ACC00041,CUST0037,savings,Indiranagar Branch,2022-11-01,active,63244.89
+ACC00042,CUST0125,current,Koramangala Branch,2025-11-28,active,29097.33
+ACC00043,CUST0145,savings,Hyderabad Hitech Branch,2022-02-08,active,174604.05
+ACC00044,CUST0320,savings,Hyderabad Hitech Branch,2017-03-04,blocked,19881.97
+ACC00045,CUST0092,current,Chennai Central Branch,2019-11-29,active,34866.14
+ACC00046,CUST0062,savings,Delhi Connaught Branch,2025-11-12,active,14199.41
+ACC00047,CUST0303,savings,Delhi Connaught Branch,2021-12-20,inactive,20308.2
+ACC00048,CUST0050,current,Koramangala Branch,2026-02-14,active,32831.61
+ACC00049,CUST0009,savings,Delhi Connaught Branch,2021-11-18,active,52946.82
+ACC00050,CUST0136,savings,Koramangala Branch,2017-02-12,active,34727.11
+ACC00051,CUST0129,savings,Chennai Central Branch,2025-05-14,active,73665.65
+ACC00052,CUST0199,savings,Mg Road Branch,2024-04-24,active,24935.0
+ACC00053,CUST0281,savings,Chennai Central Branch,2023-11-09,inactive,20625.12
+ACC00054,CUST0299,current,Mysuru Branch,2026-04-19,active,234026.14
+ACC00055,CUST0093,current,Anna Nagar Branch,2018-11-18,active,36878.73
+ACC00056,CUST0314,savings,Mumbai Fort Branch,2025-09-06,active,15129.7
+ACC00057,CUST0203,savings,Whitefield Branch,2019-03-26,inactive,15438.03
+ACC00058,CUST0023,current,Pune Camp Branch,2026-04-21,active,12655.61
+ACC00059,CUST0301,savings,Chennai Central Branch,2018-11-02,active,56911.66
+ACC00060,CUST0045,savings,Mumbai Fort Branch,2022-04-11,active,20100.46
+ACC00061,CUST0189,savings,Mysuru Branch,2024-07-25,active,29788.87
+ACC00062,CUST0254,savings,Hyderabad Hitech Branch,2017-10-01,active,25570.46
+ACC00063,CUST0080,savings,Whitefield Branch,2017-08-22,active,48300.34
+ACC00064,CUST0087,savings,Anna Nagar Branch,2025-02-22,active,13665.16
+ACC00065,CUST0153,savings,Whitefield Branch,2017-07-31,active,11379.2
+ACC00066,CUST0284,savings,Anna Nagar Branch,2022-11-19,active,32190.86
+ACC00067,CUST0072,savings,Mg Road Branch,2025-12-28,active,43510.93
+ACC00068,CUST0213,savings,Pune Camp Branch,2022-11-22,active,35102.44
+ACC00069,CUST0145,savings,Indiranagar Branch,2021-08-11,active,14078.96
+ACC00070,CUST0036,savings,Koramangala Branch,2020-12-31,active,46257.92
+ACC00071,CUST0228,savings,Mg Road Branch,2023-02-12,active,14837.47
+ACC00072,CUST0267,savings,Kochi Marine Drive Branch,2022-06-25,active,17725.67
+ACC00073,CUST0185,savings,Kochi Marine Drive Branch,2021-10-23,active,12642.72
+ACC00074,CUST0057,savings,Delhi Connaught Branch,2018-06-22,active,76185.52
+ACC00075,CUST0050,current,Mg Road Branch,2023-05-09,active,44655.7
+ACC00076,CUST0136,savings,Chennai Central Branch,2024-02-03,active,43651.58
+ACC00077,CUST0163,current,Mysuru Branch,2023-10-17,active,72967.48
+ACC00078,CUST0177,current,Hyderabad Hitech Branch,2017-09-20,active,255280.8
+ACC00079,CUST0078,savings,Whitefield Branch,2023-09-27,active,6854.22
+ACC00080,CUST0161,savings,Whitefield Branch,2023-12-30,active,14902.72
+ACC00081,CUST0095,current,Indiranagar Branch,2018-10-04,active,16433.22
+ACC00082,CUST0220,savings,Mysuru Branch,2025-02-19,active,13620.68
+ACC00083,CUST0255,savings,Koramangala Branch,2022-01-08,active,11360.91
+ACC00084,CUST0209,savings,Kochi Marine Drive Branch,2021-07-12,active,21168.67
+ACC00085,CUST0001,savings,Mumbai Fort Branch,2023-12-05,active,10165.11
+ACC00086,CUST0318,savings,Mysuru Branch,2021-11-20,active,35173.0
+ACC00087,CUST0008,current,Delhi Connaught Branch,2022-03-22,active,28039.2
+ACC00088,CUST0320,current,Indiranagar Branch,2019-12-29,active,39530.31
+ACC00089,CUST0011,savings,Delhi Connaught Branch,2025-11-22,active,40383.75
+ACC00090,CUST0166,savings,Koramangala Branch,2026-04-17,active,43582.26
+ACC00091,CUST0034,savings,Indiranagar Branch,2018-04-02,inactive,19955.75
+ACC00092,CUST0031,current,Koramangala Branch,2024-01-10,active,146812.97
+ACC00093,CUST0219,savings,Whitefield Branch,2017-03-23,active,32452.89
+ACC00094,CUST0233,current,Whitefield Branch,2020-07-15,active,6063.32
+ACC00095,CUST0038,current,Koramangala Branch,2026-04-18,active,12065.43
+ACC00096,CUST0313,savings,Whitefield Branch,2018-09-04,active,6684.84
+ACC00097,CUST0103,savings,Chennai Central Branch,2020-08-12,active,27278.87
+ACC00098,CUST0102,current,Mg Road Branch,2019-02-08,inactive,24405.31
+ACC00099,CUST0096,savings,Mg Road Branch,2023-12-24,active,18495.07
+ACC00100,CUST0148,savings,Mysuru Branch,2021-06-12,active,134422.2
+ACC00101,CUST0057,current,Whitefield Branch,2022-09-07,active,41738.79
+ACC00102,CUST0136,savings,Mg Road Branch,2026-01-12,active,48092.36
+ACC00103,CUST0068,savings,Mg Road Branch,2021-12-29,active,12773.67
+ACC00104,CUST0017,savings,Whitefield Branch,2024-01-14,active,12096.65
+ACC00105,CUST0118,savings,Hyderabad Hitech Branch,2017-12-09,active,27707.11
+ACC00106,CUST0216,current,Delhi Connaught Branch,2019-01-24,active,30896.73
+ACC00107,CUST0245,savings,Mumbai Fort Branch,2026-01-28,active,6093.33
+ACC00108,CUST0114,savings,Hyderabad Hitech Branch,2025-03-28,active,23289.42
+ACC00109,CUST0104,savings,Whitefield Branch,2023-04-18,active,27207.76
+ACC00110,CUST0252,current,Delhi Connaught Branch,2020-08-16,active,22649.22
+ACC00111,CUST0218,savings,Mg Road Branch,2018-12-01,active,14034.69
+ACC00112,CUST0267,current,Pune Camp Branch,2025-03-01,active,17472.3
+ACC00113,CUST0290,savings,Chennai Central Branch,2024-07-11,active,23353.75
+ACC00114,CUST0263,current,Kochi Marine Drive Branch,2019-04-26,active,28930.16
+ACC00115,CUST0300,current,Indiranagar Branch,2022-08-27,inactive,43644.53
+ACC00116,CUST0134,current,Pune Camp Branch,2022-12-06,active,63875.1
+ACC00117,CUST0127,current,Anna Nagar Branch,2021-07-30,active,21258.71
+ACC00118,CUST0103,savings,Hyderabad Hitech Branch,2025-11-18,blocked,18677.5
+ACC00119,CUST0076,current,Mysuru Branch,2018-03-11,active,38182.19
+ACC00120,CUST0240,savings,Mumbai Fort Branch,2019-06-22,active,43856.4
+ACC00121,CUST0229,savings,Chennai Central Branch,2017-11-29,active,19008.46
+ACC00122,CUST0257,current,Anna Nagar Branch,2023-08-23,active,50630.77
+ACC00123,CUST0054,current,Mumbai Fort Branch,2023-03-05,active,58904.24
+ACC00124,CUST0158,savings,Chennai Central Branch,2026-06-18,active,75610.4
+ACC00125,CUST0072,savings,Koramangala Branch,2022-03-14,active,111597.81
+ACC00126,CUST0286,savings,Anna Nagar Branch,2018-06-12,active,13451.78
+ACC00127,CUST0086,savings,Mg Road Branch,2021-04-28,active,27203.98
+ACC00128,CUST0047,savings,Koramangala Branch,2017-11-06,active,27147.01
+ACC00129,CUST0183,savings,Anna Nagar Branch,2023-06-07,active,24873.07
+ACC00130,CUST0282,savings,Delhi Connaught Branch,2023-06-18,active,16003.93
+ACC00131,CUST0294,savings,Delhi Connaught Branch,2025-03-21,active,8197.22
+ACC00132,CUST0031,savings,Indiranagar Branch,2020-04-04,active,28973.69
+ACC00133,CUST0105,savings,Anna Nagar Branch,2019-12-22,active,14549.55
+ACC00134,CUST0050,current,Whitefield Branch,2017-09-07,active,28819.13
+ACC00135,CUST0099,savings,Delhi Connaught Branch,2020-12-24,active,14253.61
+ACC00136,CUST0171,savings,Koramangala Branch,2021-07-22,inactive,11162.03
+ACC00137,CUST0090,savings,Delhi Connaught Branch,2024-03-25,active,32449.45
+ACC00138,CUST0022,savings,Kochi Marine Drive Branch,2024-03-23,active,30355.63
+ACC00139,CUST0164,current,Mumbai Fort Branch,2018-05-06,active,42762.87
+ACC00140,CUST0017,savings,Indiranagar Branch,2019-09-25,active,154614.63
+ACC00141,CUST0073,savings,Mysuru Branch,2021-11-26,active,33584.89
+ACC00142,CUST0001,current,Mumbai Fort Branch,2020-03-18,active,39658.69
+ACC00143,CUST0028,current,Pune Camp Branch,2017-03-31,blocked,11361.1
+ACC00144,CUST0140,savings,Kochi Marine Drive Branch,2025-02-07,active,9609.18
+ACC00145,CUST0273,savings,Kochi Marine Drive Branch,2024-01-04,active,95441.0
+ACC00146,CUST0248,savings,Mg Road Branch,2021-12-26,blocked,12851.5
+ACC00147,CUST0032,savings,Kochi Marine Drive Branch,2020-01-17,active,11670.79
+ACC00148,CUST0012,savings,Delhi Connaught Branch,2025-01-28,active,26074.7
+ACC00149,CUST0109,savings,Koramangala Branch,2017-05-04,inactive,25030.39
+ACC00150,CUST0209,current,Indiranagar Branch,2021-04-12,inactive,13068.95
+ACC00151,CUST0239,savings,Delhi Connaught Branch,2024-09-04,active,21078.77
+ACC00152,CUST0264,savings,Koramangala Branch,2026-02-18,active,71933.73
+ACC00153,CUST0110,savings,Anna Nagar Branch,2019-05-30,active,14117.99
+ACC00154,CUST0054,current,Mumbai Fort Branch,2023-03-28,active,8822.51
+ACC00155,CUST0009,savings,Pune Camp Branch,2018-10-26,active,57186.6
+ACC00156,CUST0047,current,Kochi Marine Drive Branch,2018-02-10,active,39888.27
+ACC00157,CUST0021,current,Whitefield Branch,2020-05-20,active,16376.21
+ACC00158,CUST0276,savings,Indiranagar Branch,2025-06-25,active,7587.57
+ACC00159,CUST0086,savings,Mysuru Branch,2023-08-11,active,14828.43
+ACC00160,CUST0264,savings,Hyderabad Hitech Branch,2021-09-09,active,25751.2
+ACC00161,CUST0178,savings,Koramangala Branch,2019-09-17,active,68359.63
+ACC00162,CUST0173,current,Indiranagar Branch,2018-05-11,active,11739.73
+ACC00163,CUST0146,savings,Chennai Central Branch,2019-08-06,active,25144.24
+ACC00164,CUST0263,savings,Hyderabad Hitech Branch,2018-06-19,active,46171.39
+ACC00165,CUST0014,savings,Indiranagar Branch,2018-10-17,active,4003.75
+ACC00166,CUST0030,savings,Pune Camp Branch,2023-08-04,active,61514.55
+ACC00167,CUST0136,savings,Anna Nagar Branch,2018-04-10,active,10446.68
+ACC00168,CUST0127,savings,Pune Camp Branch,2017-06-15,active,35087.37
+ACC00169,CUST0175,savings,Whitefield Branch,2022-03-14,active,32772.55
+ACC00170,CUST0237,savings,Pune Camp Branch,2019-10-01,active,64066.0
+ACC00171,CUST0189,savings,Mysuru Branch,2021-05-11,blocked,41803.67
+ACC00172,CUST0083,savings,Whitefield Branch,2018-05-05,active,4016.51
+ACC00173,CUST0105,savings,Indiranagar Branch,2019-01-05,active,14359.64
+ACC00174,CUST0241,current,Mumbai Fort Branch,2021-03-24,active,30048.38
+ACC00175,CUST0065,savings,Pune Camp Branch,2023-08-13,active,23017.64
+ACC00176,CUST0162,savings,Mumbai Fort Branch,2020-12-21,active,39422.37
+ACC00177,CUST0173,savings,Hyderabad Hitech Branch,2022-03-12,active,50589.19
+ACC00178,CUST0241,savings,Mumbai Fort Branch,2022-01-01,active,43772.52
+ACC00179,CUST0229,savings,Pune Camp Branch,2019-07-31,inactive,22665.07
+ACC00180,CUST0149,savings,Mg Road Branch,2019-09-06,active,6142.15
+ACC00181,CUST0099,current,Delhi Connaught Branch,2021-01-30,active,18687.59
+ACC00182,CUST0118,savings,Anna Nagar Branch,2017-04-23,active,37537.46
+ACC00183,CUST0132,savings,Mg Road Branch,2023-07-27,blocked,11244.59
+ACC00184,CUST0071,savings,Chennai Central Branch,2022-11-21,active,44579.07
+ACC00185,CUST0201,savings,Anna Nagar Branch,2019-12-08,active,55643.17
+ACC00186,CUST0067,savings,Whitefield Branch,2020-08-01,active,29777.06
+ACC00187,CUST0208,savings,Mysuru Branch,2020-02-25,inactive,2319.2
+ACC00188,CUST0241,savings,Koramangala Branch,2023-03-30,active,9677.21
+ACC00189,CUST0308,savings,Indiranagar Branch,2024-04-13,active,121655.84
+ACC00190,CUST0039,current,Anna Nagar Branch,2018-01-16,active,17374.69
+ACC00191,CUST0244,savings,Delhi Connaught Branch,2020-12-17,active,5501.0
+ACC00192,CUST0028,current,Mumbai Fort Branch,2017-02-18,active,72272.42
+ACC00193,CUST0108,savings,Delhi Connaught Branch,2021-05-02,active,27192.17
+ACC00194,CUST0057,savings,Koramangala Branch,2019-05-20,active,65117.75
+ACC00195,CUST0052,current,Kochi Marine Drive Branch,2020-03-21,active,33576.0
+ACC00196,CUST0057,savings,Delhi Connaught Branch,2021-05-17,active,38826.07
+ACC00197,CUST0015,current,Anna Nagar Branch,2020-02-08,active,35968.81
+ACC00198,CUST0264,savings,Hyderabad Hitech Branch,2020-10-11,active,47004.13
+ACC00199,CUST0020,savings,Mg Road Branch,2024-04-30,inactive,166365.82
+ACC00200,CUST0128,current,Delhi Connaught Branch,2024-10-07,active,58501.35
+ACC00201,CUST0224,savings,Mysuru Branch,2017-01-21,active,7598.67
+ACC00202,CUST0317,savings,Anna Nagar Branch,2020-08-15,active,38458.28
+ACC00203,CUST0274,savings,Hyderabad Hitech Branch,2025-02-12,active,67049.38
+ACC00204,CUST0044,savings,Anna Nagar Branch,2022-01-31,active,70414.93
+ACC00205,CUST0317,current,Mg Road Branch,2018-12-20,active,19124.32
+ACC00206,CUST0210,savings,Pune Camp Branch,2022-09-09,blocked,68319.84
+ACC00207,CUST0058,savings,Mumbai Fort Branch,2018-05-23,active,56511.19
+ACC00208,CUST0144,current,Mysuru Branch,2017-03-18,active,210662.78
+ACC00209,CUST0294,savings,Mysuru Branch,2023-01-23,inactive,14764.76
+ACC00210,CUST0126,savings,Anna Nagar Branch,2021-12-08,active,17927.29
+ACC00211,CUST0059,savings,Mysuru Branch,2024-04-01,active,21059.45
+ACC00212,CUST0281,savings,Hyderabad Hitech Branch,2020-04-21,active,18175.36
+ACC00213,CUST0305,savings,Pune Camp Branch,2025-03-09,active,13200.15
+ACC00214,CUST0313,savings,Pune Camp Branch,2021-01-14,active,2950.88
+ACC00215,CUST0306,savings,Mysuru Branch,2024-01-28,active,19000.88
+ACC00216,CUST0280,savings,Mumbai Fort Branch,2017-12-18,inactive,36151.96
+ACC00217,CUST0146,savings,Whitefield Branch,2017-12-07,active,18131.8
+ACC00218,CUST0062,current,Mg Road Branch,2024-07-02,active,126538.89
+ACC00219,CUST0198,savings,Chennai Central Branch,2024-12-28,active,27192.61
+ACC00220,CUST0071,savings,Hyderabad Hitech Branch,2026-01-12,active,75570.65
+ACC00221,CUST0152,current,Mumbai Fort Branch,2020-02-11,active,33161.22
+ACC00222,CUST0210,savings,Anna Nagar Branch,2017-03-19,active,52110.71
+ACC00223,CUST0303,savings,Hyderabad Hitech Branch,2026-05-23,active,33637.38
+ACC00224,CUST0093,savings,Mysuru Branch,2022-10-06,active,80420.77
+ACC00225,CUST0081,savings,Chennai Central Branch,2019-05-15,inactive,28134.49
+ACC00226,CUST0236,current,Anna Nagar Branch,2024-04-27,active,40010.47
+ACC00227,CUST0003,savings,Hyderabad Hitech Branch,2025-08-30,active,36064.57
+ACC00228,CUST0182,savings,Anna Nagar Branch,2019-09-24,active,21362.06
+ACC00229,CUST0239,savings,Mysuru Branch,2024-05-17,inactive,37197.09
+ACC00230,CUST0177,savings,Mysuru Branch,2024-07-19,active,160734.47
+ACC00231,CUST0123,savings,Hyderabad Hitech Branch,2021-10-22,active,21669.96
+ACC00232,CUST0266,savings,Anna Nagar Branch,2023-01-23,active,37630.57
+ACC00233,CUST0119,savings,Pune Camp Branch,2019-08-02,active,73586.96
+ACC00234,CUST0228,savings,Koramangala Branch,2025-11-27,active,66983.57
+ACC00235,CUST0149,savings,Anna Nagar Branch,2026-06-03,active,27156.54
+ACC00236,CUST0009,savings,Koramangala Branch,2026-05-27,active,3996.96
+ACC00237,CUST0170,savings,Whitefield Branch,2024-01-24,active,40674.73
+ACC00238,CUST0016,savings,Whitefield Branch,2017-05-29,inactive,4557.0
+ACC00239,CUST0298,savings,Pune Camp Branch,2020-07-06,active,87199.14
+ACC00240,CUST0193,current,Mg Road Branch,2021-04-07,active,30809.52
+ACC00241,CUST0120,savings,Pune Camp Branch,2026-03-14,active,59858.53
+ACC00242,CUST0156,current,Anna Nagar Branch,2022-03-30,active,13073.09
+ACC00243,CUST0199,savings,Chennai Central Branch,2022-02-20,active,7769.76
+ACC00244,CUST0084,current,Delhi Connaught Branch,2018-05-29,active,33143.55
+ACC00245,CUST0093,savings,Hyderabad Hitech Branch,2024-08-10,active,26189.59
+ACC00246,CUST0134,savings,Mumbai Fort Branch,2020-03-23,inactive,18156.2
+ACC00247,CUST0083,savings,Mumbai Fort Branch,2017-11-18,blocked,28788.44
+ACC00248,CUST0243,savings,Mg Road Branch,2026-06-19,blocked,246212.12
+ACC00249,CUST0034,savings,Koramangala Branch,2018-10-28,inactive,52450.25
+ACC00250,CUST0265,savings,Hyderabad Hitech Branch,2017-02-26,active,62292.66
+ACC00251,CUST0112,savings,Mysuru Branch,2017-09-30,active,52846.65
+ACC00252,CUST0180,savings,Whitefield Branch,2021-05-03,active,87866.13
+ACC00253,CUST0051,savings,Whitefield Branch,2017-12-27,active,23108.2
+ACC00254,CUST0124,savings,Mysuru Branch,2025-01-28,active,5198.84
+ACC00255,CUST0242,savings,Mysuru Branch,2021-11-29,active,23135.68
+ACC00256,CUST0087,savings,Koramangala Branch,2020-02-08,active,51502.65
+ACC00257,CUST0043,savings,Chennai Central Branch,2017-01-12,active,12383.99
+ACC00258,CUST0168,savings,Pune Camp Branch,2021-08-07,active,23362.96
+ACC00259,CUST0052,savings,Koramangala Branch,2018-06-14,active,15468.86
+ACC00260,CUST0101,current,Indiranagar Branch,2026-05-17,active,89466.85
+ACC00261,CUST0145,savings,Chennai Central Branch,2019-10-16,active,48999.51
+ACC00262,CUST0181,savings,Pune Camp Branch,2021-07-21,active,45307.71
+ACC00263,CUST0205,current,Indiranagar Branch,2017-03-07,active,44235.42
+ACC00264,CUST0217,current,Chennai Central Branch,2018-04-04,active,26113.31
+ACC00265,CUST0271,savings,Indiranagar Branch,2018-12-28,active,31509.52
+ACC00266,CUST0022,current,Delhi Connaught Branch,2017-07-01,active,10423.86
+ACC00267,CUST0116,current,Whitefield Branch,2023-12-16,active,4679.03
+ACC00268,CUST0001,current,Koramangala Branch,2026-01-22,active,30335.23
+ACC00269,CUST0004,savings,Koramangala Branch,2026-06-11,active,34863.38
+ACC00270,CUST0068,savings,Kochi Marine Drive Branch,2019-07-20,inactive,70785.66
+ACC00271,CUST0192,savings,Mysuru Branch,2024-07-23,active,94567.45
+ACC00272,CUST0287,savings,Hyderabad Hitech Branch,2021-10-31,inactive,94466.33
+ACC00273,CUST0248,savings,Whitefield Branch,2017-06-10,active,12107.51
+ACC00274,CUST0207,savings,Delhi Connaught Branch,2017-11-14,active,20296.18
+ACC00275,CUST0250,savings,Anna Nagar Branch,2022-04-02,active,39508.35
+ACC00276,CUST0056,savings,Kochi Marine Drive Branch,2021-01-22,active,203928.3
+ACC00277,CUST0269,current,Chennai Central Branch,2017-01-30,active,87910.92
+ACC00278,CUST0285,savings,Mysuru Branch,2025-11-30,active,65875.23
+ACC00279,CUST0031,savings,Delhi Connaught Branch,2024-01-01,active,19727.51
+ACC00280,CUST0151,current,Koramangala Branch,2021-10-25,active,13272.38
+ACC00281,CUST0266,current,Mumbai Fort Branch,2026-06-17,active,50570.63
+ACC00282,CUST0153,current,Indiranagar Branch,2026-04-22,active,11153.08
+ACC00283,CUST0269,current,Chennai Central Branch,2026-05-02,active,22231.18
+ACC00284,CUST0300,current,Indiranagar Branch,2019-06-25,active,24542.89
+ACC00285,CUST0152,savings,Mumbai Fort Branch,2025-06-11,active,96213.95
+ACC00286,CUST0020,savings,Indiranagar Branch,2021-11-01,active,20256.73
+ACC00287,CUST0109,savings,Pune Camp Branch,2023-12-17,active,3822.27
+ACC00288,CUST0069,savings,Hyderabad Hitech Branch,2025-03-28,inactive,40277.8
+ACC00289,CUST0152,current,Delhi Connaught Branch,2018-07-26,inactive,15379.37
+ACC00290,CUST0188,savings,Mysuru Branch,2021-04-18,active,27836.54
+ACC00291,CUST0149,savings,Mg Road Branch,2018-03-28,active,25100.33
+ACC00292,CUST0063,savings,Mysuru Branch,2019-09-06,active,21612.71
+ACC00293,CUST0097,savings,Whitefield Branch,2020-12-18,active,50628.63
+ACC00294,CUST0218,savings,Hyderabad Hitech Branch,2025-03-14,active,7892.81
+ACC00295,CUST0009,savings,Chennai Central Branch,2025-04-08,active,17789.94
+ACC00296,CUST0069,current,Pune Camp Branch,2020-09-26,active,46501.06
+ACC00297,CUST0286,savings,Mumbai Fort Branch,2020-02-27,active,16460.72
+ACC00298,CUST0032,current,Kochi Marine Drive Branch,2022-02-01,inactive,7427.57
+ACC00299,CUST0133,savings,Chennai Central Branch,2025-09-27,active,45928.64
+ACC00300,CUST0067,savings,Mysuru Branch,2026-05-11,inactive,66070.37
+ACC00301,CUST0034,savings,Indiranagar Branch,2019-03-05,active,25952.0
+ACC00302,CUST0136,current,Koramangala Branch,2018-10-15,active,5604.49
+ACC00303,CUST0167,savings,Chennai Central Branch,2023-10-10,active,47324.14
+ACC00304,CUST0057,current,Hyderabad Hitech Branch,2019-11-21,active,7130.17
+ACC00305,CUST0025,savings,Mumbai Fort Branch,2018-12-01,active,34442.25
+ACC00306,CUST0044,savings,Delhi Connaught Branch,2017-04-19,active,13227.18
+ACC00307,CUST0209,current,Koramangala Branch,2020-11-12,inactive,10637.37
+ACC00308,CUST0276,savings,Indiranagar Branch,2020-10-03,active,18891.59
+ACC00309,CUST0058,savings,Mysuru Branch,2022-05-25,active,23233.77
+ACC00310,CUST0103,current,Anna Nagar Branch,2018-12-02,active,16068.78
+ACC00311,CUST0111,savings,Koramangala Branch,2023-11-06,active,43086.4
+ACC00312,CUST0116,savings,Mysuru Branch,2023-07-09,active,18828.83
+ACC00313,CUST0079,savings,Anna Nagar Branch,2021-06-07,active,58932.78
+ACC00314,CUST0018,savings,Mysuru Branch,2018-09-27,blocked,33689.4
+ACC00315,CUST0169,savings,Mysuru Branch,2021-11-10,active,15397.4
+ACC00316,CUST0115,savings,Kochi Marine Drive Branch,2023-06-20,active,13456.91
+ACC00317,CUST0110,savings,Hyderabad Hitech Branch,2020-07-28,active,7201.2
+ACC00318,CUST0085,current,Delhi Connaught Branch,2019-07-12,active,33948.04
+ACC00319,CUST0298,savings,Mysuru Branch,2021-11-08,inactive,20258.5
+ACC00320,CUST0196,savings,Indiranagar Branch,2020-05-28,active,4032.91
+ACC00321,CUST0134,savings,Mg Road Branch,2020-11-02,active,17525.78
+ACC00322,CUST0066,current,Indiranagar Branch,2020-05-06,active,13084.36
+ACC00323,CUST0257,savings,Pune Camp Branch,2019-11-29,active,94896.5
+ACC00324,CUST0285,savings,Hyderabad Hitech Branch,2023-11-14,active,6889.66
+ACC00325,CUST0011,savings,Mg Road Branch,2021-05-30,active,8492.34
+ACC00326,CUST0298,current,Hyderabad Hitech Branch,2021-06-21,active,65380.26
+ACC00327,CUST0224,savings,Koramangala Branch,2023-04-05,active,79651.05
+ACC00328,CUST0032,savings,Hyderabad Hitech Branch,2020-06-18,inactive,14824.16
+ACC00329,CUST0242,savings,Hyderabad Hitech Branch,2017-12-20,active,16225.37
+ACC00330,CUST0035,savings,Pune Camp Branch,2025-03-04,active,44045.93
+ACC00331,CUST0017,savings,Chennai Central Branch,2017-07-14,active,4181.06
+ACC00332,CUST0037,savings,Chennai Central Branch,2022-06-25,blocked,6069.58
+ACC00333,CUST0148,savings,Mumbai Fort Branch,2019-07-20,active,21491.51
+ACC00334,CUST0199,savings,Mumbai Fort Branch,2019-01-19,active,92958.87
+ACC00335,CUST0131,current,Delhi Connaught Branch,2017-05-27,active,18985.22
+ACC00336,CUST0040,savings,Chennai Central Branch,2025-08-17,active,29165.72
+ACC00337,CUST0064,savings,Anna Nagar Branch,2021-02-11,active,66638.08
+ACC00338,CUST0273,current,Indiranagar Branch,2020-04-14,active,145147.8
+ACC00339,CUST0309,savings,Hyderabad Hitech Branch,2024-02-08,active,16958.45
+ACC00340,CUST0242,savings,Whitefield Branch,2017-05-17,inactive,26543.25
+ACC00341,CUST0034,current,Anna Nagar Branch,2022-05-30,active,115571.44
+ACC00342,CUST0263,savings,Koramangala Branch,2021-09-28,active,7960.45
+ACC00343,CUST0222,savings,Hyderabad Hitech Branch,2022-04-22,active,61209.94
+ACC00344,CUST0169,savings,Kochi Marine Drive Branch,2018-03-10,active,11912.55
+ACC00345,CUST0046,savings,Mysuru Branch,2026-02-16,active,29201.57
+ACC00346,CUST0319,savings,Anna Nagar Branch,2019-04-15,active,22156.91
+ACC00347,CUST0142,savings,Mg Road Branch,2023-07-03,inactive,12501.34
+ACC00348,CUST0015,savings,Koramangala Branch,2024-02-28,active,12252.91
+ACC00349,CUST0068,savings,Whitefield Branch,2020-04-18,active,33561.39
+ACC00350,CUST0129,savings,Delhi Connaught Branch,2018-04-03,active,59660.86
+ACC00351,CUST0020,current,Mysuru Branch,2019-11-05,active,24250.95
+ACC00352,CUST0104,current,Hyderabad Hitech Branch,2024-09-25,active,28455.32
+ACC00353,CUST0150,current,Koramangala Branch,2025-09-08,active,42486.4
+ACC00354,CUST0304,savings,Mg Road Branch,2025-12-24,inactive,12365.99
+ACC00355,CUST0028,savings,Mysuru Branch,2019-03-04,active,48618.24
+ACC00356,CUST0185,savings,Indiranagar Branch,2022-10-24,blocked,51817.05
+ACC00357,CUST0294,savings,Whitefield Branch,2018-06-13,active,215971.35
+ACC00358,CUST0258,current,Koramangala Branch,2023-10-23,active,19912.77
+ACC00359,CUST0296,savings,Indiranagar Branch,2020-12-26,active,18648.75
+ACC00360,CUST0055,savings,Pune Camp Branch,2023-11-03,inactive,49770.25
+ACC00361,CUST0257,current,Kochi Marine Drive Branch,2023-07-26,active,51807.14
+ACC00362,CUST0314,savings,Indiranagar Branch,2026-07-07,active,17534.58
+ACC00363,CUST0105,savings,Mumbai Fort Branch,2021-09-07,active,19486.36
+ACC00364,CUST0160,savings,Mg Road Branch,2020-04-10,active,41477.43
+ACC00365,CUST0170,savings,Mg Road Branch,2022-01-18,active,13876.23
+ACC00366,CUST0158,current,Mg Road Branch,2018-07-24,active,19371.78
+ACC00367,CUST0093,savings,Mysuru Branch,2018-01-27,inactive,28902.24
+ACC00368,CUST0311,current,Hyderabad Hitech Branch,2021-12-23,active,59679.92
+ACC00369,CUST0307,current,Delhi Connaught Branch,2024-11-28,active,16586.11
+ACC00370,CUST0122,current,Mg Road Branch,2022-02-10,active,6161.6
+ACC00371,CUST0258,savings,Mg Road Branch,2024-06-29,active,5806.43
+ACC00372,CUST0128,savings,Kochi Marine Drive Branch,2018-09-15,active,9822.88
+ACC00373,CUST0255,current,Whitefield Branch,2021-04-22,active,9409.41
+ACC00374,CUST0188,savings,Whitefield Branch,2022-11-16,active,23773.13
+ACC00375,CUST0151,savings,Hyderabad Hitech Branch,2020-05-01,active,10393.08
+ACC00376,CUST0041,savings,Pune Camp Branch,2017-02-19,active,15333.51
+ACC00377,CUST0210,savings,Koramangala Branch,2017-09-15,active,14483.01
+ACC00378,CUST0103,current,Anna Nagar Branch,2025-11-21,active,18912.79
+ACC00379,CUST0070,current,Mumbai Fort Branch,2022-10-19,active,77497.69
+ACC00380,CUST0062,savings,Anna Nagar Branch,2019-07-16,active,45686.5
+ACC00381,CUST0315,savings,Chennai Central Branch,2019-06-25,active,27252.58
+ACC00382,CUST0034,current,Mg Road Branch,2017-05-19,active,18604.88
+ACC00383,CUST0256,savings,Anna Nagar Branch,2026-01-20,active,19023.19
+ACC00384,CUST0278,savings,Delhi Connaught Branch,2018-01-14,active,34968.3
+ACC00385,CUST0010,current,Pune Camp Branch,2024-04-12,active,42930.39
+ACC00386,CUST0189,savings,Kochi Marine Drive Branch,2019-04-21,active,13015.63
+ACC00387,CUST0185,savings,Whitefield Branch,2020-03-20,active,27699.91
+ACC00388,CUST0115,savings,Mg Road Branch,2019-08-17,active,5295.99
+ACC00389,CUST0214,savings,Hyderabad Hitech Branch,2024-11-25,active,31868.43
+ACC00390,CUST0131,savings,Koramangala Branch,2017-04-25,inactive,49499.58
+ACC00391,CUST0141,savings,Pune Camp Branch,2020-05-18,active,21502.94
+ACC00392,CUST0139,savings,Kochi Marine Drive Branch,2019-09-05,active,115061.45
+ACC00393,CUST0257,savings,Chennai Central Branch,2019-08-14,active,13293.22
+ACC00394,CUST0203,current,Hyderabad Hitech Branch,2018-11-07,inactive,32014.76
+ACC00395,CUST0122,current,Mumbai Fort Branch,2025-09-29,active,26143.09
+ACC00396,CUST0297,savings,Whitefield Branch,2020-08-18,active,24828.86
+ACC00397,CUST0257,savings,Kochi Marine Drive Branch,2021-01-03,active,24551.84
+ACC00398,CUST0299,savings,Koramangala Branch,2020-09-10,active,29310.0
+ACC00399,CUST0234,savings,Delhi Connaught Branch,2026-05-24,blocked,53016.95
+ACC00400,CUST0126,savings,Pune Camp Branch,2020-04-01,active,80998.75
+ACC00401,CUST0248,current,Whitefield Branch,2020-04-10,active,26854.8
+ACC00402,CUST0106,current,Mumbai Fort Branch,2020-02-22,active,51650.38
+ACC00403,CUST0087,savings,Koramangala Branch,2020-02-19,active,15345.64
+ACC00404,CUST0145,current,Pune Camp Branch,2017-11-11,active,49650.53
+ACC00405,CUST0311,current,Mysuru Branch,2022-10-16,active,14623.82
+ACC00406,CUST0182,savings,Mysuru Branch,2017-03-30,active,64378.05
+ACC00407,CUST0123,savings,Kochi Marine Drive Branch,2019-03-02,inactive,157709.92
+ACC00408,CUST0148,savings,Anna Nagar Branch,2018-12-09,active,24399.87
+ACC00409,CUST0094,current,Hyderabad Hitech Branch,2019-10-18,active,4656.25
+ACC00410,CUST0211,savings,Indiranagar Branch,2024-04-02,active,17353.36
+ACC00411,CUST0113,savings,Mysuru Branch,2022-09-30,active,72077.71
+ACC00412,CUST0178,current,Anna Nagar Branch,2026-06-30,active,41875.72
+ACC00413,CUST0119,savings,Delhi Connaught Branch,2020-05-14,active,32831.08
+ACC00414,CUST0103,current,Chennai Central Branch,2025-11-24,active,60290.79
+ACC00415,CUST0311,savings,Mumbai Fort Branch,2017-06-07,inactive,39638.76
+ACC00416,CUST0111,current,Koramangala Branch,2021-10-31,inactive,71266.39
+ACC00417,CUST0023,current,Mumbai Fort Branch,2024-08-27,active,56136.36
+ACC00418,CUST0122,savings,Mg Road Branch,2022-02-05,blocked,90885.92
+ACC00419,CUST0171,savings,Whitefield Branch,2025-12-11,active,35847.78
+ACC00420,CUST0031,savings,Chennai Central Branch,2020-01-07,active,55503.84
