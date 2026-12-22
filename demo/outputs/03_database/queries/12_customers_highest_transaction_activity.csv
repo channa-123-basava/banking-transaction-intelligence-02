@@ -1,0 +1,21 @@
+customer_id,city,state,account_count,total_transactions,total_volume
+CUST0136,Chennai,Karnataka,5,25,618203.20
+CUST0057,Bengaluru,Karnataka,5,25,38023.39
+CUST0034,Chennai,Karnataka,4,18,49248.74
+CUST0145,Pune,Karnataka,4,16,26919.54
+CUST0052,Chennai,Telangana,2,15,39094.92
+CUST0009,Mysuru,Tamil Nadu,4,15,38128.54
+CUST0093,Chennai,Karnataka,4,15,28940.79
+CUST0148,Chennai,Delhi,4,15,27184.91
+CUST0149,Chennai,Karnataka,3,15,21116.04
+CUST0257,New Delhi,Karnataka,5,15,11785.17
+CUST0241,New Delhi,Maharashtra,3,14,18234.11
+CUST0146,Mumbai,Karnataka,3,13,28936.95
+CUST0294,Kochi,Telangana,2,13,19515.53
+CUST0118,Kochi,Karnataka,3,13,18936.70
+CUST0062,Bengaluru,Maharashtra,3,13,14402.86
+CUST0242,New Delhi,Karnataka,2,12,102078.52
+CUST0188,Bengaluru,Kerala,3,12,33529.35
+CUST0285,Bengaluru,Telangana,2,12,30523.12
+CUST0266,Mysuru,Maharashtra,2,12,16406.97
+CUST0017,New Delhi,Delhi,3,12,10391.81

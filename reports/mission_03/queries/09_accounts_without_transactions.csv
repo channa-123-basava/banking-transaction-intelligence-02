@@ -1,0 +1,72 @@
+account_id,customer_id,account_type,branch_name,account_status,available_balance
+ACC00001,CUST0075,savings,Koramangala Branch,blocked,39114.79
+ACC00006,CUST0147,savings,Delhi Connaught Branch,blocked,29018.07
+ACC00010,CUST0207,savings,Koramangala Branch,inactive,6332.72
+ACC00025,CUST0183,savings,Kochi Marine Drive Branch,inactive,31535.30
+ACC00028,CUST0003,savings,Mysuru Branch,inactive,28287.03
+ACC00044,CUST0320,savings,Hyderabad Hitech Branch,blocked,19881.97
+ACC00047,CUST0303,savings,Delhi Connaught Branch,inactive,20308.20
+ACC00053,CUST0281,savings,Chennai Central Branch,inactive,20625.12
+ACC00057,CUST0203,savings,Whitefield Branch,inactive,15438.03
+ACC00088,CUST0320,current,Indiranagar Branch,active,39530.31
+ACC00090,CUST0166,savings,Koramangala Branch,active,43582.26
+ACC00091,CUST0034,savings,Indiranagar Branch,inactive,19955.75
+ACC00092,CUST0031,current,Koramangala Branch,active,146812.97
+ACC00098,CUST0102,current,Mg Road Branch,inactive,24405.31
+ACC00099,CUST0096,savings,Mg Road Branch,active,18495.07
+ACC00109,CUST0104,savings,Whitefield Branch,active,27207.76
+ACC00115,CUST0300,current,Indiranagar Branch,inactive,43644.53
+ACC00118,CUST0103,savings,Hyderabad Hitech Branch,blocked,18677.50
+ACC00136,CUST0171,savings,Koramangala Branch,inactive,11162.03
+ACC00143,CUST0028,current,Pune Camp Branch,blocked,11361.10
+ACC00146,CUST0248,savings,Mg Road Branch,blocked,12851.50
+ACC00149,CUST0109,savings,Koramangala Branch,inactive,25030.39
+ACC00150,CUST0209,current,Indiranagar Branch,inactive,13068.95
+ACC00168,CUST0127,savings,Pune Camp Branch,active,35087.37
+ACC00171,CUST0189,savings,Mysuru Branch,blocked,41803.67
+ACC00172,CUST0083,savings,Whitefield Branch,active,4016.51
+ACC00179,CUST0229,savings,Pune Camp Branch,inactive,22665.07
+ACC00183,CUST0132,savings,Mg Road Branch,blocked,11244.59
+ACC00186,CUST0067,savings,Whitefield Branch,active,29777.06
+ACC00187,CUST0208,savings,Mysuru Branch,inactive,2319.20
+ACC00199,CUST0020,savings,Mg Road Branch,inactive,166365.82
+ACC00206,CUST0210,savings,Pune Camp Branch,blocked,68319.84
+ACC00209,CUST0294,savings,Mysuru Branch,inactive,14764.76
+ACC00216,CUST0280,savings,Mumbai Fort Branch,inactive,36151.96
+ACC00225,CUST0081,savings,Chennai Central Branch,inactive,28134.49
+ACC00229,CUST0239,savings,Mysuru Branch,inactive,37197.09
+ACC00238,CUST0016,savings,Whitefield Branch,inactive,4557.00
+ACC00246,CUST0134,savings,Mumbai Fort Branch,inactive,18156.20
+ACC00247,CUST0083,savings,Mumbai Fort Branch,blocked,28788.44
+ACC00248,CUST0243,savings,Mg Road Branch,blocked,246212.12
+ACC00249,CUST0034,savings,Koramangala Branch,inactive,52450.25
+ACC00270,CUST0068,savings,Kochi Marine Drive Branch,inactive,70785.66
+ACC00272,CUST0287,savings,Hyderabad Hitech Branch,inactive,94466.33
+ACC00273,CUST0248,savings,Whitefield Branch,active,12107.51
+ACC00284,CUST0300,current,Indiranagar Branch,active,24542.89
+ACC00288,CUST0069,savings,Hyderabad Hitech Branch,inactive,40277.80
+ACC00289,CUST0152,current,Delhi Connaught Branch,inactive,15379.37
+ACC00298,CUST0032,current,Kochi Marine Drive Branch,inactive,7427.57
+ACC00300,CUST0067,savings,Mysuru Branch,inactive,66070.37
+ACC00307,CUST0209,current,Koramangala Branch,inactive,10637.37
+ACC00314,CUST0018,savings,Mysuru Branch,blocked,33689.40
+ACC00319,CUST0298,savings,Mysuru Branch,inactive,20258.50
+ACC00328,CUST0032,savings,Hyderabad Hitech Branch,inactive,14824.16
+ACC00332,CUST0037,savings,Chennai Central Branch,blocked,6069.58
+ACC00339,CUST0309,savings,Hyderabad Hitech Branch,active,16958.45
+ACC00340,CUST0242,savings,Whitefield Branch,inactive,26543.25
+ACC00347,CUST0142,savings,Mg Road Branch,inactive,12501.34
+ACC00354,CUST0304,savings,Mg Road Branch,inactive,12365.99
+ACC00356,CUST0185,savings,Indiranagar Branch,blocked,51817.05
+ACC00360,CUST0055,savings,Pune Camp Branch,inactive,49770.25
+ACC00367,CUST0093,savings,Mysuru Branch,inactive,28902.24
+ACC00390,CUST0131,savings,Koramangala Branch,inactive,49499.58
+ACC00391,CUST0141,savings,Pune Camp Branch,active,21502.94
+ACC00394,CUST0203,current,Hyderabad Hitech Branch,inactive,32014.76
+ACC00398,CUST0299,savings,Koramangala Branch,active,29310.00
+ACC00399,CUST0234,savings,Delhi Connaught Branch,blocked,53016.95
+ACC00407,CUST0123,savings,Kochi Marine Drive Branch,inactive,157709.92
+ACC00411,CUST0113,savings,Mysuru Branch,active,72077.71
+ACC00415,CUST0311,savings,Mumbai Fort Branch,inactive,39638.76
+ACC00416,CUST0111,current,Koramangala Branch,inactive,71266.39
+ACC00418,CUST0122,savings,Mg Road Branch,blocked,90885.92

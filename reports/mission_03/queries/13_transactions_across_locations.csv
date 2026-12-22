@@ -1,0 +1,9 @@
+transaction_location,transaction_count,distinct_accounts,total_amount,failed_count
+Pune,174,135,476740.06,12
+New Delhi,170,137,449450.33,16
+Bengaluru,157,129,282697.45,14
+Chennai,154,118,734458.39,11
+Mumbai,153,127,341571.03,14
+Kochi,152,120,370073.34,12
+Hyderabad,149,122,286909.57,19
+Mysuru,149,124,423956.70,10

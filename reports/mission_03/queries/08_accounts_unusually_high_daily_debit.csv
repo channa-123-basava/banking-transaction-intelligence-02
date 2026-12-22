@@ -1,0 +1,5 @@
+account_id,transaction_date,daily_debit_count,daily_debit_total,avg_daily_debit,spike_ratio
+ACC00066,2026-11-18,1,13457.96,3089.66,4.36
+ACC00318,2026-10-27,1,275000.00,71237.63,3.86
+ACC00045,2026-12-14,1,10736.19,3132.67,3.43
+ACC00255,2026-11-13,1,67902.22,21702.93,3.13

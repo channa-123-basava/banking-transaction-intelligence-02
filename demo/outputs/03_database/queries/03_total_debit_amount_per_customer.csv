@@ -1,0 +1,206 @@
+customer_id,city,state,debit_tx_count,total_debit_amount
+CUST0136,Chennai,Karnataka,20,599000.43
+CUST0085,Kochi,Telangana,4,284950.51
+CUST0242,New Delhi,Karnataka,7,89199.25
+CUST0034,Chennai,Karnataka,14,41794.84
+CUST0030,Mysuru,Karnataka,1,37643.95
+CUST0224,Kochi,Kerala,9,27565.09
+CUST0009,Mysuru,Tamil Nadu,8,26233.90
+CUST0092,Mysuru,Maharashtra,7,24890.51
+CUST0146,Mumbai,Karnataka,11,24303.61
+CUST0145,Pune,Karnataka,11,21878.72
+CUST0248,Pune,Maharashtra,4,20978.09
+CUST0023,Bengaluru,Maharashtra,9,20355.75
+CUST0093,Chennai,Karnataka,9,20150.78
+CUST0071,Mumbai,Telangana,9,19908.76
+CUST0057,Bengaluru,Karnataka,16,19319.37
+CUST0250,Pune,Maharashtra,3,19227.27
+CUST0149,Chennai,Karnataka,11,19219.69
+CUST0020,Mumbai,Kerala,7,18612.11
+CUST0284,New Delhi,Maharashtra,6,18537.97
+CUST0290,Chennai,Delhi,4,18237.51
+CUST0171,Kochi,Kerala,5,18119.69
+CUST0045,Hyderabad,Delhi,5,18074.74
+CUST0258,Hyderabad,Telangana,4,18067.51
+CUST0126,Pune,Karnataka,4,17211.91
+CUST0148,Chennai,Delhi,11,17126.04
+CUST0170,Chennai,Kerala,3,17044.05
+CUST0058,New Delhi,Tamil Nadu,7,16986.06
+CUST0210,Bengaluru,Karnataka,6,16739.97
+CUST0313,Pune,Kerala,6,16716.77
+CUST0199,Hyderabad,Maharashtra,5,15979.76
+CUST0040,Chennai,Kerala,5,15490.34
+CUST0094,Mumbai,Delhi,7,15188.99
+CUST0169,Chennai,Karnataka,7,15073.36
+CUST0050,Mumbai,Telangana,8,14861.49
+CUST0076,Hyderabad,Maharashtra,6,14849.95
+CUST0122,Pune,Kerala,3,14729.34
+CUST0256,Hyderabad,Telangana,6,14605.96
+CUST0228,Kochi,Maharashtra,6,14434.74
+CUST0054,Kochi,Telangana,10,14360.85
+CUST0105,New Delhi,Telangana,7,13948.03
+CUST0123,Bengaluru,Karnataka,4,13527.43
+CUST0108,Kochi,Telangana,4,13488.87
+CUST0038,Chennai,Maharashtra,4,13163.96
+CUST0188,Bengaluru,Kerala,7,12857.09
+CUST0241,New Delhi,Maharashtra,11,12446.97
+CUST0151,Hyderabad,Karnataka,9,12409.78
+CUST0178,Pune,Tamil Nadu,6,12056.95
+CUST0205,Mysuru,Karnataka,4,11939.92
+CUST0294,Kochi,Telangana,7,11385.16
+CUST0263,Chennai,Maharashtra,6,11164.13
+CUST0118,Kochi,Karnataka,8,10752.28
+CUST0167,New Delhi,Karnataka,5,10549.65
+CUST0192,Chennai,Delhi,4,10405.27
+CUST0119,Kochi,Delhi,9,10246.59
+CUST0296,Chennai,Kerala,2,10149.60
+CUST0282,Mumbai,Tamil Nadu,3,9876.51
+CUST0129,Mysuru,Tamil Nadu,5,9807.38
+CUST0168,Bengaluru,Karnataka,5,9727.56
+CUST0266,Mysuru,Maharashtra,7,9577.41
+CUST0257,New Delhi,Karnataka,12,9390.81
+CUST0218,Mysuru,Tamil Nadu,3,9276.41
+CUST0217,Kochi,Kerala,2,9269.41
+CUST0182,Mumbai,Maharashtra,4,9150.36
+CUST0220,Mysuru,Karnataka,3,9106.59
+CUST0044,Bengaluru,Telangana,5,8955.65
+CUST0021,New Delhi,Karnataka,2,8784.63
+CUST0236,Kochi,Maharashtra,3,8575.58
+CUST0062,Bengaluru,Maharashtra,8,8460.47
+CUST0285,Bengaluru,Telangana,6,8457.65
+CUST0063,Mumbai,Delhi,2,8429.87
+CUST0264,Hyderabad,Delhi,6,8365.01
+CUST0319,Mysuru,Tamil Nadu,2,8151.71
+CUST0131,Hyderabad,Maharashtra,2,7786.31
+CUST0047,Mysuru,Kerala,3,7605.09
+CUST0269,Kochi,Kerala,6,7331.81
+CUST0012,Bengaluru,Maharashtra,3,7230.69
+CUST0150,Kochi,Karnataka,5,7166.71
+CUST0134,Chennai,Karnataka,5,7160.95
+CUST0276,Kochi,Karnataka,4,7140.57
+CUST0128,New Delhi,Delhi,4,7065.39
+CUST0273,Pune,Maharashtra,4,7041.03
+CUST0065,Bengaluru,Tamil Nadu,1,7033.33
+CUST0181,Mysuru,Delhi,3,7013.16
+CUST0317,Mysuru,Telangana,3,6864.38
+CUST0011,Bengaluru,Tamil Nadu,5,6857.31
+CUST0274,Mumbai,Telangana,2,6821.35
+CUST0311,Chennai,Tamil Nadu,5,6665.93
+CUST0017,New Delhi,Delhi,7,6488.76
+CUST0239,Kochi,Telangana,5,6242.60
+CUST0078,Mysuru,Karnataka,1,6154.79
+CUST0097,New Delhi,Karnataka,2,6132.68
+CUST0080,Bengaluru,Delhi,2,6005.57
+CUST0177,Kochi,Maharashtra,4,5752.05
+CUST0209,Bengaluru,Tamil Nadu,3,5685.98
+CUST0152,Hyderabad,Karnataka,3,5657.55
+CUST0255,Mumbai,Karnataka,6,5603.18
+CUST0052,Chennai,Telangana,6,5541.42
+CUST0193,Chennai,Karnataka,4,5477.83
+CUST0222,Kochi,Maharashtra,3,5473.41
+CUST0252,Chennai,Karnataka,2,5438.72
+CUST0196,Mumbai,Telangana,2,5422.32
+CUST0037,Chennai,Delhi,6,5364.64
+CUST0046,Mumbai,Karnataka,5,5362.98
+CUST0004,New Delhi,Maharashtra,3,5294.54
+CUST0099,Pune,Delhi,5,5283.94
+CUST0084,New Delhi,Karnataka,5,5279.96
+CUST0068,Hyderabad,Maharashtra,3,5189.27
+CUST0115,Kochi,Maharashtra,2,5187.82
+CUST0013,Bengaluru,Karnataka,5,5177.80
+CUST0185,Kochi,Maharashtra,4,5166.81
+CUST0189,Pune,Maharashtra,4,5083.99
+CUST0022,Kochi,Kerala,3,5073.04
+CUST0314,Mumbai,Maharashtra,6,5038.92
+CUST0303,Mumbai,Maharashtra,2,5016.99
+CUST0059,Kochi,Karnataka,4,4980.59
+CUST0031,Pune,Kerala,4,4863.06
+CUST0194,Chennai,Tamil Nadu,2,4861.23
+CUST0254,Hyderabad,Tamil Nadu,3,4833.35
+CUST0286,Hyderabad,Maharashtra,4,4832.69
+CUST0164,Bengaluru,Karnataka,2,4485.65
+CUST0083,Chennai,Maharashtra,2,4481.65
+CUST0066,Pune,Delhi,3,4461.93
+CUST0072,New Delhi,Kerala,2,4394.93
+CUST0154,Chennai,Karnataka,2,4322.15
+CUST0265,Kochi,Karnataka,4,4096.73
+CUST0036,Bengaluru,Delhi,3,4067.95
+CUST0201,Bengaluru,Delhi,2,4050.76
+CUST0111,Pune,Delhi,3,4026.76
+CUST0262,New Delhi,Maharashtra,2,3942.57
+CUST0103,Kochi,Karnataka,3,3913.35
+CUST0307,New Delhi,Kerala,3,3847.37
+CUST0069,Chennai,Karnataka,1,3832.01
+CUST0109,Hyderabad,Maharashtra,1,3824.58
+CUST0110,Kochi,Karnataka,3,3696.18
+CUST0001,Mysuru,Karnataka,3,3685.96
+CUST0035,Mysuru,Maharashtra,3,3592.59
+CUST0086,Bengaluru,Kerala,3,3501.57
+CUST0028,Kochi,Karnataka,2,3490.76
+CUST0051,Pune,Kerala,2,3473.32
+CUST0216,Kochi,Karnataka,2,3437.95
+CUST0156,Mysuru,Maharashtra,2,3407.75
+CUST0087,New Delhi,Karnataka,5,3222.20
+CUST0162,Chennai,Kerala,3,3201.81
+CUST0160,Hyderabad,Tamil Nadu,2,3184.30
+CUST0104,Bengaluru,Maharashtra,2,3024.62
+CUST0064,Mysuru,Maharashtra,2,3010.48
+CUST0267,New Delhi,Tamil Nadu,3,2999.87
+CUST0095,Chennai,Maharashtra,2,2923.64
+CUST0101,New Delhi,Maharashtra,3,2726.87
+CUST0318,Kochi,Kerala,3,2711.79
+CUST0039,Hyderabad,Karnataka,2,2598.50
+CUST0305,Mumbai,Karnataka,1,2383.02
+CUST0098,Kochi,Maharashtra,2,2322.47
+CUST0219,Chennai,Maharashtra,2,2312.83
+CUST0207,Bengaluru,Karnataka,5,2302.66
+CUST0297,Mysuru,Telangana,2,2299.64
+CUST0214,Bengaluru,Tamil Nadu,2,2179.94
+CUST0198,Pune,Delhi,1,2075.15
+CUST0127,Bengaluru,Karnataka,1,2063.65
+CUST0245,Bengaluru,Maharashtra,3,1926.86
+CUST0043,Mysuru,Delhi,2,1880.51
+CUST0173,Pune,Kerala,3,1832.54
+CUST0298,Mumbai,Maharashtra,2,1825.71
+CUST0233,Hyderabad,Maharashtra,2,1628.98
+CUST0158,Chennai,Kerala,3,1579.33
+CUST0271,Kochi,Karnataka,2,1573.25
+CUST0144,Bengaluru,Tamil Nadu,1,1560.40
+CUST0015,Mysuru,Maharashtra,3,1544.26
+CUST0112,Chennai,Kerala,1,1494.76
+CUST0140,Kochi,Tamil Nadu,2,1473.70
+CUST0229,New Delhi,Maharashtra,2,1458.24
+CUST0153,Mysuru,Tamil Nadu,2,1437.30
+CUST0124,Hyderabad,Karnataka,1,1420.71
+CUST0008,Mysuru,Maharashtra,2,1358.88
+CUST0079,Pune,Karnataka,1,1339.88
+CUST0306,Mysuru,Maharashtra,1,1273.85
+CUST0301,Mumbai,Maharashtra,1,1174.57
+CUST0014,Kochi,Maharashtra,2,1151.69
+CUST0163,Pune,Tamil Nadu,2,1147.47
+CUST0139,Kochi,Maharashtra,1,1109.39
+CUST0032,Mumbai,Karnataka,1,1076.46
+CUST0244,Hyderabad,Tamil Nadu,1,1073.04
+CUST0278,New Delhi,Maharashtra,3,1057.66
+CUST0299,New Delhi,Tamil Nadu,1,1029.08
+CUST0213,New Delhi,Maharashtra,1,917.58
+CUST0117,Mysuru,Karnataka,1,858.03
+CUST0077,Mysuru,Delhi,1,850.59
+CUST0056,New Delhi,Tamil Nadu,2,848.39
+CUST0070,Pune,Karnataka,1,823.07
+CUST0090,Pune,Karnataka,2,785.09
+CUST0003,New Delhi,Delhi,1,710.96
+CUST0315,Pune,Delhi,1,687.84
+CUST0308,Chennai,Delhi,1,682.79
+CUST0211,Pune,Maharashtra,1,582.08
+CUST0120,Mumbai,Telangana,1,531.72
+CUST0010,Chennai,Tamil Nadu,1,494.98
+CUST0073,Hyderabad,Maharashtra,1,463.27
+CUST0114,Mumbai,Karnataka,1,404.61
+CUST0175,Mumbai,Maharashtra,1,402.80
+CUST0180,Hyderabad,Karnataka,1,376.72
+CUST0116,Mumbai,Karnataka,1,332.19
+CUST0161,Mumbai,Telangana,1,305.88
+CUST0025,Hyderabad,Tamil Nadu,1,174.83
+CUST0240,Pune,Delhi,1,169.42
+CUST0281,Mumbai,Tamil Nadu,1,128.76
