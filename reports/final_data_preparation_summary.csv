@@ -1,0 +1,6 @@
+Category,Record Count
+Original cleaned transactions,1261
+Duplicate transaction rows,2
+Invalid account reference rows,1
+Total quarantined rows,3
+Final transactions ready for MySQL,1258

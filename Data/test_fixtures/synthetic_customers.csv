@@ -1,0 +1,4 @@
+customer_id,customer_name,email,phone_number,city,state,registration_date
+SYN_C001,Test Customer One,cust1@example.test,9000000001,Bengaluru,Karnataka,2024-01-15
+SYN_C002,Test Customer Two,,,Mumbai,Maharashtra,2024-02-20
+SYN_C003,Test Customer Three,cust3@example.test,9000000003,Hyderabad,Telangana,2024-03-10

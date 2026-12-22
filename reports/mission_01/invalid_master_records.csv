@@ -1,0 +1,3 @@
+dataset_name,source_row_number,record_key,rejection_reasons,details
+Account Master,11,ACC00011,MISSING_CUSTOMER_REFERENCE:CUST9999,customer_id=CUST9999; branch_name=Mysuru Branch
+Account Master,21,ACC00021,MISSING_BRANCH_REFERENCE:Unknown Branch,customer_id=CUST0211; branch_name=Unknown Branch

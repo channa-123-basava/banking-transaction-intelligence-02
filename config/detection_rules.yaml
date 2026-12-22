@@ -1,0 +1,46 @@
+# Configurable Thresholds & Risk Weights for Suspicious Activity Detection (Mission 04)
+# Note: Flagged alerts indicate activity requiring investigation, NOT proof of fraud.
+
+thresholds:
+  # R01: High-value single transaction amount threshold (INR)
+  r01_high_value_amount: 50000.0
+  r01_critical_amount: 100000.0
+
+  # R02: Rapid consecutive transactions window (minutes) and minimum count
+  r02_rapid_window_minutes: 10
+  r02_min_consecutive_count: 2
+
+  # R03: High daily transaction frequency threshold (> 10 transactions in 1 day)
+  r03_max_daily_transactions: 10
+
+  # R04: Geographical anomaly max speed (km/h) & minimum distance (km) in short time window
+  r04_max_travel_km: 150.0
+  r04_short_window_minutes: 120
+  r04_impossible_speed_kmh: 500.0
+
+  # R05: Minimum failed transactions followed by a successful transaction on the same account
+  r05_min_consecutive_failures: 2
+
+  # R06: Inactive or blocked account statuses that trigger immediate investigation alerts
+  r06_flagged_account_statuses:
+    - inactive
+    - blocked
+
+  # R07: Unusual debit spike multiplier vs account historical mean & minimum absolute debit
+  r07_debit_spike_multiplier: 3.0
+  r07_min_historical_debits: 3
+  r07_min_spike_amount: 10000.0
+
+rule_weights:
+  R01: 25
+  R02: 25
+  R03: 30
+  R04: 35
+  R05: 25
+  R06: 40
+  R07: 30
+
+risk_categories:
+  low_max_score: 29
+  medium_max_score: 54
+  # Score >= 55 -> High Risk

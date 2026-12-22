@@ -1,0 +1,2 @@
+raw_transactions,exact_duplicates,after_deduplication,incomplete_transactions,stage2_invalid_and_review,inactive_blocked_held_for_r06,stage2_clean_transactions,quarantined_transactions,final_accepted_transactions,reconciliation_passed
+1503,2,1501,6,234,227,1261,3,1258,True

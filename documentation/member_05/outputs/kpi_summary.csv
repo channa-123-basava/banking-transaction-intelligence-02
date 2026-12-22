@@ -1,0 +1,10 @@
+kpi_name,kpi_value
+total_transaction_count,1258.0
+total_debit_amount,2481814.84
+total_credit_amount,884042.03
+failed_transactions,108.0
+suspicious_transactions,255.0
+high_risk_accounts,6.0
+total_clean_customers,320.0
+total_clean_accounts,418.0
+total_clean_branches,12.0

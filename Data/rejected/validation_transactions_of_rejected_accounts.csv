@@ -1,0 +1,2 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,account_status,rejection_reason
+TXN001418,ACC00011,2026-10-08,00:31:40,credit,1336.13,card,ATM Cash,Chennai,success,active,

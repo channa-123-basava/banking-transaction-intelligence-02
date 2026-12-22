@@ -1,0 +1,20 @@
+dataset_name,source_file,file_status,row_count,column_count,schema_match,column_name,is_primary_key,is_id_column,non_missing_count,missing_count,missing_pct,inferred_data_type,unique_non_missing_count,duplicate_pk_count,exact_duplicate_rows,handover_context_note
+Customer Master,data/handover/clean_customers.csv,OK,320,7,True,customer_id,True,True,320,0,0.0,string,320,0,0,
+Customer Master,data/handover/clean_customers.csv,OK,320,7,True,customer_name,False,False,320,0,0.0,string,320,0,0,
+Customer Master,data/handover/clean_customers.csv,OK,320,7,True,email,False,False,319,1,0.31,string,319,0,0,1 legitimate retained NULL value in Member 2 handover (SQL NULL).
+Customer Master,data/handover/clean_customers.csv,OK,320,7,True,phone_number,False,False,319,1,0.31,integer,319,0,0,1 legitimate retained NULL value in Member 2 handover (SQL NULL).
+Customer Master,data/handover/clean_customers.csv,OK,320,7,True,city,False,False,320,0,0.0,string,9,0,0,
+Customer Master,data/handover/clean_customers.csv,OK,320,7,True,state,False,False,320,0,0.0,string,6,0,0,
+Customer Master,data/handover/clean_customers.csv,OK,320,7,True,registration_date,False,False,320,0,0.0,date,309,0,0,
+Account Master,data/handover/clean_accounts.csv,OK,418,7,True,account_id,True,True,418,0,0.0,string,418,0,0,
+Account Master,data/handover/clean_accounts.csv,OK,418,7,True,customer_id,False,True,418,0,0.0,string,235,0,0,
+Account Master,data/handover/clean_accounts.csv,OK,418,7,True,account_type,False,False,418,0,0.0,string,2,0,0,
+Account Master,data/handover/clean_accounts.csv,OK,418,7,True,branch_name,False,False,418,0,0.0,string,12,0,0,
+Account Master,data/handover/clean_accounts.csv,OK,418,7,True,account_open_date,False,False,418,0,0.0,date,397,0,0,
+Account Master,data/handover/clean_accounts.csv,OK,418,7,True,account_status,False,False,418,0,0.0,string,3,0,0,
+Account Master,data/handover/clean_accounts.csv,OK,418,7,True,available_balance,False,False,418,0,0.0,float,418,0,0,Includes 1 negative balance account (ACC00016) retained for review.
+Branch Master,data/handover/clean_branches.csv,OK,12,5,True,branch_id,True,True,12,0,0.0,string,12,0,0,
+Branch Master,data/handover/clean_branches.csv,OK,12,5,True,branch_name,False,False,12,0,0.0,string,12,0,0,
+Branch Master,data/handover/clean_branches.csv,OK,12,5,True,city,False,False,12,0,0.0,string,8,0,0,
+Branch Master,data/handover/clean_branches.csv,OK,12,5,True,state,False,False,12,0,0.0,string,6,0,0,
+Branch Master,data/handover/clean_branches.csv,OK,12,5,True,branch_manager,False,False,12,0,0.0,string,12,0,0,

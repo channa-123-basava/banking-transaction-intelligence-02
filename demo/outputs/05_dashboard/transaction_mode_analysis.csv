@@ -1,0 +1,6 @@
+transaction_mode,transaction_count,total_amount,failed_count
+upi,478,1400424.1,43
+imps,249,578726.58,22
+card,214,477047.18,17
+neft,179,534615.01,14
+atm,138,375044.0,12

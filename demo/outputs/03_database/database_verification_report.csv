@@ -1,0 +1,5 @@
+table_name,source_csv_count,mysql_table_count,count_match
+Branches,12,12,True
+Customers,320,320,True
+Accounts,418,418,True
+Transactions,1258,1258,True

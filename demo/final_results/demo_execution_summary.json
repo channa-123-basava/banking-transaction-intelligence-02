@@ -1,0 +1,258 @@
+{
+  "executed_utc": "2026-12-22 11:21:31 UTC",
+  "dataset_inspection": {
+    "raw_files": {
+      "customers.csv": {
+        "rows": 320,
+        "columns": [
+          "customer_id",
+          "customer_name",
+          "email",
+          "phone_number",
+          "city",
+          "state",
+          "registration_date"
+        ],
+        "null_cells": 2,
+        "exact_duplicate_rows": 0
+      },
+      "accounts.csv": {
+        "rows": 420,
+        "columns": [
+          "account_id",
+          "customer_id",
+          "account_type",
+          "branch_name",
+          "account_open_date",
+          "account_status",
+          "available_balance"
+        ],
+        "null_cells": 0,
+        "exact_duplicate_rows": 0
+      },
+      "branches.csv": {
+        "rows": 12,
+        "columns": [
+          "branch_id",
+          "branch_name",
+          "city",
+          "state",
+          "branch_manager"
+        ],
+        "null_cells": 0,
+        "exact_duplicate_rows": 0
+      },
+      "transactions.csv": {
+        "rows": 1503,
+        "columns": [
+          "transaction_id",
+          "account_id",
+          "transaction_date",
+          "transaction_time",
+          "transaction_type",
+          "transaction_amount",
+          "transaction_mode",
+          "merchant_name",
+          "transaction_location",
+          "transaction_status"
+        ],
+        "null_cells": 2,
+        "exact_duplicate_rows": 2
+      }
+    },
+    "handover_files": {
+      "clean_customers.csv": {
+        "rows": 320,
+        "columns": [
+          "customer_id",
+          "customer_name",
+          "email",
+          "phone_number",
+          "city",
+          "state",
+          "registration_date"
+        ]
+      },
+      "clean_accounts.csv": {
+        "rows": 418,
+        "columns": [
+          "account_id",
+          "customer_id",
+          "account_type",
+          "branch_name",
+          "account_open_date",
+          "account_status",
+          "available_balance"
+        ]
+      },
+      "clean_branches.csv": {
+        "rows": 12,
+        "columns": [
+          "branch_id",
+          "branch_name",
+          "city",
+          "state",
+          "branch_manager"
+        ]
+      },
+      "invalid_accounts.csv": {
+        "rows": 2,
+        "columns": [
+          "account_id",
+          "customer_id",
+          "account_type",
+          "branch_name",
+          "account_open_date",
+          "account_status",
+          "available_balance",
+          "rejection_reason"
+        ]
+      },
+      "final_transactions.csv": {
+        "rows": 1258,
+        "columns": [
+          "transaction_id",
+          "account_id",
+          "transaction_date",
+          "transaction_time",
+          "transaction_type",
+          "transaction_amount",
+          "transaction_mode",
+          "merchant_name",
+          "transaction_location",
+          "transaction_status",
+          "account_status"
+        ]
+      },
+      "quarantined_transactions.csv": {
+        "rows": 3,
+        "columns": [
+          "transaction_id",
+          "account_id",
+          "transaction_date",
+          "transaction_time",
+          "transaction_type",
+          "transaction_amount",
+          "transaction_mode",
+          "merchant_name",
+          "transaction_location",
+          "transaction_status",
+          "account_status",
+          "rejection_reason"
+        ]
+      }
+    }
+  },
+  "mission_01": {
+    "clean_customers": 320,
+    "clean_accounts": 418,
+    "clean_branches": 12,
+    "invalid_accounts": 2,
+    "handover_parity_passed": true
+  },
+  "mission_02": {
+    "raw_transactions": 1503,
+    "exact_duplicates": 2,
+    "after_deduplication": 1501,
+    "incomplete_transactions": 6,
+    "stage2_invalid_and_review": 234,
+    "inactive_blocked_held_for_r06": 227,
+    "stage2_clean_transactions": 1261,
+    "quarantined_transactions": 3,
+    "final_accepted_transactions": 1258,
+    "reconciliation_passed": true
+  },
+  "mission_03_mysql": {
+    "connected": true,
+    "database_name": "Banking_Transaction_System",
+    "verification_passed": true,
+    "table_counts": {
+      "Branches": 12,
+      "Customers": 320,
+      "Accounts": 418,
+      "Transactions": 1258
+    },
+    "query_output_count": 15,
+    "message": "MySQL schema, data loading, verification, and all 15 SQL queries succeeded."
+  },
+  "mission_04_detection": {
+    "total_alerts": 255,
+    "unique_flagged_accounts": 76,
+    "r04_not_evaluable_pairs": 0,
+    "rule_counts": [
+      {
+        "rule_id": "R01",
+        "final_accepted_alerts": 8,
+        "inactive_blocked_stream_alerts": 0,
+        "total_alerts": 8
+      },
+      {
+        "rule_id": "R02",
+        "final_accepted_alerts": 4,
+        "inactive_blocked_stream_alerts": 12,
+        "total_alerts": 16
+      },
+      {
+        "rule_id": "R03",
+        "final_accepted_alerts": 0,
+        "inactive_blocked_stream_alerts": 12,
+        "total_alerts": 12
+      },
+      {
+        "rule_id": "R04",
+        "final_accepted_alerts": 4,
+        "inactive_blocked_stream_alerts": 1,
+        "total_alerts": 5
+      },
+      {
+        "rule_id": "R05",
+        "final_accepted_alerts": 7,
+        "inactive_blocked_stream_alerts": 0,
+        "total_alerts": 7
+      },
+      {
+        "rule_id": "R06",
+        "final_accepted_alerts": 0,
+        "inactive_blocked_stream_alerts": 227,
+        "total_alerts": 227
+      },
+      {
+        "rule_id": "R07",
+        "final_accepted_alerts": 10,
+        "inactive_blocked_stream_alerts": 1,
+        "total_alerts": 11
+      }
+    ],
+    "risk_breakdown": [
+      {
+        "risk_category": "High Risk",
+        "flagged_transaction_count": 19,
+        "unique_accounts_affected": 6
+      },
+      {
+        "risk_category": "Medium Risk",
+        "flagged_transaction_count": 223,
+        "unique_accounts_affected": 66
+      },
+      {
+        "risk_category": "Low Risk",
+        "flagged_transaction_count": 13,
+        "unique_accounts_affected": 8
+      }
+    ]
+  },
+  "mission_05_dashboard": {
+    "dataset_files_count": 14,
+    "kpi_summary": {
+      "total_transaction_count": 1258,
+      "total_debit_amount": 2481814.84,
+      "total_credit_amount": 884042.03,
+      "failed_transactions": 108,
+      "suspicious_transactions": 255,
+      "high_risk_accounts": 6,
+      "total_clean_customers": 320,
+      "total_clean_accounts": 418,
+      "total_clean_branches": 12
+    }
+  }
+}

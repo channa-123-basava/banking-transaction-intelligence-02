@@ -1,0 +1,11 @@
+account_id,customer_id,branch_name,transaction_count,total_amount
+ACC00066,CUST0284,Anna Nagar Branch,11,27344.73
+ACC00050,CUST0136,Koramangala Branch,10,570158.98
+ACC00259,CUST0052,Koramangala Branch,10,20801.46
+ACC00281,CUST0266,Mumbai Fort Branch,9,12237.97
+ACC00041,CUST0037,Indiranagar Branch,9,8816.38
+ACC00056,CUST0314,Mumbai Fort Branch,8,10898.38
+ACC00131,CUST0294,Delhi Connaught Branch,8,8478.15
+ACC00419,CUST0171,Whitefield Branch,7,21663.81
+ACC00336,CUST0040,Chennai Central Branch,7,18423.38
+ACC00324,CUST0285,Hyderabad Hitech Branch,7,16736.52

@@ -1,0 +1,126 @@
+// =============================================================================
+// Banking Transaction Intelligence - Power BI DAX Measures
+// Source tables: fact_transactions (1,258), transaction_investigation_table (1,485),
+//                dim_customers (320), dim_accounts (418), dim_branches (12),
+//                risk_category_distribution, suspicious_rule_distribution
+// =============================================================================
+
+// 0. Calculated Date Table (Create via Modeling -> New Table)
+// Dim_Date =
+// ADDCOLUMNS(
+//     CALENDAR(MIN(fact_transactions[transaction_date]), MAX(fact_transactions[transaction_date])),
+//     "Year", YEAR([Date]),
+//     "Month Number", MONTH([Date]),
+//     "Month Name", FORMAT([Date], "MMM YYYY"),
+//     "Year-Month", FORMAT([Date], "YYYY-MM"),
+//     "Day", DAY([Date]),
+//     "Day of Week", FORMAT([Date], "ddd")
+// )
+
+// -----------------------------------------------------------------------------
+// 1. REQUIRED KPI CARD MEASURES
+// -----------------------------------------------------------------------------
+
+Total Transaction Count =
+COUNTROWS(fact_transactions)
+
+Total Debit Amount =
+CALCULATE(
+    SUM(fact_transactions[transaction_amount]),
+    fact_transactions[transaction_type] = "debit"
+)
+
+Total Credit Amount =
+CALCULATE(
+    SUM(fact_transactions[transaction_amount]),
+    fact_transactions[transaction_type] = "credit"
+)
+
+Failed Transactions =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[transaction_status] = "failed"
+)
+
+Suspicious Transactions =
+CALCULATE(
+    COUNTROWS(transaction_investigation_table),
+    transaction_investigation_table[risk_category] IN {"High Risk", "Medium Risk", "Low Risk"}
+)
+
+High-Risk Accounts =
+CALCULATE(
+    DISTINCTCOUNT(transaction_investigation_table[account_id]),
+    transaction_investigation_table[risk_category] = "High Risk"
+)
+
+// -----------------------------------------------------------------------------
+// 2. SUPPORTING EXECUTIVE & QUALITY MEASURES
+// -----------------------------------------------------------------------------
+
+Total Transaction Volume =
+SUM(fact_transactions[transaction_amount])
+
+Successful Transactions =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[transaction_status] = "success"
+)
+
+Pending Transactions =
+CALCULATE(
+    COUNTROWS(fact_transactions),
+    fact_transactions[transaction_status] = "pending"
+)
+
+Failure Rate % =
+DIVIDE([Failed Transactions], [Total Transaction Count], 0)
+
+Average Transaction Amount =
+AVERAGE(fact_transactions[transaction_amount])
+
+Total Clean Customers =
+COUNTROWS(dim_customers)
+
+Total Clean Accounts =
+COUNTROWS(dim_accounts)
+
+Total Clean Branches =
+COUNTROWS(dim_branches)
+
+Accepted Stream Alerts =
+CALCULATE(
+    [Suspicious Transactions],
+    transaction_investigation_table[source_stream] = "FINAL_ACCEPTED"
+)
+
+Inactive or Blocked Stream Alerts =
+CALCULATE(
+    [Suspicious Transactions],
+    transaction_investigation_table[source_stream] = "ETL_INACTIVE_BLOCKED_REVIEW"
+)
+
+High Risk Alerts =
+CALCULATE(
+    [Suspicious Transactions],
+    transaction_investigation_table[risk_category] = "High Risk"
+)
+
+Medium Risk Alerts =
+CALCULATE(
+    [Suspicious Transactions],
+    transaction_investigation_table[risk_category] = "Medium Risk"
+)
+
+Low Risk Alerts =
+CALCULATE(
+    [Suspicious Transactions],
+    transaction_investigation_table[risk_category] = "Low Risk"
+)
+
+Suspicious Alert Rate % =
+DIVIDE(
+    [Accepted Stream Alerts],
+    [Total Transaction Count],
+    0
+)

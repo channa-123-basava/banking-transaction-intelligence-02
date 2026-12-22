@@ -1,0 +1,7 @@
+category,count
+Original transactions,1503
+Duplicate rows removed,2
+Transactions after deduplication,1501
+Clean transactions,1261
+Incomplete transactions,6
+Invalid transactions,234

@@ -1,0 +1,13 @@
+branch_id,branch_name,city,state,branch_manager
+BR001,Mg Road Branch,Bengaluru,Karnataka,Manager 01
+BR002,Whitefield Branch,Bengaluru,Karnataka,Manager 02
+BR003,Koramangala Branch,Bengaluru,Karnataka,Manager 03
+BR004,Indiranagar Branch,Bengaluru,Karnataka,Manager 04
+BR005,Chennai Central Branch,Chennai,Tamil Nadu,Manager 05
+BR006,Anna Nagar Branch,Chennai,Tamil Nadu,Manager 06
+BR007,Hyderabad Hitech Branch,Hyderabad,Telangana,Manager 07
+BR008,Pune Camp Branch,Pune,Maharashtra,Manager 08
+BR009,Mumbai Fort Branch,Mumbai,Maharashtra,Manager 09
+BR010,Delhi Connaught Branch,New Delhi,Delhi,Manager 10
+BR011,Kochi Marine Drive Branch,Kochi,Kerala,Manager 11
+BR012,Mysuru Branch,Mysuru,Karnataka,Manager 12

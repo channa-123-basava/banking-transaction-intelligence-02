@@ -1,0 +1,7 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+SYN_A001,SYN_C001,Savings,Synthetic Central Branch,2025-01-10,Active,25000.00
+SYN_A002,SYN_C002,Current,Synthetic Coastal Branch,2025-02-12,Active,-1250.50
+SYN_A003,SYN_C003,Savings,Synthetic Central Branch,2025-03-01,Inactive,5000.00
+SYN_A004,SYN_C001,Savings,Synthetic Coastal Branch,2025-03-15,Blocked,8000.00
+SYN_A999,SYN_MISSING_CUST,Savings,Synthetic Central Branch,2025-04-01,Active,1000.00
+SYN_A998,SYN_C001,Savings,Unknown Ghost Branch,2025-04-05,Active,1000.00
