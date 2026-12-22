@@ -59,6 +59,19 @@
             "width": 234
           },
           "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 809.01035214021022,
+            "y": 384.18114026850844
+          },
+          "nodeIndex": "RiskRules",
+          "nodeLineageTag": "34a095f2-d458-49a5-9f69-ca2c3b8d1277",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
         }
       ],
       "name": "All tables",

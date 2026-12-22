@@ -22,7 +22,6 @@ ref table Customers
 ref table LocalDateTable_2f1db16d-5b72-4a80-aaf5-166693df5304
 ref table Branches
 ref table LocalDateTable_3b02849e-a52b-47ab-ace6-da678dd0f906
-
 ref table RiskRules
 
 ref cultureInfo en-IN

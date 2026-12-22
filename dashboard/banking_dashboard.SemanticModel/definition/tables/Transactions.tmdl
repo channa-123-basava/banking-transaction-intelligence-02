@@ -64,7 +64,6 @@ table Transactions
 		formatString: 0.00%
 		lineageTag: 3207fc2c-215f-4529-a492-2381cf644c3f
 
-
 	measure 'Active Accounts' =
 			
 			DISTINCTCOUNT(Transactions[account_id])

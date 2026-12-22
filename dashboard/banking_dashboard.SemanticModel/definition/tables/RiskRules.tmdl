@@ -26,3 +26,4 @@ table RiskRules
 				    Source
 
 	annotation PBI_ResultType = Table
+
