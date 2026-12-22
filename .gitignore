@@ -16,9 +16,11 @@ logs/*.log
 demo/logs/*.log
 *.tmp
 
-# OS / IDE
+# OS / IDE / Office Lock Files
 .DS_Store
 Thumbs.db
+~$*
+~$*.xlsx
 
 # Supplied / Local Scratch Handover Copies (Canonical tracked under output/final_handover/)
 data/handover/
