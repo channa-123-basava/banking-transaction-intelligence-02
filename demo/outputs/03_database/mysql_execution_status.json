@@ -1,0 +1,8 @@
+{
+  "connected": false,
+  "database_name": "Banking_Transaction_System",
+  "verification_passed": false,
+  "table_counts": {},
+  "query_output_count": 0,
+  "message": "MySQL connection unavailable (root@127.0.0.1:3306): (1045, \"Access denied for user 'root'@'localhost' (using password: NO)\"). Configure .env from .env.example or start Docker Compose (`docker compose up -d`)."
+}

@@ -1,0 +1,143 @@
+{
+  "raw_files": {
+    "customers.csv": {
+      "rows": 320,
+      "columns": [
+        "customer_id",
+        "customer_name",
+        "email",
+        "phone_number",
+        "city",
+        "state",
+        "registration_date"
+      ],
+      "null_cells": 2,
+      "exact_duplicate_rows": 0
+    },
+    "accounts.csv": {
+      "rows": 420,
+      "columns": [
+        "account_id",
+        "customer_id",
+        "account_type",
+        "branch_name",
+        "account_open_date",
+        "account_status",
+        "available_balance"
+      ],
+      "null_cells": 0,
+      "exact_duplicate_rows": 0
+    },
+    "branches.csv": {
+      "rows": 12,
+      "columns": [
+        "branch_id",
+        "branch_name",
+        "city",
+        "state",
+        "branch_manager"
+      ],
+      "null_cells": 0,
+      "exact_duplicate_rows": 0
+    },
+    "transactions.csv": {
+      "rows": 1503,
+      "columns": [
+        "transaction_id",
+        "account_id",
+        "transaction_date",
+        "transaction_time",
+        "transaction_type",
+        "transaction_amount",
+        "transaction_mode",
+        "merchant_name",
+        "transaction_location",
+        "transaction_status"
+      ],
+      "null_cells": 2,
+      "exact_duplicate_rows": 2
+    }
+  },
+  "handover_files": {
+    "clean_customers.csv": {
+      "rows": 320,
+      "columns": [
+        "customer_id",
+        "customer_name",
+        "email",
+        "phone_number",
+        "city",
+        "state",
+        "registration_date"
+      ]
+    },
+    "clean_accounts.csv": {
+      "rows": 418,
+      "columns": [
+        "account_id",
+        "customer_id",
+        "account_type",
+        "branch_name",
+        "account_open_date",
+        "account_status",
+        "available_balance"
+      ]
+    },
+    "clean_branches.csv": {
+      "rows": 12,
+      "columns": [
+        "branch_id",
+        "branch_name",
+        "city",
+        "state",
+        "branch_manager"
+      ]
+    },
+    "invalid_accounts.csv": {
+      "rows": 2,
+      "columns": [
+        "account_id",
+        "customer_id",
+        "account_type",
+        "branch_name",
+        "account_open_date",
+        "account_status",
+        "available_balance",
+        "rejection_reason"
+      ]
+    },
+    "final_transactions.csv": {
+      "rows": 1258,
+      "columns": [
+        "transaction_id",
+        "account_id",
+        "transaction_date",
+        "transaction_time",
+        "transaction_type",
+        "transaction_amount",
+        "transaction_mode",
+        "merchant_name",
+        "transaction_location",
+        "transaction_status",
+        "account_status"
+      ]
+    },
+    "quarantined_transactions.csv": {
+      "rows": 3,
+      "columns": [
+        "transaction_id",
+        "account_id",
+        "transaction_date",
+        "transaction_time",
+        "transaction_type",
+        "transaction_amount",
+        "transaction_mode",
+        "merchant_name",
+        "transaction_location",
+        "transaction_status",
+        "account_status",
+        "rejection_reason"
+      ]
+    }
+  }
+}
